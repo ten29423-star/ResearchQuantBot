@@ -4138,7 +4138,8 @@
    "https://delvingbitcoin.org/t/676-byte-knowledge-asymmetry-utxo-rescue-and-stateless-lattice-pq-mpc-for-legacy-supply-migration/3116",
    "https://delvingbitcoin.org/t/a-bitcoin-quantum-roadmap-combining-bip-361-and-pacts-to-preserve-ownership-rights/3122",
    "https://delvingbitcoin.org/t/exploiting-wallet-rebroadcast-to-link-addresses-to-node-ips-and-more/3123",
-   "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128"
+   "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128",
+   "https://delvingbitcoin.org/t/taprim-build-and-analyze-custom-taproot-spending-conditions/3133"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4374,10 +4375,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 49,
+  "Thinking Machines": 50,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 113,
+  "Solana News": 114,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4496,8 +4497,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Handling PQ signatures on the stack",
-   "url": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128",
+   "title": "Taprim: Build and analyze custom Taproot spending conditions",
+   "url": "https://delvingbitcoin.org/t/taprim-build-and-analyze-custom-taproot-spending-conditions/3133",
    "exact": true
   },
   "a16z crypto": {
@@ -4523,8 +4524,8 @@
  },
  "weekly": {
   "since": 1795594497.9299912,
-  "runs": 11,
-  "sent": 23,
+  "runs": 12,
+  "sent": 24,
   "by_source": {
    "Google DeepMind": 1,
    "Google Research": 1,
@@ -4532,7 +4533,7 @@
    "Anthropic": 1,
    "Solana SIMD": 3,
    "Bitcoin BIPs": 2,
-   "Delving Bitcoin": 3,
+   "Delving Bitcoin": 4,
    "SEC Press Releases": 1,
    "Allen AI": 1,
    "Firedancer (releases)": 1,
