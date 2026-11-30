@@ -1436,7 +1436,10 @@
    "https://openai.com/business/customer-stories/ifood",
    "https://openai.com/business/customer-stories/intentful-dots",
    "https://openai.com/index/searching-for-distant-planets-with-astra",
-   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "https://openai.com/business/customer-stories/netomi-2026"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1674,7 +1677,8 @@
    "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer",
    "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini",
    "https://research.google/blog/supercharging-transformer-residual-connections",
-   "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants"
+   "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants",
+   "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal"
   ],
   "Microsoft Research": [
    "https://microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring",
@@ -1698,7 +1702,8 @@
    "https://microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents",
    "https://microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98",
    "https://microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient",
-   "https://microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future"
+   "https://microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future",
+   "https://microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn"
   ],
   "NVIDIA Research": [
    "https://blogs.nvidia.com/blog/open-models-icml-2026",
@@ -1785,7 +1790,8 @@
    "https://amazon.science/blog/mitra-v2-scaling-synthetic-pretraining-for-tabular-foundation-models",
    "https://amazon.science/blog/using-mathematics-to-validate-network-configurations",
    "https://amazon.science/blog/mathematical-proof-powered-by-ai-and-no-hallucinations",
-   "https://amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots"
+   "https://amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots",
+   "https://amazon.science/blog/toward-sample-efficient-agentic-post-training"
   ],
   "IBM Research": [
    "https://research.ibm.com/blog/preparing-chip-designers-for-the-nanostack-era",
@@ -1830,7 +1836,8 @@
    "https://research.ibm.com/blog/pelagos",
    "https://research.ibm.com/blog/sc26",
    "https://research.ibm.com/blog/how-low-sWaP-radar-is-making-sensing-smarter",
-   "https://research.ibm.com/blog/genesis-first-anniversary"
+   "https://research.ibm.com/blog/genesis-first-anniversary",
+   "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2781,7 +2788,12 @@
    "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
    "https://huggingface.co/blog/training-swarms",
    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "https://huggingface.co/blog/video-trainium3"
+   "https://huggingface.co/blog/video-trainium3",
+   "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "https://huggingface.co/blog/nvidia/autofa",
+   "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "https://huggingface.co/blog/allenai/olmicro",
+   "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3332,7 +3344,8 @@
    "https://anthropic.com/news/anthropic-prices-initial-public-offering",
    "https://anthropic.com/news/ipo-close",
    "https://anthropic.com/research/working-with-ai",
-   "https://anthropic.com/research/migrating-api-to-rust"
+   "https://anthropic.com/research/migrating-api-to-rust",
+   "https://anthropic.com/research/server-firmware-vulnerability"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3428,7 +3441,8 @@
    "https://mistral.ai/news/voxtral-3",
    "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering",
    "https://mistral.ai/news/mistral-large-4-oss",
-   "https://mistral.ai/news/build-with-studio"
+   "https://mistral.ai/news/build-with-studio",
+   "https://mistral.ai/news/mistral-multimodal-embed"
   ],
   "Allen AI": [
    "https://allenai.org/blog/molmo2fish",
@@ -3471,7 +3485,9 @@
    "https://allenai.org/blog/taylor-geospatial-partnership",
    "https://allenai.org/blog/theorizer-in-asta",
    "https://allenai.org/blog/robotrack",
-   "https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents"
+   "https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents",
+   "https://allenai.org/blog/beyond-the-model",
+   "https://allenai.org/blog/olmicro"
   ],
   "Thinking Machines": [
    "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights",
@@ -3617,7 +3633,9 @@
    "https://databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026",
    "https://databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents",
    "https://databricks.com/blog/agentic-cdp-data-modeling-data-foundation",
-   "https://databricks.com/blog/rethinking-read-replicas-lakebase-architecture"
+   "https://databricks.com/blog/rethinking-read-replicas-lakebase-architecture",
+   "https://databricks.com/blog/retention-context-trust-turning-observability-data-business-impact",
+   "https://databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4061,7 +4079,13 @@
    "https://github.com/bitcoin/bips/commit/335eaac0e80751d382952ba78b4b1149f10876a1",
    "https://github.com/bitcoin/bips/commit/0d99ffd39fdaf75209c43b1f8ec3fbbc23f10814",
    "https://github.com/bitcoin/bips/commit/4a0b997051395a85f2cd4e17b179181f8ddb2497",
-   "https://github.com/bitcoin/bips/commit/9f3d3bc6a60db16efbdc71ac8f7ea30217fc0c39"
+   "https://github.com/bitcoin/bips/commit/9f3d3bc6a60db16efbdc71ac8f7ea30217fc0c39",
+   "https://github.com/bitcoin/bips/commit/77d9900da94e864e9819564ef164f3d4c78b4d9e",
+   "https://github.com/bitcoin/bips/commit/f447972a630eb96f92c6cd1a4e7f201aef65250d",
+   "https://github.com/bitcoin/bips/commit/7c72af58fa0ebbdcce6c366e8a3dcef3f89ae218",
+   "https://github.com/bitcoin/bips/commit/a7de113e2c654b689d31b80c2cd5adeb8e665c9d",
+   "https://github.com/bitcoin/bips/commit/90ee142576127bb9b7eb184830d36459ff31e81a",
+   "https://github.com/bitcoin/bips/commit/cada162a0a5dbc0361e5924be26952ee1b2d16b9"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/open-source-bitcoin-multisig-coordinator-shared-signing-queue-hardware-wallets-live-signet-demo/2957",
@@ -4139,7 +4163,8 @@
    "https://delvingbitcoin.org/t/a-bitcoin-quantum-roadmap-combining-bip-361-and-pacts-to-preserve-ownership-rights/3122",
    "https://delvingbitcoin.org/t/exploiting-wallet-rebroadcast-to-link-addresses-to-node-ips-and-more/3123",
    "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128",
-   "https://delvingbitcoin.org/t/taprim-build-and-analyze-custom-taproot-spending-conditions/3133"
+   "https://delvingbitcoin.org/t/taprim-build-and-analyze-custom-taproot-spending-conditions/3133",
+   "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4375,10 +4400,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 53,
+  "Thinking Machines": 54,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 117,
+  "Solana News": 118,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4392,8 +4417,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
    "exact": true
   },
   "Google DeepMind": {
@@ -4402,13 +4427,13 @@
    "exact": true
   },
   "Google Research": {
-   "title": "Verifiable Social Reasoning for LLM Assistants",
-   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
    "exact": true
   },
   "Microsoft Research": {
-   "title": "Can AI help build a healthier future?",
-   "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
    "exact": true
   },
   "NVIDIA Research": {
@@ -4422,33 +4447,33 @@
    "exact": true
   },
   "Amazon Science": {
-   "title": "Lazy gas, hot gas, and a thousand robots",
-   "url": "https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots",
+   "title": "Toward sample-efficient agentic post-training",
+   "url": "https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training",
    "exact": true
   },
   "IBM Research": {
-   "title": "Celebrating the Genesis Mission's First Anniversary",
-   "url": "https://research.ibm.com/blog/genesis-first-anniversary?utm_medium=rss&utm_source=rss",
+   "title": "New Granite models help agents put documents to work",
+   "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "url": "https://huggingface.co/blog/video-trainium3",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
    "exact": true
   },
   "Anthropic": {
-   "title": "Migrating Api To Rust",
-   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+   "title": "Server Firmware Vulnerability",
+   "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
    "exact": false
   },
   "Mistral": {
-   "title": "Le Chonk brings the brains. Studio puts it to work.",
-   "url": "https://mistral.ai/news/build-with-studio/",
+   "title": "Introducing Mistral Multimodal Embed",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
    "exact": true
   },
   "Allen AI": {
-   "title": "Where scientists draw the line on AI agents",
-   "url": "https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "url": "https://allenai.org/blog/olmicro",
    "exact": true
   },
   "Thinking Machines": {
@@ -4457,8 +4482,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Rethinking read replicas for the lakebase architecture",
-   "url": "https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture",
+   "title": "Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse",
+   "url": "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4492,13 +4517,13 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "Merge pull request #2364 from bitcoin/2026-11-update-BIP-325-status",
-   "url": "https://github.com/bitcoin/bips/commit/9f3d3bc6a60db16efbdc71ac8f7ea30217fc0c39",
+   "title": "Merge pull request #2363 from jonatack/2026-11-update-BIP-394-status",
+   "url": "https://github.com/bitcoin/bips/commit/cada162a0a5dbc0361e5924be26952ee1b2d16b9",
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Taprim: Build and analyze custom Taproot spending conditions",
-   "url": "https://delvingbitcoin.org/t/taprim-build-and-analyze-custom-taproot-spending-conditions/3133",
+   "title": "Introducing NAEST: Watch-Only Wallets and Stealth Addresses for Post-Quantum Bitcoin",
+   "url": "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139",
    "exact": true
   },
   "a16z crypto": {
@@ -4524,21 +4549,26 @@
  },
  "weekly": {
   "since": 1795594497.9299912,
-  "runs": 15,
-  "sent": 24,
+  "runs": 16,
+  "sent": 49,
   "by_source": {
    "Google DeepMind": 1,
-   "Google Research": 1,
-   "Hugging Face (blog)": 7,
-   "Anthropic": 1,
+   "Google Research": 2,
+   "Hugging Face (blog)": 12,
+   "Anthropic": 2,
    "Solana SIMD": 3,
-   "Bitcoin BIPs": 2,
-   "Delving Bitcoin": 4,
+   "Bitcoin BIPs": 8,
+   "Delving Bitcoin": 5,
    "SEC Press Releases": 1,
-   "Allen AI": 1,
+   "Allen AI": 3,
    "Firedancer (releases)": 1,
-   "Databricks": 1,
-   "Bitcoin Optech": 1
+   "Databricks": 3,
+   "Bitcoin Optech": 1,
+   "OpenAI": 3,
+   "Microsoft Research": 1,
+   "Amazon Science": 1,
+   "IBM Research": 1,
+   "Mistral": 1
   }
  }
 }
