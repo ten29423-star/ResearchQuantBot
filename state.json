@@ -1754,7 +1754,8 @@
    "https://machinelearning.apple.com/research/private-evolution-clustering",
    "https://machinelearning.apple.com/research/split-scale-latent-3d",
    "https://machinelearning.apple.com/research/differentially-private-selection",
-   "https://machinelearning.apple.com/research/depth-pro-2-monocular"
+   "https://machinelearning.apple.com/research/depth-pro-2-monocular",
+   "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep"
   ],
   "Amazon Science": [
    "https://amazon.science/blog/can-we-change-an-ai-models-architecture-without-retraining-it-from-scratch",
@@ -3442,7 +3443,8 @@
    "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering",
    "https://mistral.ai/news/mistral-large-4-oss",
    "https://mistral.ai/news/build-with-studio",
-   "https://mistral.ai/news/mistral-multimodal-embed"
+   "https://mistral.ai/news/mistral-multimodal-embed",
+   "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"
   ],
   "Allen AI": [
    "https://allenai.org/blog/molmo2fish",
@@ -3635,7 +3637,10 @@
    "https://databricks.com/blog/agentic-cdp-data-modeling-data-foundation",
    "https://databricks.com/blog/rethinking-read-replicas-lakebase-architecture",
    "https://databricks.com/blog/retention-context-trust-turning-observability-data-business-impact",
-   "https://databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security"
+   "https://databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
+   "https://databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights",
+   "https://databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
+   "https://databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -3741,7 +3746,10 @@
    "https://github.com/solana-foundation/solana-improvement-documents/commit/44a4406237de1597ce56c1d106161dda950cbc68",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/e4d2b0e1c035385a65a96b3875e5b92af5df868e",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/1536c3eceda1779de191453246f939e53d8d7c94",
-   "https://github.com/solana-foundation/solana-improvement-documents/commit/7a56bc9241056930caa2312bf0c8790a6799bccf"
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/7a56bc9241056930caa2312bf0c8790a6799bccf",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/40a236e2d6027d4ed2d9eadb44db47303671b708",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/22864419d5cd57ba9bea0a004cc0aeda91cec489",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/8ffed2dd3805c2e2f4809c499105bbdf93efbdcb"
   ],
   "Helius": [
    "https://helius.dev/blog/agave-v4-3",
@@ -4085,7 +4093,9 @@
    "https://github.com/bitcoin/bips/commit/7c72af58fa0ebbdcce6c366e8a3dcef3f89ae218",
    "https://github.com/bitcoin/bips/commit/a7de113e2c654b689d31b80c2cd5adeb8e665c9d",
    "https://github.com/bitcoin/bips/commit/90ee142576127bb9b7eb184830d36459ff31e81a",
-   "https://github.com/bitcoin/bips/commit/cada162a0a5dbc0361e5924be26952ee1b2d16b9"
+   "https://github.com/bitcoin/bips/commit/cada162a0a5dbc0361e5924be26952ee1b2d16b9",
+   "https://github.com/bitcoin/bips/commit/133212ed50c1c51c281f5965f1606a542bc28f7b",
+   "https://github.com/bitcoin/bips/commit/8455d73ddfd763c1057e176d4919b0b061c786f6"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/open-source-bitcoin-multisig-coordinator-shared-signing-queue-hardware-wallets-live-signet-demo/2957",
@@ -4164,7 +4174,8 @@
    "https://delvingbitcoin.org/t/exploiting-wallet-rebroadcast-to-link-addresses-to-node-ips-and-more/3123",
    "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128",
    "https://delvingbitcoin.org/t/taprim-build-and-analyze-custom-taproot-spending-conditions/3133",
-   "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139"
+   "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139",
+   "https://delvingbitcoin.org/t/exnode-a-bitcoin-full-node-in-elixir-otp/3144"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4239,7 +4250,8 @@
    "https://a16zfrontier.com/posts/videos/ai-math-what-do-mathematicians-do",
    "https://a16zfrontier.com/posts/article/deceiving-ai-hacking-agents",
    "https://a16zfrontier.com/posts/article/ai-math-human-why",
-   "https://a16zfrontier.com/posts/article/300-books-to-read-gift-guide"
+   "https://a16zfrontier.com/posts/article/300-books-to-read-gift-guide",
+   "https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt"
   ],
   "SEC Press Releases": [
    "https://sec.gov/newsroom/press-releases/2026-105-sec-small-business-advisory-committee-discuss-ipo-modernization-regulation-crowdfunding",
@@ -4400,10 +4412,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 54,
+  "Thinking Machines": 55,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 118,
+  "Solana News": 119,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4442,8 +4454,8 @@
    "exact": true
   },
   "Apple ML Research": {
-   "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
-   "url": "https://machinelearning.apple.com/research/depth-pro-2-monocular",
+   "title": "Do Multimodal Models Imagine Electric Sheep?",
+   "url": "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep",
    "exact": true
   },
   "Amazon Science": {
@@ -4467,8 +4479,8 @@
    "exact": false
   },
   "Mistral": {
-   "title": "Introducing Mistral Multimodal Embed",
-   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "title": "Voxtral Transcribe 3: Under the hood.",
+   "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
    "exact": true
   },
   "Allen AI": {
@@ -4482,8 +4494,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse",
-   "url": "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
+   "title": "Securing Coding Agents with OpenShell and Databricks Lakewatch",
+   "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4502,8 +4514,8 @@
    "exact": true
   },
   "Solana SIMD": {
-   "title": "SIMD-0579: Keccak-p1600 syscall (#579)",
-   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/7a56bc9241056930caa2312bf0c8790a6799bccf",
+   "title": "SIMD-0645: SVM JIT intrinsics sol_multi3 (#645)",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/8ffed2dd3805c2e2f4809c499105bbdf93efbdcb",
    "exact": true
   },
   "Helius": {
@@ -4517,18 +4529,18 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "Merge pull request #2363 from jonatack/2026-11-update-BIP-394-status",
-   "url": "https://github.com/bitcoin/bips/commit/cada162a0a5dbc0361e5924be26952ee1b2d16b9",
+   "title": "Merge pull request #2365 from bitcoin/2026-11-update-BIP-461-status",
+   "url": "https://github.com/bitcoin/bips/commit/8455d73ddfd763c1057e176d4919b0b061c786f6",
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Introducing NAEST: Watch-Only Wallets and Stealth Addresses for Post-Quantum Bitcoin",
-   "url": "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139",
+   "title": "Exnode: a Bitcoin Full Node in Elixir/OTP",
+   "url": "https://delvingbitcoin.org/t/exnode-a-bitcoin-full-node-in-elixir-otp/3144",
    "exact": true
   },
   "a16z crypto": {
-   "title": "300+ books to read: A gift guide for curious readers",
-   "url": "https://a16zfrontier.com/posts/article/300-books-to-read-gift-guide/",
+   "title": "What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt",
+   "url": "https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt/",
    "exact": true
   },
   "SEC Press Releases": {
@@ -4549,26 +4561,28 @@
  },
  "weekly": {
   "since": 1795594497.9299912,
-  "runs": 16,
-  "sent": 49,
+  "runs": 17,
+  "sent": 61,
   "by_source": {
    "Google DeepMind": 1,
    "Google Research": 2,
    "Hugging Face (blog)": 12,
    "Anthropic": 2,
-   "Solana SIMD": 3,
-   "Bitcoin BIPs": 8,
-   "Delving Bitcoin": 5,
+   "Solana SIMD": 6,
+   "Bitcoin BIPs": 10,
+   "Delving Bitcoin": 6,
    "SEC Press Releases": 1,
    "Allen AI": 3,
    "Firedancer (releases)": 1,
-   "Databricks": 3,
+   "Databricks": 6,
    "Bitcoin Optech": 1,
    "OpenAI": 3,
    "Microsoft Research": 1,
    "Amazon Science": 1,
    "IBM Research": 1,
-   "Mistral": 1
+   "Mistral": 2,
+   "Apple ML Research": 1,
+   "a16z crypto": 1
   }
  }
 }
