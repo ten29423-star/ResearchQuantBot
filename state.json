@@ -1439,7 +1439,8 @@
    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
    "https://openai.com/business/customer-stories/smart-biz-it-dots",
    "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "https://openai.com/business/customer-stories/netomi-2026"
+   "https://openai.com/business/customer-stories/netomi-2026",
+   "https://openai.com/index/openai-aws-reinvent-2026"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1559,7 +1560,9 @@
    "https://deepmind.google/blog/genie-4-is-now-available",
    "https://deepmind.google/blog/introducing-gemini-4-neon",
    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-   "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity"
+   "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+   "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+   "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
   ],
   "Google Research": [
    "https://research.google/blog/does-better-work-always-mean-better-workers",
@@ -1838,7 +1841,9 @@
    "https://research.ibm.com/blog/sc26",
    "https://research.ibm.com/blog/how-low-sWaP-radar-is-making-sensing-smarter",
    "https://research.ibm.com/blog/genesis-first-anniversary",
-   "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work"
+   "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+   "https://research.ibm.com/blog/ponder-this-december-2026",
+   "https://research.ibm.com/blog/anthropic-pqc-security"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2794,7 +2799,9 @@
    "https://huggingface.co/blog/nvidia/autofa",
    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
    "https://huggingface.co/blog/allenai/olmicro",
-   "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+   "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "https://huggingface.co/blog/allenai/dr-tulu2"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3489,7 +3496,8 @@
    "https://allenai.org/blog/robotrack",
    "https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents",
    "https://allenai.org/blog/beyond-the-model",
-   "https://allenai.org/blog/olmicro"
+   "https://allenai.org/blog/olmicro",
+   "https://allenai.org/blog/dr-tulu2"
   ],
   "Thinking Machines": [
    "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights",
@@ -3640,7 +3648,10 @@
    "https://databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
    "https://databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights",
    "https://databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
-   "https://databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+   "https://databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
+   "https://databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
+   "https://databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
+   "https://databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -3653,7 +3664,8 @@
    "http://bair.berkeley.edu/blog/2026/01/10/information-driven-imaging",
    "http://bair.berkeley.edu/blog/2025/11/01/rl-without-td-learning",
    "http://bair.berkeley.edu/blog/2025/09/01/qwem-word2vec-theory",
-   "http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026"
+   "http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026",
+   "http://bair.berkeley.edu/blog/2026/12/02/fcs2"
   ],
   "Solana News": [
    "https://solana.com/news/payments-on-solana-september-2026-in-five-stories",
@@ -3749,7 +3761,10 @@
    "https://github.com/solana-foundation/solana-improvement-documents/commit/7a56bc9241056930caa2312bf0c8790a6799bccf",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/40a236e2d6027d4ed2d9eadb44db47303671b708",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/22864419d5cd57ba9bea0a004cc0aeda91cec489",
-   "https://github.com/solana-foundation/solana-improvement-documents/commit/8ffed2dd3805c2e2f4809c499105bbdf93efbdcb"
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/8ffed2dd3805c2e2f4809c499105bbdf93efbdcb",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/7ce5ed14a177a1473cb64e897404b98fd4081c4b",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/9aff56d713f8599714ac091b660cd7c818872105",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb"
   ],
   "Helius": [
    "https://helius.dev/blog/agave-v4-3",
@@ -3954,7 +3969,8 @@
    "https://helius.dev/blog/agave-v4-4",
    "https://helius.dev/blog/parsed-events-scan",
    "https://helius.dev/blog/solana-privacy-rings",
-   "https://helius.dev/blog/tower-bft-consensus"
+   "https://helius.dev/blog/tower-bft-consensus",
+   "https://helius.dev/blog/agave-v4-5"
   ],
   "Bitcoin Optech": [
    "https://bitcoinops.org/en/podcast/2026/10/06",
@@ -4175,7 +4191,8 @@
    "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128",
    "https://delvingbitcoin.org/t/taprim-build-and-analyze-custom-taproot-spending-conditions/3133",
    "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139",
-   "https://delvingbitcoin.org/t/exnode-a-bitcoin-full-node-in-elixir-otp/3144"
+   "https://delvingbitcoin.org/t/exnode-a-bitcoin-full-node-in-elixir-otp/3144",
+   "https://delvingbitcoin.org/t/stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans/3146"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4291,7 +4308,8 @@
    "https://sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
    "https://sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
    "https://sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail",
-   "https://sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting"
+   "https://sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+   "https://sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4369,7 +4387,8 @@
    "https://sec.gov/newsroom/speeches-statements/atkins-remarks-compliance-outreach-program-111926",
    "https://sec.gov/newsroom/speeches-statements/uyeda-remarks-american-bar-association-meeting-111926",
    "https://sec.gov/newsroom/speeches-statements/uyeda-statement-consolidated-audit-trail-112026",
-   "https://sec.gov/newsroom/speeches-statements/atkins-statement-proposal-restructure-consolidated-audit-trail-112026"
+   "https://sec.gov/newsroom/speeches-statements/atkins-statement-proposal-restructure-consolidated-audit-trail-112026",
+   "https://sec.gov/newsroom/speeches-statements/uyeda-remarks-2026-fia-asia-derivatives-conference-120226"
   ]
  },
  "feeds": {
@@ -4412,10 +4431,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 55,
+  "Thinking Machines": 56,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 119,
+  "Solana News": 120,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4429,13 +4448,13 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Netomi unlocks the agentic web for the enterprise",
-   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
    "exact": true
   },
   "Google DeepMind": {
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "exact": true
   },
   "Google Research": {
@@ -4464,13 +4483,13 @@
    "exact": true
   },
   "IBM Research": {
-   "title": "New Granite models help agents put documents to work",
-   "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work?utm_medium=rss&utm_source=rss",
+   "title": "What Anthropic’s new research means for PQC",
+   "url": "https://research.ibm.com/blog/anthropic-pqc-security?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "State of Open Source on Hugging Face: Fall 2026",
-   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
    "exact": true
   },
   "Anthropic": {
@@ -4484,8 +4503,8 @@
    "exact": true
   },
   "Allen AI": {
-   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-   "url": "https://allenai.org/blog/olmicro",
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://allenai.org/blog/dr-tulu2",
    "exact": true
   },
   "Thinking Machines": {
@@ -4494,13 +4513,13 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Securing Coding Agents with OpenShell and Databricks Lakewatch",
-   "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
+   "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
+   "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
    "exact": true
   },
   "BAIR (Berkeley)": {
-   "title": "BAIR at CoRL 2026",
-   "url": "http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+   "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
    "exact": true
   },
   "Solana News": {
@@ -4514,13 +4533,13 @@
    "exact": true
   },
   "Solana SIMD": {
-   "title": "SIMD-0645: SVM JIT intrinsics sol_multi3 (#645)",
-   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/8ffed2dd3805c2e2f4809c499105bbdf93efbdcb",
+   "title": "rewards: Use live block commission collector (#700)",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb",
    "exact": true
   },
   "Helius": {
-   "title": "Tower BFT: Solana's Original Consensus Protocol",
-   "url": "https://www.helius.dev/blog/tower-bft-consensus",
+   "title": "Agave 4.5 Update: All You Need to Know",
+   "url": "https://www.helius.dev/blog/agave-v4-5",
    "exact": true
   },
   "Bitcoin Optech": {
@@ -4534,8 +4553,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Exnode: a Bitcoin Full Node in Elixir/OTP",
-   "url": "https://delvingbitcoin.org/t/exnode-a-bitcoin-full-node-in-elixir-otp/3144",
+   "title": "Stratum Local: A Binary Local Mining Protocol for Home Miners and LANs",
+   "url": "https://delvingbitcoin.org/t/stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans/3146",
    "exact": true
   },
   "a16z crypto": {
@@ -4544,8 +4563,8 @@
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
    "exact": true
   },
   "SEC Trading Suspensions": {
@@ -4554,35 +4573,15 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Statement on Proposal to Restructure the Consolidated Audit Trail",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-proposal-restructure-consolidated-audit-trail-112026",
+   "title": "Remarks at the 2026 FIA Asia Derivatives Conference",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-2026-fia-asia-derivatives-conference-120226",
    "exact": true
   }
  },
  "weekly": {
-  "since": 1795594497.9299912,
-  "runs": 17,
-  "sent": 61,
-  "by_source": {
-   "Google DeepMind": 1,
-   "Google Research": 2,
-   "Hugging Face (blog)": 12,
-   "Anthropic": 2,
-   "Solana SIMD": 6,
-   "Bitcoin BIPs": 10,
-   "Delving Bitcoin": 6,
-   "SEC Press Releases": 1,
-   "Allen AI": 3,
-   "Firedancer (releases)": 1,
-   "Databricks": 6,
-   "Bitcoin Optech": 1,
-   "OpenAI": 3,
-   "Microsoft Research": 1,
-   "Amazon Science": 1,
-   "IBM Research": 1,
-   "Mistral": 2,
-   "Apple ML Research": 1,
-   "a16z crypto": 1
-  }
+  "since": 1796216070.5399377,
+  "runs": 0,
+  "sent": 0,
+  "by_source": {}
  }
 }
