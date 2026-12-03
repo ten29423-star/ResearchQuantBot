@@ -1440,7 +1440,15 @@
    "https://openai.com/business/customer-stories/smart-biz-it-dots",
    "https://openai.com/index/people-must-remain-in-control-of-the-future",
    "https://openai.com/business/customer-stories/netomi-2026",
-   "https://openai.com/index/openai-aws-reinvent-2026"
+   "https://openai.com/index/openai-aws-reinvent-2026",
+   "https://openai.com/business/customer-stories/momentic",
+   "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "https://openai.com/business/customer-stories/godaddy",
+   "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "https://openai.com/index/expanding-our-salesforce-partnership",
+   "https://openai.com/business/customer-stories/leave-a-nest",
+   "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "https://openai.com/business/customer-stories/intuit"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1562,7 +1570,8 @@
    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
-   "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+   "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+   "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate"
   ],
   "Google Research": [
    "https://research.google/blog/does-better-work-always-mean-better-workers",
@@ -1758,7 +1767,10 @@
    "https://machinelearning.apple.com/research/split-scale-latent-3d",
    "https://machinelearning.apple.com/research/differentially-private-selection",
    "https://machinelearning.apple.com/research/depth-pro-2-monocular",
-   "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep"
+   "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep",
+   "https://machinelearning.apple.com/research/tide-token-embedding",
+   "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+   "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning"
   ],
   "Amazon Science": [
    "https://amazon.science/blog/can-we-change-an-ai-models-architecture-without-retraining-it-from-scratch",
@@ -1843,7 +1855,9 @@
    "https://research.ibm.com/blog/genesis-first-anniversary",
    "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
    "https://research.ibm.com/blog/ponder-this-december-2026",
-   "https://research.ibm.com/blog/anthropic-pqc-security"
+   "https://research.ibm.com/blog/anthropic-pqc-security",
+   "https://research.ibm.com/blog/ai-for-quantum-code",
+   "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2801,7 +2815,12 @@
    "https://huggingface.co/blog/allenai/olmicro",
    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "https://huggingface.co/blog/allenai/dr-tulu2"
+   "https://huggingface.co/blog/allenai/dr-tulu2",
+   "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "https://huggingface.co/blog/voice-code-bench",
+   "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "https://huggingface.co/blog/allenai/molmoweb2",
+   "https://huggingface.co/blog/qvac/visionpsy2-blog"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3353,7 +3372,10 @@
    "https://anthropic.com/news/ipo-close",
    "https://anthropic.com/research/working-with-ai",
    "https://anthropic.com/research/migrating-api-to-rust",
-   "https://anthropic.com/research/server-firmware-vulnerability"
+   "https://anthropic.com/research/server-firmware-vulnerability",
+   "https://anthropic.com/research/wellbeing-ai-use",
+   "https://anthropic.com/research/finding-logic-bugs",
+   "https://anthropic.com/news/joint-statement-post-quantum-cryptography"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3451,7 +3473,11 @@
    "https://mistral.ai/news/mistral-large-4-oss",
    "https://mistral.ai/news/build-with-studio",
    "https://mistral.ai/news/mistral-multimodal-embed",
-   "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"
+   "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+   "https://mistral.ai/news/glm-5-4",
+   "https://mistral.ai/news/content-authenticity",
+   "https://mistral.ai/news/keyrings-textorca-watermark",
+   "https://mistral.ai/news/mistral-crash-dynamics"
   ],
   "Allen AI": [
    "https://allenai.org/blog/molmo2fish",
@@ -3497,7 +3523,8 @@
    "https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents",
    "https://allenai.org/blog/beyond-the-model",
    "https://allenai.org/blog/olmicro",
-   "https://allenai.org/blog/dr-tulu2"
+   "https://allenai.org/blog/dr-tulu2",
+   "https://allenai.org/blog/molmoweb2"
   ],
   "Thinking Machines": [
    "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights",
@@ -3651,7 +3678,13 @@
    "https://databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
    "https://databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
    "https://databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
-   "https://databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi"
+   "https://databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
+   "https://databricks.com/blog/scaling-oncology-data-extraction-databricks",
+   "https://databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+   "https://databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
+   "https://databricks.com/blog/data-driven-approach-ai-governance",
+   "https://databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+   "https://databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4111,7 +4144,17 @@
    "https://github.com/bitcoin/bips/commit/90ee142576127bb9b7eb184830d36459ff31e81a",
    "https://github.com/bitcoin/bips/commit/cada162a0a5dbc0361e5924be26952ee1b2d16b9",
    "https://github.com/bitcoin/bips/commit/133212ed50c1c51c281f5965f1606a542bc28f7b",
-   "https://github.com/bitcoin/bips/commit/8455d73ddfd763c1057e176d4919b0b061c786f6"
+   "https://github.com/bitcoin/bips/commit/8455d73ddfd763c1057e176d4919b0b061c786f6",
+   "https://github.com/bitcoin/bips/commit/235421b3af8d540b33d2595da4d66b8a422c36f4",
+   "https://github.com/bitcoin/bips/commit/e3952b5ce74569e60605155307b043375ac64a4f",
+   "https://github.com/bitcoin/bips/commit/ab6e87d4b9ea2784b5727bd481e8d3381e1f6017",
+   "https://github.com/bitcoin/bips/commit/ef01e3fa98f1458137752aae9f7715bd7431defc",
+   "https://github.com/bitcoin/bips/commit/032f4e1ecb2c62e2b5633d61f6144fb9811f9a49",
+   "https://github.com/bitcoin/bips/commit/7f62087ef574acd4ffb4b56b7e753418fdf9d8d7",
+   "https://github.com/bitcoin/bips/commit/5fd96e901f0e92c94ed22d6f8e38222384fede09",
+   "https://github.com/bitcoin/bips/commit/4b3f0cec30215d2fb7d71534237c4785093d6c9a",
+   "https://github.com/bitcoin/bips/commit/eb74838c839085b4ea22bd9d7170e9b88f65ab5b",
+   "https://github.com/bitcoin/bips/commit/13283d7a644ba8e98efe41b937e921aa25328352"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/open-source-bitcoin-multisig-coordinator-shared-signing-queue-hardware-wallets-live-signet-demo/2957",
@@ -4192,7 +4235,8 @@
    "https://delvingbitcoin.org/t/taprim-build-and-analyze-custom-taproot-spending-conditions/3133",
    "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139",
    "https://delvingbitcoin.org/t/exnode-a-bitcoin-full-node-in-elixir-otp/3144",
-   "https://delvingbitcoin.org/t/stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans/3146"
+   "https://delvingbitcoin.org/t/stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans/3146",
+   "https://delvingbitcoin.org/t/the-lightning-dev-mailing-list-as-readable-threads-2015-to-2024/3154"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4309,7 +4353,8 @@
    "https://sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
    "https://sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail",
    "https://sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
-   "https://sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
+   "https://sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "https://sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4388,7 +4433,8 @@
    "https://sec.gov/newsroom/speeches-statements/uyeda-remarks-american-bar-association-meeting-111926",
    "https://sec.gov/newsroom/speeches-statements/uyeda-statement-consolidated-audit-trail-112026",
    "https://sec.gov/newsroom/speeches-statements/atkins-statement-proposal-restructure-consolidated-audit-trail-112026",
-   "https://sec.gov/newsroom/speeches-statements/uyeda-remarks-2026-fia-asia-derivatives-conference-120226"
+   "https://sec.gov/newsroom/speeches-statements/uyeda-remarks-2026-fia-asia-derivatives-conference-120226",
+   "https://sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326"
   ]
  },
  "feeds": {
@@ -4431,10 +4477,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 56,
+  "Thinking Machines": 57,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 120,
+  "Solana News": 121,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4448,13 +4494,13 @@
  },
  "last": {
   "OpenAI": {
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
    "exact": true
   },
   "Google DeepMind": {
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
    "exact": true
   },
   "Google Research": {
@@ -4473,8 +4519,8 @@
    "exact": true
   },
   "Apple ML Research": {
-   "title": "Do Multimodal Models Imagine Electric Sheep?",
-   "url": "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep",
+   "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+   "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
    "exact": true
   },
   "Amazon Science": {
@@ -4483,28 +4529,28 @@
    "exact": true
   },
   "IBM Research": {
-   "title": "What Anthropic’s new research means for PQC",
-   "url": "https://research.ibm.com/blog/anthropic-pqc-security?utm_medium=rss&utm_source=rss",
+   "title": "First light brings High NA EUV research to Albany",
+   "url": "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
    "exact": true
   },
   "Anthropic": {
-   "title": "Server Firmware Vulnerability",
-   "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+   "title": "Joint Statement Post Quantum Cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
    "exact": false
   },
   "Mistral": {
-   "title": "Voxtral Transcribe 3: Under the hood.",
-   "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+   "title": "Introducing Mistral Crash Dynamics.",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
    "exact": true
   },
   "Allen AI": {
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://allenai.org/blog/dr-tulu2",
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "url": "https://allenai.org/blog/molmoweb2",
    "exact": true
   },
   "Thinking Machines": {
@@ -4513,8 +4559,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
-   "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
+   "title": "Efficient column updates: add and update columns 10x faster",
+   "url": "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4548,13 +4594,13 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "Merge pull request #2365 from bitcoin/2026-11-update-BIP-461-status",
-   "url": "https://github.com/bitcoin/bips/commit/8455d73ddfd763c1057e176d4919b0b061c786f6",
+   "title": "Merge pull request #2376 from devdavidejesus/bip360-pqc-vectors",
+   "url": "https://github.com/bitcoin/bips/commit/13283d7a644ba8e98efe41b937e921aa25328352",
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Stratum Local: A Binary Local Mining Protocol for Home Miners and LANs",
-   "url": "https://delvingbitcoin.org/t/stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans/3146",
+   "title": "The lightning-dev mailing list as readable threads, 2015 to 2024",
+   "url": "https://delvingbitcoin.org/t/the-lightning-dev-mailing-list-as-readable-threads-2015-to-2024/3154",
    "exact": true
   },
   "a16z crypto": {
@@ -4563,8 +4609,8 @@
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
    "exact": true
   },
   "SEC Trading Suspensions": {
@@ -4573,15 +4619,29 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Remarks at the 2026 FIA Asia Derivatives Conference",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-2026-fia-asia-derivatives-conference-120226",
+   "title": "Opening Remarks at the Investor Advisory Committee Meeting",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326",
    "exact": true
   }
  },
  "weekly": {
   "since": 1796216070.5399377,
-  "runs": 0,
-  "sent": 0,
-  "by_source": {}
+  "runs": 1,
+  "sent": 46,
+  "by_source": {
+   "OpenAI": 8,
+   "Google DeepMind": 1,
+   "Apple ML Research": 3,
+   "IBM Research": 2,
+   "Hugging Face (blog)": 5,
+   "Anthropic": 3,
+   "Mistral": 4,
+   "Allen AI": 1,
+   "Databricks": 6,
+   "Bitcoin BIPs": 10,
+   "Delving Bitcoin": 1,
+   "SEC Press Releases": 1,
+   "SEC Speeches & Statements": 1
+  }
  }
 }
