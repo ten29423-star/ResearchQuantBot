@@ -1450,7 +1450,8 @@
    "https://openai.com/index/the-demand-for-frontier-intelligence",
    "https://openai.com/business/customer-stories/intuit",
    "https://openai.com/business/customer-stories/pillsbury",
-   "https://openai.com/index/how-we-measure-alignment"
+   "https://openai.com/index/how-we-measure-alignment",
+   "https://openai.com/index/expanding-ai-access-california-government"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1693,7 +1694,8 @@
    "https://research.google/blog/supercharging-transformer-residual-connections",
    "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants",
    "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
-   "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
+   "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+   "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales"
   ],
   "Microsoft Research": [
    "https://microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring",
@@ -1864,7 +1866,8 @@
    "https://research.ibm.com/blog/ponder-this-december-2026",
    "https://research.ibm.com/blog/anthropic-pqc-security",
    "https://research.ibm.com/blog/ai-for-quantum-code",
-   "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany"
+   "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany",
+   "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2829,7 +2832,8 @@
    "https://huggingface.co/blog/allenai/molmoweb2",
    "https://huggingface.co/blog/qvac/visionpsy2-blog",
    "https://huggingface.co/blog/allenai/molmo3",
-   "https://huggingface.co/blog/qwen4"
+   "https://huggingface.co/blog/qwen4",
+   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -4046,7 +4050,8 @@
    "https://bitcoinops.org/en/podcast/2026/11/17",
    "https://bitcoinops.org/en/newsletters/2026/11/20",
    "https://bitcoinops.org/en/podcast/2026/11/24",
-   "https://bitcoinops.org/en/newsletters/2026/11/27"
+   "https://bitcoinops.org/en/newsletters/2026/11/27",
+   "https://bitcoinops.org/en/newsletters/2026/12/04"
   ],
   "Bitcoin BIPs": [
    "https://github.com/bitcoin/bips/commit/927b6de9915c9262615a6399de51b200f81e5aa4",
@@ -4258,7 +4263,9 @@
    "https://delvingbitcoin.org/t/exnode-a-bitcoin-full-node-in-elixir-otp/3144",
    "https://delvingbitcoin.org/t/stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans/3146",
    "https://delvingbitcoin.org/t/the-lightning-dev-mailing-list-as-readable-threads-2015-to-2024/3154",
-   "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166"
+   "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166",
+   "https://delvingbitcoin.org/t/ownership-continuity-attestations-for-post-quantum-migration-hash-based-no-consensus-changes/3173",
+   "https://delvingbitcoin.org/t/on-muscling-the-crypto-agility-iq-of-the-community/3186"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4334,7 +4341,8 @@
    "https://a16zfrontier.com/posts/article/deceiving-ai-hacking-agents",
    "https://a16zfrontier.com/posts/article/ai-math-human-why",
    "https://a16zfrontier.com/posts/article/300-books-to-read-gift-guide",
-   "https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt"
+   "https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt",
+   "https://a16zfrontier.com/posts/papers-journals-whitepapers/comment-letter-sec-response-to-transfer-agent-rules"
   ],
   "SEC Press Releases": [
    "https://sec.gov/newsroom/press-releases/2026-105-sec-small-business-advisory-committee-discuss-ipo-modernization-regulation-crowdfunding",
@@ -4376,7 +4384,9 @@
    "https://sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail",
    "https://sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
    "https://sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-   "https://sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
+   "https://sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "https://sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+   "https://sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4502,10 +4512,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 58,
+  "Thinking Machines": 59,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 122,
+  "Solana News": 123,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4519,8 +4529,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
    "exact": true
   },
   "Google DeepMind": {
@@ -4529,8 +4539,8 @@
    "exact": true
   },
   "Google Research": {
-   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
    "exact": true
   },
   "Microsoft Research": {
@@ -4554,13 +4564,13 @@
    "exact": true
   },
   "IBM Research": {
-   "title": "First light brings High NA EUV research to Albany",
-   "url": "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany?utm_medium=rss&utm_source=rss",
+   "title": "IBM is open sourcing CoFrNets",
+   "url": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "url": "https://huggingface.co/blog/qwen4",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "exact": true
   },
   "Anthropic": {
@@ -4614,8 +4624,8 @@
    "exact": true
   },
   "Bitcoin Optech": {
-   "title": "Bitcoin Optech Newsletter #433",
-   "url": "https://bitcoinops.org/en/newsletters/2026/11/27/",
+   "title": "Bitcoin Optech Newsletter #434",
+   "url": "https://bitcoinops.org/en/newsletters/2026/12/04/",
    "exact": true
   },
   "Bitcoin BIPs": {
@@ -4624,18 +4634,18 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Joint statement on post-quantum signature prioritization",
-   "url": "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166",
+   "title": "On muscling the crypto-agility IQ of the community",
+   "url": "https://delvingbitcoin.org/t/on-muscling-the-crypto-agility-iq-of-the-community/3186",
    "exact": true
   },
   "a16z crypto": {
-   "title": "What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt",
-   "url": "https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt/",
+   "title": "Comment Letter: SEC response to transfer agent rules",
+   "url": "https://a16zfrontier.com/posts/papers-journals-whitepapers/comment-letter-sec-response-to-transfer-agent-rules/",
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
    "exact": true
   },
   "SEC Trading Suspensions": {
@@ -4651,25 +4661,27 @@
  },
  "weekly": {
   "since": 1796216070.5399377,
-  "runs": 2,
-  "sent": 71,
+  "runs": 3,
+  "sent": 81,
   "by_source": {
-   "OpenAI": 10,
+   "OpenAI": 11,
    "Google DeepMind": 1,
    "Apple ML Research": 6,
-   "IBM Research": 2,
-   "Hugging Face (blog)": 7,
+   "IBM Research": 3,
+   "Hugging Face (blog)": 8,
    "Anthropic": 5,
    "Mistral": 4,
    "Allen AI": 2,
    "Databricks": 10,
    "Bitcoin BIPs": 14,
-   "Delving Bitcoin": 2,
-   "SEC Press Releases": 1,
+   "Delving Bitcoin": 4,
+   "SEC Press Releases": 3,
    "SEC Speeches & Statements": 4,
-   "Google Research": 1,
+   "Google Research": 2,
    "Amazon Science": 1,
-   "Solana SIMD": 1
+   "Solana SIMD": 1,
+   "Bitcoin Optech": 1,
+   "a16z crypto": 1
   }
  }
 }
