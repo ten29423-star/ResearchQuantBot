@@ -1452,7 +1452,8 @@
    "https://openai.com/business/customer-stories/pillsbury",
    "https://openai.com/index/how-we-measure-alignment",
    "https://openai.com/index/expanding-ai-access-california-government",
-   "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+   "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "https://openai.com/index/joint-statement-recent-advances-cryptography"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -4296,7 +4297,8 @@
    "https://delvingbitcoin.org/t/on-muscling-the-crypto-agility-iq-of-the-community/3186",
    "https://delvingbitcoin.org/t/after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now/3197",
    "https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199",
-   "https://delvingbitcoin.org/t/missing-a-migration-deadline-should-not-cost-you-your-bitcoin/3225"
+   "https://delvingbitcoin.org/t/missing-a-migration-deadline-should-not-cost-you-your-bitcoin/3225",
+   "https://delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4544,10 +4546,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 62,
+  "Thinking Machines": 63,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 126,
+  "Solana News": 127,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4561,8 +4563,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "exact": true
   },
   "Google DeepMind": {
@@ -4666,8 +4668,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Missing a migration deadline should not cost you your Bitcoin",
-   "url": "https://delvingbitcoin.org/t/missing-a-migration-deadline-should-not-cost-you-your-bitcoin/3225",
+   "title": "Practical Quantum Safe Bitcoin",
+   "url": "https://delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228",
    "exact": true
   },
   "a16z crypto": {
@@ -4693,10 +4695,10 @@
  },
  "weekly": {
   "since": 1796216070.5399377,
-  "runs": 6,
-  "sent": 113,
+  "runs": 7,
+  "sent": 115,
   "by_source": {
-   "OpenAI": 12,
+   "OpenAI": 13,
    "Google DeepMind": 1,
    "Apple ML Research": 7,
    "IBM Research": 4,
@@ -4706,7 +4708,7 @@
    "Allen AI": 2,
    "Databricks": 13,
    "Bitcoin BIPs": 23,
-   "Delving Bitcoin": 7,
+   "Delving Bitcoin": 8,
    "SEC Press Releases": 3,
    "SEC Speeches & Statements": 4,
    "Google Research": 2,
