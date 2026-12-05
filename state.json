@@ -3725,7 +3725,17 @@
    "http://bair.berkeley.edu/blog/2025/11/01/rl-without-td-learning",
    "http://bair.berkeley.edu/blog/2025/09/01/qwem-word2vec-theory",
    "http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026",
-   "http://bair.berkeley.edu/blog/2026/12/02/fcs2"
+   "http://bair.berkeley.edu/blog/2026/12/02/fcs2",
+   "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning",
+   "https://bair.berkeley.edu/blog/2026/07/01/grads-2026",
+   "https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what",
+   "https://bair.berkeley.edu/blog/2026/07/26/abbel",
+   "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
+   "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026",
+   "https://bair.berkeley.edu/blog/2026/12/02/peel",
+   "https://bair.berkeley.edu/blog/2026/12/03/fcs2",
+   "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026",
+   "https://bair.berkeley.edu/blog/2026/12/05/fantasticml"
   ],
   "Solana News": [
    "https://solana.com/news/payments-on-solana-september-2026-in-five-stories",
@@ -4281,7 +4291,9 @@
    "https://delvingbitcoin.org/t/the-lightning-dev-mailing-list-as-readable-threads-2015-to-2024/3154",
    "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166",
    "https://delvingbitcoin.org/t/ownership-continuity-attestations-for-post-quantum-migration-hash-based-no-consensus-changes/3173",
-   "https://delvingbitcoin.org/t/on-muscling-the-crypto-agility-iq-of-the-community/3186"
+   "https://delvingbitcoin.org/t/on-muscling-the-crypto-agility-iq-of-the-community/3186",
+   "https://delvingbitcoin.org/t/after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now/3197",
+   "https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4528,10 +4540,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 60,
+  "Thinking Machines": 61,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 124,
+  "Solana News": 125,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4615,8 +4627,8 @@
    "exact": true
   },
   "BAIR (Berkeley)": {
-   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-   "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+   "title": "Fantastic ML Discoveries and Where to Find Them",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
    "exact": true
   },
   "Solana News": {
@@ -4650,8 +4662,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "On muscling the crypto-agility IQ of the community",
-   "url": "https://delvingbitcoin.org/t/on-muscling-the-crypto-agility-iq-of-the-community/3186",
+   "title": "2009. a 5 year exit for the early P2PK coins instead of a freeze, and P2PK spend stats 2018-2026",
+   "url": "https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199",
    "exact": true
   },
   "a16z crypto": {
@@ -4677,8 +4689,8 @@
  },
  "weekly": {
   "since": 1796216070.5399377,
-  "runs": 4,
-  "sent": 97,
+  "runs": 5,
+  "sent": 109,
   "by_source": {
    "OpenAI": 12,
    "Google DeepMind": 1,
@@ -4690,14 +4702,15 @@
    "Allen AI": 2,
    "Databricks": 13,
    "Bitcoin BIPs": 23,
-   "Delving Bitcoin": 4,
+   "Delving Bitcoin": 6,
    "SEC Press Releases": 3,
    "SEC Speeches & Statements": 4,
    "Google Research": 2,
    "Amazon Science": 2,
    "Solana SIMD": 1,
    "Bitcoin Optech": 1,
-   "a16z crypto": 1
+   "a16z crypto": 1,
+   "BAIR (Berkeley)": 10
   }
  }
 }
