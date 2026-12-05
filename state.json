@@ -1451,7 +1451,8 @@
    "https://openai.com/business/customer-stories/intuit",
    "https://openai.com/business/customer-stories/pillsbury",
    "https://openai.com/index/how-we-measure-alignment",
-   "https://openai.com/index/expanding-ai-access-california-government"
+   "https://openai.com/index/expanding-ai-access-california-government",
+   "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1816,7 +1817,8 @@
    "https://amazon.science/blog/mathematical-proof-powered-by-ai-and-no-hallucinations",
    "https://amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots",
    "https://amazon.science/blog/toward-sample-efficient-agentic-post-training",
-   "https://amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted"
+   "https://amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+   "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
   ],
   "IBM Research": [
    "https://research.ibm.com/blog/preparing-chip-designers-for-the-nanostack-era",
@@ -1867,7 +1869,8 @@
    "https://research.ibm.com/blog/anthropic-pqc-security",
    "https://research.ibm.com/blog/ai-for-quantum-code",
    "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany",
-   "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets"
+   "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets",
+   "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -3390,7 +3393,8 @@
    "https://anthropic.com/research/finding-logic-bugs",
    "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
    "https://anthropic.com/research/honeytokens",
-   "https://anthropic.com/research/2026-midterms"
+   "https://anthropic.com/research/2026-midterms",
+   "https://anthropic.com/research/measuring-capabilities-pacing-frontier"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3704,7 +3708,10 @@
    "https://databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
    "https://databricks.com/blog/build-end-end-ml-workflows-genie-code",
    "https://databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
-   "https://databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration"
+   "https://databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
+   "https://databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+   "https://databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+   "https://databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4180,7 +4187,16 @@
    "https://github.com/bitcoin/bips/commit/acd33b48908c6f9795e17de026acc1dd1690c4d4",
    "https://github.com/bitcoin/bips/commit/78255e0eb44953ad8d2541b87e0e492a10b63e09",
    "https://github.com/bitcoin/bips/commit/da6d908cf14264a16622040b3299a592de779e70",
-   "https://github.com/bitcoin/bips/commit/1c7f8c0385d6984efd52e6e05f9cc087f9608b54"
+   "https://github.com/bitcoin/bips/commit/1c7f8c0385d6984efd52e6e05f9cc087f9608b54",
+   "https://github.com/bitcoin/bips/commit/f40146f416eb5a578b36c0abdc3df160f6b59ce9",
+   "https://github.com/bitcoin/bips/commit/bd0998bc4d917135c341f96205804df3e4d8677b",
+   "https://github.com/bitcoin/bips/commit/270354bf9ac1e43e0a7d4d8db33150cd8aa1dbc4",
+   "https://github.com/bitcoin/bips/commit/522de122b3c934039e19ff5936755b44a530d391",
+   "https://github.com/bitcoin/bips/commit/bddfb99100ea6c3320d392f71d3102c33c2e997c",
+   "https://github.com/bitcoin/bips/commit/8d36efb3e056bce8ad90fa2e792645ac764e979e",
+   "https://github.com/bitcoin/bips/commit/3042727b17535e6040792fbb480eae40fa0274d5",
+   "https://github.com/bitcoin/bips/commit/7fe006f14ae9fc562fc30f61f7ff4f252e9ffb05",
+   "https://github.com/bitcoin/bips/commit/c597d68e983096f623817c9feb1692d46722eb89"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/open-source-bitcoin-multisig-coordinator-shared-signing-queue-hardware-wallets-live-signet-demo/2957",
@@ -4512,10 +4528,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 59,
+  "Thinking Machines": 60,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 123,
+  "Solana News": 124,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4529,8 +4545,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Expanding AI access for California’s public servants",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "exact": true
   },
   "Google DeepMind": {
@@ -4559,13 +4575,13 @@
    "exact": true
   },
   "Amazon Science": {
-   "title": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
-   "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+   "title": "Introducing Chronos-3: Steering forecasts with natural language",
+   "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
    "exact": true
   },
   "IBM Research": {
-   "title": "IBM is open sourcing CoFrNets",
-   "url": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets?utm_medium=rss&utm_source=rss",
+   "title": "A lightweight way to steer AI models carries a hidden cost",
+   "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
@@ -4574,8 +4590,8 @@
    "exact": true
   },
   "Anthropic": {
-   "title": "2026 Midterms",
-   "url": "https://www.anthropic.com/research/2026-midterms",
+   "title": "Measuring Capabilities Pacing Frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
    "exact": false
   },
   "Mistral": {
@@ -4594,8 +4610,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
-   "url": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
+   "title": "Fair and adaptive admission control for multi-tenant systems",
+   "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4629,8 +4645,8 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "Merge pull request #2383 from NicolasDorier/bip78-remove-btcpay-imple…",
-   "url": "https://github.com/bitcoin/bips/commit/1c7f8c0385d6984efd52e6e05f9cc087f9608b54",
+   "title": "Merge pull request #2323 from fametrano/bip352-malleated-p2pkh-vector",
+   "url": "https://github.com/bitcoin/bips/commit/c597d68e983096f623817c9feb1692d46722eb89",
    "exact": true
   },
   "Delving Bitcoin": {
@@ -4661,24 +4677,24 @@
  },
  "weekly": {
   "since": 1796216070.5399377,
-  "runs": 3,
-  "sent": 81,
+  "runs": 4,
+  "sent": 97,
   "by_source": {
-   "OpenAI": 11,
+   "OpenAI": 12,
    "Google DeepMind": 1,
    "Apple ML Research": 6,
-   "IBM Research": 3,
+   "IBM Research": 4,
    "Hugging Face (blog)": 8,
-   "Anthropic": 5,
+   "Anthropic": 6,
    "Mistral": 4,
    "Allen AI": 2,
-   "Databricks": 10,
-   "Bitcoin BIPs": 14,
+   "Databricks": 13,
+   "Bitcoin BIPs": 23,
    "Delving Bitcoin": 4,
    "SEC Press Releases": 3,
    "SEC Speeches & Statements": 4,
    "Google Research": 2,
-   "Amazon Science": 1,
+   "Amazon Science": 2,
    "Solana SIMD": 1,
    "Bitcoin Optech": 1,
    "a16z crypto": 1
