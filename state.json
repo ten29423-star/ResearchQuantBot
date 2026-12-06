@@ -4299,7 +4299,11 @@
    "https://delvingbitcoin.org/t/after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now/3197",
    "https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199",
    "https://delvingbitcoin.org/t/missing-a-migration-deadline-should-not-cost-you-your-bitcoin/3225",
-   "https://delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228"
+   "https://delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228",
+   "https://delvingbitcoin.org/t/a-static-page-that-tells-if-an-addresss-key-is-already-public-and-at-least-129-973-btc-behind-keys-shown-only-on-bitcoin-cash/3255",
+   "https://delvingbitcoin.org/t/post-quantum-succession-for-outputs-that-cannot-migrate-heirs-delegates-and-the-bip-361-cutoff/3261",
+   "https://delvingbitcoin.org/t/discussion-a-pre-announced-opt-in-chain-split-as-the-endgame-for-quantum-vulnerable-legacy-outputs/3265",
+   "https://delvingbitcoin.org/t/making-bitcoin-and-elliptic-curve-assets-quantum-safe-a-comprehensive-migration-roadmap/3266"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4547,10 +4551,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 64,
+  "Thinking Machines": 65,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 128,
+  "Solana News": 129,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4669,8 +4673,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Practical Quantum Safe Bitcoin",
-   "url": "https://delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228",
+   "title": "Making Bitcoin and Elliptic-Curve Assets Quantum-Safe: A Comprehensive Migration Roadmap",
+   "url": "https://delvingbitcoin.org/t/making-bitcoin-and-elliptic-curve-assets-quantum-safe-a-comprehensive-migration-roadmap/3266",
    "exact": true
   },
   "a16z crypto": {
@@ -4696,8 +4700,8 @@
  },
  "weekly": {
   "since": 1796216070.5399377,
-  "runs": 8,
-  "sent": 116,
+  "runs": 9,
+  "sent": 120,
   "by_source": {
    "OpenAI": 13,
    "Google DeepMind": 1,
@@ -4709,7 +4713,7 @@
    "Allen AI": 2,
    "Databricks": 13,
    "Bitcoin BIPs": 24,
-   "Delving Bitcoin": 8,
+   "Delving Bitcoin": 12,
    "SEC Press Releases": 3,
    "SEC Speeches & Statements": 4,
    "Google Research": 2,
