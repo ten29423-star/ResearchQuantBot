@@ -4209,7 +4209,8 @@
    "https://github.com/bitcoin/bips/commit/8d36efb3e056bce8ad90fa2e792645ac764e979e",
    "https://github.com/bitcoin/bips/commit/3042727b17535e6040792fbb480eae40fa0274d5",
    "https://github.com/bitcoin/bips/commit/7fe006f14ae9fc562fc30f61f7ff4f252e9ffb05",
-   "https://github.com/bitcoin/bips/commit/c597d68e983096f623817c9feb1692d46722eb89"
+   "https://github.com/bitcoin/bips/commit/c597d68e983096f623817c9feb1692d46722eb89",
+   "https://github.com/bitcoin/bips/commit/8a959f1c18583398b56f5e727c26ce2d2619020e"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/open-source-bitcoin-multisig-coordinator-shared-signing-queue-hardware-wallets-live-signet-demo/2957",
@@ -4546,10 +4547,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 63,
+  "Thinking Machines": 64,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 127,
+  "Solana News": 128,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4663,8 +4664,8 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "Merge pull request #2323 from fametrano/bip352-malleated-p2pkh-vector",
-   "url": "https://github.com/bitcoin/bips/commit/c597d68e983096f623817c9feb1692d46722eb89",
+   "title": "BIP-85: Nostr application should error for reserved index (#2287)",
+   "url": "https://github.com/bitcoin/bips/commit/8a959f1c18583398b56f5e727c26ce2d2619020e",
    "exact": true
   },
   "Delving Bitcoin": {
@@ -4695,8 +4696,8 @@
  },
  "weekly": {
   "since": 1796216070.5399377,
-  "runs": 7,
-  "sent": 115,
+  "runs": 8,
+  "sent": 116,
   "by_source": {
    "OpenAI": 13,
    "Google DeepMind": 1,
@@ -4707,7 +4708,7 @@
    "Mistral": 4,
    "Allen AI": 2,
    "Databricks": 13,
-   "Bitcoin BIPs": 23,
+   "Bitcoin BIPs": 24,
    "Delving Bitcoin": 8,
    "SEC Press Releases": 3,
    "SEC Speeches & Statements": 4,
