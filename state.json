@@ -1872,7 +1872,9 @@
    "https://research.ibm.com/blog/ai-for-quantum-code",
    "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany",
    "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets",
-   "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost"
+   "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost",
+   "https://research.ibm.com/blog/how-atomic-clocks-keep-time",
+   "https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2838,7 +2840,8 @@
    "https://huggingface.co/blog/qvac/visionpsy2-blog",
    "https://huggingface.co/blog/allenai/molmo3",
    "https://huggingface.co/blog/qwen4",
-   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "https://huggingface.co/blog/harness-adapters-for-all"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -4071,7 +4074,8 @@
    "https://bitcoinops.org/en/newsletters/2026/11/20",
    "https://bitcoinops.org/en/podcast/2026/11/24",
    "https://bitcoinops.org/en/newsletters/2026/11/27",
-   "https://bitcoinops.org/en/newsletters/2026/12/04"
+   "https://bitcoinops.org/en/newsletters/2026/12/04",
+   "https://bitcoinops.org/en/podcast/2026/12/01"
   ],
   "Bitcoin BIPs": [
    "https://github.com/bitcoin/bips/commit/927b6de9915c9262615a6399de51b200f81e5aa4",
@@ -4304,7 +4308,9 @@
    "https://delvingbitcoin.org/t/post-quantum-succession-for-outputs-that-cannot-migrate-heirs-delegates-and-the-bip-361-cutoff/3261",
    "https://delvingbitcoin.org/t/discussion-a-pre-announced-opt-in-chain-split-as-the-endgame-for-quantum-vulnerable-legacy-outputs/3265",
    "https://delvingbitcoin.org/t/making-bitcoin-and-elliptic-curve-assets-quantum-safe-a-comprehensive-migration-roadmap/3266",
-   "https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288"
+   "https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288",
+   "https://delvingbitcoin.org/t/a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains/3255",
+   "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4552,10 +4558,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 67,
+  "Thinking Machines": 68,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 131,
+  "Solana News": 132,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4604,13 +4610,13 @@
    "exact": true
   },
   "IBM Research": {
-   "title": "A lightweight way to steer AI models carries a hidden cost",
-   "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost?utm_medium=rss&utm_source=rss",
+   "title": "Dynamic short convolutions: a new primitive for transformers",
+   "url": "https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Ash: a leading Physical AI model built for the edge",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "title": "Harness Adapters for All, Now!",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
    "exact": true
   },
   "Anthropic": {
@@ -4664,8 +4670,8 @@
    "exact": true
   },
   "Bitcoin Optech": {
-   "title": "Bitcoin Optech Newsletter #434",
-   "url": "https://bitcoinops.org/en/newsletters/2026/12/04/",
+   "title": "Bitcoin Optech Newsletter #433 Recap Podcast",
+   "url": "https://bitcoinops.org/en/podcast/2026/12/01/",
    "exact": true
   },
   "Bitcoin BIPs": {
@@ -4674,8 +4680,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Separate leaf types for ECC and PQC scripts",
-   "url": "https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288",
+   "title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
+   "url": "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306",
    "exact": true
   },
   "a16z crypto": {
@@ -4701,26 +4707,26 @@
  },
  "weekly": {
   "since": 1796216070.5399377,
-  "runs": 11,
-  "sent": 121,
+  "runs": 12,
+  "sent": 127,
   "by_source": {
    "OpenAI": 13,
    "Google DeepMind": 1,
    "Apple ML Research": 7,
-   "IBM Research": 4,
-   "Hugging Face (blog)": 8,
+   "IBM Research": 6,
+   "Hugging Face (blog)": 9,
    "Anthropic": 7,
    "Mistral": 4,
    "Allen AI": 2,
    "Databricks": 13,
    "Bitcoin BIPs": 24,
-   "Delving Bitcoin": 13,
+   "Delving Bitcoin": 15,
    "SEC Press Releases": 3,
    "SEC Speeches & Statements": 4,
    "Google Research": 2,
    "Amazon Science": 2,
    "Solana SIMD": 1,
-   "Bitcoin Optech": 1,
+   "Bitcoin Optech": 2,
    "a16z crypto": 2,
    "BAIR (Berkeley)": 10
   }
