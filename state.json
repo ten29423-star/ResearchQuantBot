@@ -1781,7 +1781,8 @@
    "https://machinelearning.apple.com/research/informative-point-selection",
    "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
    "https://machinelearning.apple.com/research/fastframes-video-generation",
-   "https://machinelearning.apple.com/research/core-contextual-representations"
+   "https://machinelearning.apple.com/research/core-contextual-representations",
+   "https://machinelearning.apple.com/research/rubrics-privileged-information"
   ],
   "Amazon Science": [
    "https://amazon.science/blog/can-we-change-an-ai-models-architecture-without-retraining-it-from-scratch",
@@ -3400,7 +3401,9 @@
    "https://anthropic.com/research/honeytokens",
    "https://anthropic.com/research/2026-midterms",
    "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
-   "https://anthropic.com/news/joint-statement-cryptography"
+   "https://anthropic.com/news/joint-statement-cryptography",
+   "https://anthropic.com/research/working-papers/2026-03",
+   "https://anthropic.com/research/social-science-rct"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3550,7 +3553,8 @@
    "https://allenai.org/blog/olmicro",
    "https://allenai.org/blog/dr-tulu2",
    "https://allenai.org/blog/molmoweb2",
-   "https://allenai.org/blog/molmo3"
+   "https://allenai.org/blog/molmo3",
+   "https://allenai.org/blog/weather-downscaling"
   ],
   "Thinking Machines": [
    "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights",
@@ -3717,7 +3721,10 @@
    "https://databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
    "https://databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
    "https://databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
-   "https://databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems"
+   "https://databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+   "https://databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data",
+   "https://databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie",
+   "https://databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4214,7 +4221,8 @@
    "https://github.com/bitcoin/bips/commit/3042727b17535e6040792fbb480eae40fa0274d5",
    "https://github.com/bitcoin/bips/commit/7fe006f14ae9fc562fc30f61f7ff4f252e9ffb05",
    "https://github.com/bitcoin/bips/commit/c597d68e983096f623817c9feb1692d46722eb89",
-   "https://github.com/bitcoin/bips/commit/8a959f1c18583398b56f5e727c26ce2d2619020e"
+   "https://github.com/bitcoin/bips/commit/8a959f1c18583398b56f5e727c26ce2d2619020e",
+   "https://github.com/bitcoin/bips/commit/0eb2775bd8fffe05fabc61a6a263db0f9f503a1a"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/open-source-bitcoin-multisig-coordinator-shared-signing-queue-hardware-wallets-live-signet-demo/2957",
@@ -4310,7 +4318,8 @@
    "https://delvingbitcoin.org/t/making-bitcoin-and-elliptic-curve-assets-quantum-safe-a-comprehensive-migration-roadmap/3266",
    "https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288",
    "https://delvingbitcoin.org/t/a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains/3255",
-   "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306"
+   "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306",
+   "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4432,7 +4441,9 @@
    "https://sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
    "https://sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
    "https://sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-   "https://sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
+   "https://sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "https://sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+   "https://sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4515,7 +4526,9 @@
    "https://sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326",
    "https://sec.gov/newsroom/speeches-statements/uyeda-remarks-investor-advisory-committee-meeting-120326",
    "https://sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
-   "https://sec.gov/newsroom/speeches-statements/atkins-remarks-new-york-bar-association-120326"
+   "https://sec.gov/newsroom/speeches-statements/atkins-remarks-new-york-bar-association-120326",
+   "https://sec.gov/newsroom/speeches-statements/atkins-statement-commencement-overnight-trading-120726-statement-commencement-overnight-trading-us-exchanges",
+   "https://sec.gov/newsroom/speeches-statements/hohl-statement-aicpa-conference-120726"
   ]
  },
  "feeds": {
@@ -4558,10 +4571,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 68,
+  "Thinking Machines": 69,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 132,
+  "Solana News": 133,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4600,8 +4613,8 @@
    "exact": true
   },
   "Apple ML Research": {
-   "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
-   "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+   "title": "Rubrics as Privileged Information for Open-Ended Generation",
+   "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
    "exact": true
   },
   "Amazon Science": {
@@ -4620,8 +4633,8 @@
    "exact": true
   },
   "Anthropic": {
-   "title": "Joint Statement Cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "title": "Social Science Rct",
+   "url": "https://www.anthropic.com/research/social-science-rct",
    "exact": false
   },
   "Mistral": {
@@ -4630,8 +4643,8 @@
    "exact": true
   },
   "Allen AI": {
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "url": "https://allenai.org/blog/molmo3",
+   "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
+   "url": "https://allenai.org/blog/weather-downscaling",
    "exact": true
   },
   "Thinking Machines": {
@@ -4640,8 +4653,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Fair and adaptive admission control for multi-tenant systems",
-   "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+   "title": "Accelerating Vector Search in the Lakehouse with Vector Optimization",
+   "url": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4675,13 +4688,13 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "BIP-85: Nostr application should error for reserved index (#2287)",
-   "url": "https://github.com/bitcoin/bips/commit/8a959f1c18583398b56f5e727c26ce2d2619020e",
+   "title": "BIP445: FROST Signing Protocol for BIP340 Signatures (#2070)",
+   "url": "https://github.com/bitcoin/bips/commit/0eb2775bd8fffe05fabc61a6a263db0f9f503a1a",
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
-   "url": "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306",
+   "title": "Design for a Bitcoin cryptography upgrade",
+   "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
    "exact": true
   },
   "a16z crypto": {
@@ -4690,8 +4703,8 @@
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
    "exact": true
   },
   "SEC Trading Suspensions": {
@@ -4700,29 +4713,29 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Breaking with the Proxy Voting Status Quo",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-remarks-new-york-bar-association-120326",
+   "title": "Statement in Connection With the 2026 AICPA Conference on Current SEC and PCAOB Developments",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-aicpa-conference-120726",
    "exact": true
   }
  },
  "weekly": {
   "since": 1796216070.5399377,
-  "runs": 12,
-  "sent": 127,
+  "runs": 13,
+  "sent": 140,
   "by_source": {
    "OpenAI": 13,
    "Google DeepMind": 1,
-   "Apple ML Research": 7,
+   "Apple ML Research": 8,
    "IBM Research": 6,
    "Hugging Face (blog)": 9,
-   "Anthropic": 7,
+   "Anthropic": 9,
    "Mistral": 4,
-   "Allen AI": 2,
-   "Databricks": 13,
-   "Bitcoin BIPs": 24,
-   "Delving Bitcoin": 15,
-   "SEC Press Releases": 3,
-   "SEC Speeches & Statements": 4,
+   "Allen AI": 3,
+   "Databricks": 16,
+   "Bitcoin BIPs": 25,
+   "Delving Bitcoin": 16,
+   "SEC Press Releases": 5,
+   "SEC Speeches & Statements": 6,
    "Google Research": 2,
    "Amazon Science": 2,
    "Solana SIMD": 1,
