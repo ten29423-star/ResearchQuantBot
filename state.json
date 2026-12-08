@@ -1453,7 +1453,8 @@
    "https://openai.com/index/how-we-measure-alignment",
    "https://openai.com/index/expanding-ai-access-california-government",
    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "https://openai.com/index/joint-statement-recent-advances-cryptography"
+   "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "https://openai.com/index/millennium-expands-openai-access"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1875,7 +1876,9 @@
    "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets",
    "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost",
    "https://research.ibm.com/blog/how-atomic-clocks-keep-time",
-   "https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers"
+   "https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers",
+   "https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running",
+   "https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2842,7 +2845,8 @@
    "https://huggingface.co/blog/allenai/molmo3",
    "https://huggingface.co/blog/qwen4",
    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "https://huggingface.co/blog/harness-adapters-for-all"
+   "https://huggingface.co/blog/harness-adapters-for-all",
+   "https://huggingface.co/blog/ssh-post-quantum"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -4319,7 +4323,9 @@
    "https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288",
    "https://delvingbitcoin.org/t/a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains/3255",
    "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306",
-   "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338"
+   "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+   "https://delvingbitcoin.org/t/end-to-end-encrypted-payer-notes-for-lnurl-pay-and-bolt12/3368",
+   "https://delvingbitcoin.org/t/contested-recovery-protecting-vulnerable-bitcoin-without-freezing-it/3374"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4443,7 +4449,9 @@
    "https://sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
    "https://sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
    "https://sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-   "https://sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
+   "https://sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+   "https://sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "https://sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4528,7 +4536,10 @@
    "https://sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
    "https://sec.gov/newsroom/speeches-statements/atkins-remarks-new-york-bar-association-120326",
    "https://sec.gov/newsroom/speeches-statements/atkins-statement-commencement-overnight-trading-120726-statement-commencement-overnight-trading-us-exchanges",
-   "https://sec.gov/newsroom/speeches-statements/hohl-statement-aicpa-conference-120726"
+   "https://sec.gov/newsroom/speeches-statements/hohl-statement-aicpa-conference-120726",
+   "https://sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-financial-responsibility-120726-statement-proposed-amendments-financial-responsibility-rules-broker-dealers",
+   "https://sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets",
+   "https://sec.gov/newsroom/speeches-statements/atkins-remarks-blockchain-association-120826"
   ]
  },
  "feeds": {
@@ -4571,10 +4582,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 69,
+  "Thinking Machines": 70,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 133,
+  "Solana News": 134,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4588,8 +4599,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
    "exact": true
   },
   "Google DeepMind": {
@@ -4623,13 +4634,13 @@
    "exact": true
   },
   "IBM Research": {
-   "title": "Dynamic short convolutions: a new primitive for transformers",
-   "url": "https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers?utm_medium=rss&utm_source=rss",
+   "title": "Making 3D nanostack transistors the future of chip scaling",
+   "url": "https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Harness Adapters for All, Now!",
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "title": "Post-quantum SSH on the Hub",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
    "exact": true
   },
   "Anthropic": {
@@ -4693,8 +4704,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Design for a Bitcoin cryptography upgrade",
-   "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+   "title": "Contested Recovery: Protecting Vulnerable Bitcoin Without Freezing It",
+   "url": "https://delvingbitcoin.org/t/contested-recovery-protecting-vulnerable-bitcoin-without-freezing-it/3374",
    "exact": true
   },
   "a16z crypto": {
@@ -4703,8 +4714,8 @@
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
    "exact": true
   },
   "SEC Trading Suspensions": {
@@ -4713,29 +4724,29 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Statement in Connection With the 2026 AICPA Conference on Current SEC and PCAOB Developments",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-aicpa-conference-120726",
+   "title": "Remarks at the Blockchain Association Policy Summit",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-remarks-blockchain-association-120826",
    "exact": true
   }
  },
  "weekly": {
   "since": 1796216070.5399377,
-  "runs": 13,
-  "sent": 140,
+  "runs": 14,
+  "sent": 151,
   "by_source": {
-   "OpenAI": 13,
+   "OpenAI": 14,
    "Google DeepMind": 1,
    "Apple ML Research": 8,
-   "IBM Research": 6,
-   "Hugging Face (blog)": 9,
+   "IBM Research": 8,
+   "Hugging Face (blog)": 10,
    "Anthropic": 9,
    "Mistral": 4,
    "Allen AI": 3,
    "Databricks": 16,
    "Bitcoin BIPs": 25,
-   "Delving Bitcoin": 16,
-   "SEC Press Releases": 5,
-   "SEC Speeches & Statements": 6,
+   "Delving Bitcoin": 18,
+   "SEC Press Releases": 7,
+   "SEC Speeches & Statements": 9,
    "Google Research": 2,
    "Amazon Science": 2,
    "Solana SIMD": 1,
