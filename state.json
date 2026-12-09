@@ -1454,7 +1454,9 @@
    "https://openai.com/index/expanding-ai-access-california-government",
    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "https://openai.com/index/millennium-expands-openai-access"
+   "https://openai.com/index/millennium-expands-openai-access",
+   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "https://openai.com/index/vulnerability-response-with-ai"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1577,7 +1579,8 @@
    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-   "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate"
+   "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images"
   ],
   "Google Research": [
    "https://research.google/blog/does-better-work-always-mean-better-workers",
@@ -1698,7 +1701,8 @@
    "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants",
    "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
-   "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales"
+   "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+   "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo"
   ],
   "Microsoft Research": [
    "https://microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring",
@@ -1878,7 +1882,8 @@
    "https://research.ibm.com/blog/how-atomic-clocks-keep-time",
    "https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers",
    "https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running",
-   "https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling"
+   "https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling",
+   "https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2846,7 +2851,8 @@
    "https://huggingface.co/blog/qwen4",
    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "https://huggingface.co/blog/harness-adapters-for-all",
-   "https://huggingface.co/blog/ssh-post-quantum"
+   "https://huggingface.co/blog/ssh-post-quantum",
+   "https://huggingface.co/blog/allenai/specter3"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3407,7 +3413,8 @@
    "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
    "https://anthropic.com/news/joint-statement-cryptography",
    "https://anthropic.com/research/working-papers/2026-03",
-   "https://anthropic.com/research/social-science-rct"
+   "https://anthropic.com/research/social-science-rct",
+   "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3558,7 +3565,8 @@
    "https://allenai.org/blog/dr-tulu2",
    "https://allenai.org/blog/molmoweb2",
    "https://allenai.org/blog/molmo3",
-   "https://allenai.org/blog/weather-downscaling"
+   "https://allenai.org/blog/weather-downscaling",
+   "https://allenai.org/blog/specter3"
   ],
   "Thinking Machines": [
    "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights",
@@ -3728,7 +3736,11 @@
    "https://databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
    "https://databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data",
    "https://databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie",
-   "https://databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization"
+   "https://databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+   "https://databricks.com/blog/your-next-growth-channel-bring-your-app-databricks-marketplace",
+   "https://databricks.com/blog/sql-supply-chain-scanner-gets-sequel",
+   "https://databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
+   "https://databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -3800,7 +3812,8 @@
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.10.7",
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.10.8",
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.0",
-   "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.1"
+   "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.1",
+   "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.3"
   ],
   "Solana SIMD": [
    "https://github.com/solana-foundation/solana-improvement-documents/commit/f1f6c8b05dc205552d3c290a854a438392701107",
@@ -4086,7 +4099,8 @@
    "https://bitcoinops.org/en/podcast/2026/11/24",
    "https://bitcoinops.org/en/newsletters/2026/11/27",
    "https://bitcoinops.org/en/newsletters/2026/12/04",
-   "https://bitcoinops.org/en/podcast/2026/12/01"
+   "https://bitcoinops.org/en/podcast/2026/12/01",
+   "https://bitcoinops.org/en/podcast/2026/12/08"
   ],
   "Bitcoin BIPs": [
    "https://github.com/bitcoin/bips/commit/927b6de9915c9262615a6399de51b200f81e5aa4",
@@ -4539,7 +4553,8 @@
    "https://sec.gov/newsroom/speeches-statements/hohl-statement-aicpa-conference-120726",
    "https://sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-financial-responsibility-120726-statement-proposed-amendments-financial-responsibility-rules-broker-dealers",
    "https://sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets",
-   "https://sec.gov/newsroom/speeches-statements/atkins-remarks-blockchain-association-120826"
+   "https://sec.gov/newsroom/speeches-statements/atkins-remarks-blockchain-association-120826",
+   "https://sec.gov/newsroom/speeches-statements/abero-remarks-blockchain-association-120826"
   ]
  },
  "feeds": {
@@ -4582,10 +4597,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 70,
+  "Thinking Machines": 71,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 134,
+  "Solana News": 135,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4599,18 +4614,18 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
    "exact": true
   },
   "Google DeepMind": {
-   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
    "exact": true
   },
   "Google Research": {
-   "title": "Commitment tuning: Training reasoning models without annotated rationales",
-   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
    "exact": true
   },
   "Microsoft Research": {
@@ -4634,18 +4649,18 @@
    "exact": true
   },
   "IBM Research": {
-   "title": "Making 3D nanostack transistors the future of chip scaling",
-   "url": "https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling?utm_medium=rss&utm_source=rss",
+   "title": "Remembering Paul Horn, who helped shape modern computing",
+   "url": "https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Post-quantum SSH on the Hub",
-   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "url": "https://huggingface.co/blog/allenai/specter3",
    "exact": true
   },
   "Anthropic": {
-   "title": "Social Science Rct",
-   "url": "https://www.anthropic.com/research/social-science-rct",
+   "title": "New Dwarf Planet Hidden In Public Data",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
    "exact": false
   },
   "Mistral": {
@@ -4654,8 +4669,8 @@
    "exact": true
   },
   "Allen AI": {
-   "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
-   "url": "https://allenai.org/blog/weather-downscaling",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "url": "https://allenai.org/blog/specter3",
    "exact": true
   },
   "Thinking Machines": {
@@ -4664,8 +4679,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Accelerating Vector Search in the Lakehouse with Vector Optimization",
-   "url": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+   "title": "Spark is now the best engine for batch and real-time processing",
+   "url": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4679,8 +4694,8 @@
    "exact": true
   },
   "Firedancer (releases)": {
-   "title": "Firedancer Mainnet Release v26.11.1",
-   "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.1",
+   "title": "Firedancer Mainnet Release v26.11.3",
+   "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.3",
    "exact": true
   },
   "Solana SIMD": {
@@ -4694,8 +4709,8 @@
    "exact": true
   },
   "Bitcoin Optech": {
-   "title": "Bitcoin Optech Newsletter #433 Recap Podcast",
-   "url": "https://bitcoinops.org/en/podcast/2026/12/01/",
+   "title": "Bitcoin Optech Newsletter #434 Recap Podcast",
+   "url": "https://bitcoinops.org/en/podcast/2026/12/08/",
    "exact": true
   },
   "Bitcoin BIPs": {
@@ -4724,35 +4739,36 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Remarks at the Blockchain Association Policy Summit",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-remarks-blockchain-association-120826",
+   "title": "What Changes When Lending Moves Onchain?",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/abero-remarks-blockchain-association-120826",
    "exact": true
   }
  },
  "weekly": {
   "since": 1796216070.5399377,
-  "runs": 14,
-  "sent": 151,
+  "runs": 15,
+  "sent": 166,
   "by_source": {
-   "OpenAI": 14,
-   "Google DeepMind": 1,
+   "OpenAI": 16,
+   "Google DeepMind": 2,
    "Apple ML Research": 8,
-   "IBM Research": 8,
-   "Hugging Face (blog)": 10,
-   "Anthropic": 9,
+   "IBM Research": 9,
+   "Hugging Face (blog)": 11,
+   "Anthropic": 10,
    "Mistral": 4,
-   "Allen AI": 3,
-   "Databricks": 16,
+   "Allen AI": 4,
+   "Databricks": 20,
    "Bitcoin BIPs": 25,
    "Delving Bitcoin": 18,
    "SEC Press Releases": 7,
-   "SEC Speeches & Statements": 9,
-   "Google Research": 2,
+   "SEC Speeches & Statements": 10,
+   "Google Research": 3,
    "Amazon Science": 2,
    "Solana SIMD": 1,
-   "Bitcoin Optech": 2,
+   "Bitcoin Optech": 3,
    "a16z crypto": 2,
-   "BAIR (Berkeley)": 10
+   "BAIR (Berkeley)": 10,
+   "Firedancer (releases)": 1
   }
  }
 }
