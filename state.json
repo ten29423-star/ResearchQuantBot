@@ -1883,7 +1883,8 @@
    "https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers",
    "https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running",
    "https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling",
-   "https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing"
+   "https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing",
+   "https://research.ibm.com/blog/q4bio-2-0"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2852,7 +2853,8 @@
    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "https://huggingface.co/blog/harness-adapters-for-all",
    "https://huggingface.co/blog/ssh-post-quantum",
-   "https://huggingface.co/blog/allenai/specter3"
+   "https://huggingface.co/blog/allenai/specter3",
+   "https://huggingface.co/blog/recall-eval"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -4597,10 +4599,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 71,
+  "Thinking Machines": 72,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 135,
+  "Solana News": 136,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4649,13 +4651,13 @@
    "exact": true
   },
   "IBM Research": {
-   "title": "Remembering Paul Horn, who helped shape modern computing",
-   "url": "https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing?utm_medium=rss&utm_source=rss",
+   "title": "Wellcome Leap launches Quantum for Bio 2.0, IBM to support",
+   "url": "https://research.ibm.com/blog/q4bio-2-0?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "url": "https://huggingface.co/blog/allenai/specter3",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "url": "https://huggingface.co/blog/recall-eval",
    "exact": true
   },
   "Anthropic": {
@@ -4745,30 +4747,9 @@
   }
  },
  "weekly": {
-  "since": 1796216070.5399377,
-  "runs": 15,
-  "sent": 166,
-  "by_source": {
-   "OpenAI": 16,
-   "Google DeepMind": 2,
-   "Apple ML Research": 8,
-   "IBM Research": 9,
-   "Hugging Face (blog)": 11,
-   "Anthropic": 10,
-   "Mistral": 4,
-   "Allen AI": 4,
-   "Databricks": 20,
-   "Bitcoin BIPs": 25,
-   "Delving Bitcoin": 18,
-   "SEC Press Releases": 7,
-   "SEC Speeches & Statements": 10,
-   "Google Research": 3,
-   "Amazon Science": 2,
-   "Solana SIMD": 1,
-   "Bitcoin Optech": 3,
-   "a16z crypto": 2,
-   "BAIR (Berkeley)": 10,
-   "Firedancer (releases)": 1
-  }
+  "since": 1796827249.3280685,
+  "runs": 0,
+  "sent": 0,
+  "by_source": {}
  }
 }
