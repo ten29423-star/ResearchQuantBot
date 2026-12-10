@@ -1459,7 +1459,11 @@
    "https://openai.com/index/vulnerability-response-with-ai",
    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
    "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "https://openai.com/index/violence-interventions-in-chatgpt"
+   "https://openai.com/index/violence-interventions-in-chatgpt",
+   "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "https://openai.com/policies/au-privacy-information",
+   "https://openai.com/index/honoring-human-rights-defenders",
+   "https://openai.com/index/investing-in-san-francisco-housing"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1583,7 +1587,9 @@
    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
    "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
-   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images"
+   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+   "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+   "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"
   ],
   "Google Research": [
    "https://research.google/blog/does-better-work-always-mean-better-workers",
@@ -1791,7 +1797,10 @@
    "https://machinelearning.apple.com/research/fastframes-video-generation",
    "https://machinelearning.apple.com/research/core-contextual-representations",
    "https://machinelearning.apple.com/research/rubrics-privileged-information",
-   "https://machinelearning.apple.com/research/persistent-awareness-external-memory"
+   "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+   "https://machinelearning.apple.com/research/astra-bench",
+   "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+   "https://machinelearning.apple.com/research/unified-framework-probability-estimation"
   ],
   "Amazon Science": [
    "https://amazon.science/blog/can-we-change-an-ai-models-architecture-without-retraining-it-from-scratch",
@@ -1830,7 +1839,9 @@
    "https://amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots",
    "https://amazon.science/blog/toward-sample-efficient-agentic-post-training",
    "https://amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
-   "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+   "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "https://amazon.science/blog/shoring-up-the-automationbench-benchmark",
+   "https://amazon.science/blog/formally-verifying-authorization-decisions-with-verus"
   ],
   "IBM Research": [
    "https://research.ibm.com/blog/preparing-chip-designers-for-the-nanostack-era",
@@ -1888,7 +1899,8 @@
    "https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running",
    "https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling",
    "https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing",
-   "https://research.ibm.com/blog/q4bio-2-0"
+   "https://research.ibm.com/blog/q4bio-2-0",
+   "https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2860,7 +2872,13 @@
    "https://huggingface.co/blog/allenai/specter3",
    "https://huggingface.co/blog/recall-eval",
    "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+   "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "https://huggingface.co/blog/color-speech",
+   "https://huggingface.co/blog/phonon-15-languages",
+   "https://huggingface.co/blog/qvac/transcribepsy2",
+   "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3425,7 +3443,9 @@
    "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
    "https://anthropic.com/research/working-papers/2026-02",
    "https://anthropic.com/research/working-papers/2026-01",
-   "https://anthropic.com/research/multi-agent-governance"
+   "https://anthropic.com/research/multi-agent-governance",
+   "https://anthropic.com/research/working-papers/2026-04",
+   "https://anthropic.com/research/acceleration-in-ai-capabilities"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3577,7 +3597,8 @@
    "https://allenai.org/blog/molmoweb2",
    "https://allenai.org/blog/molmo3",
    "https://allenai.org/blog/weather-downscaling",
-   "https://allenai.org/blog/specter3"
+   "https://allenai.org/blog/specter3",
+   "https://allenai.org/blog/google-cloud-neurips"
   ],
   "Thinking Machines": [
    "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights",
@@ -3754,7 +3775,10 @@
    "https://databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
    "https://databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
    "https://databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse",
-   "https://databricks.com/blog/running-real-time-analytics-directly-postgres-storage"
+   "https://databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
+   "https://databricks.com/blog/genie-for-financial-services",
+   "https://databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+   "https://databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4363,7 +4387,14 @@
    "https://delvingbitcoin.org/t/roundtable-a-protocol-for-multisig-coordination-over-public-nostr-relays/3451",
    "https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454",
    "https://delvingbitcoin.org/t/simply-modernized-bitcoin-cryptography/3459",
-   "https://delvingbitcoin.org/t/hybrid-post-quantum-onion-routing-for-lightning-network/3473"
+   "https://delvingbitcoin.org/t/hybrid-post-quantum-onion-routing-for-lightning-network/3473",
+   "https://delvingbitcoin.org/t/a-system-overview-for-near-term-proof-of-inference-for-bitcoin/3480",
+   "https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485",
+   "https://delvingbitcoin.org/t/covenants-can-smooth-a-pq-migration-but-cannot-make-it-cheap/3489",
+   "https://delvingbitcoin.org/t/shorter-combined-secp256k1-p-521-signatures/3493",
+   "https://delvingbitcoin.org/t/a-two-phases-approach-to-the-potential-cryptography-upgrade/3495",
+   "https://delvingbitcoin.org/t/back-of-the-clanker-math-attacking-eec-takes-how-long-and-costs-how-much/3508",
+   "https://delvingbitcoin.org/t/why-users-won-t-migrate-from-secp256k1/3514"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4490,7 +4521,8 @@
    "https://sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
    "https://sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
    "https://sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-   "https://sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+   "https://sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "https://sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4581,7 +4613,9 @@
    "https://sec.gov/newsroom/speeches-statements/atkins-remarks-blockchain-association-120826",
    "https://sec.gov/newsroom/speeches-statements/abero-remarks-blockchain-association-120826",
    "https://sec.gov/newsroom/speeches-statements/woodcock-120926-statement-jurys-verdict-trial-jonathan-farber-aarif-jamani",
-   "https://sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926"
+   "https://sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926",
+   "https://sec.gov/newsroom/speeches-statements/uyeda-statement-recordkeeping-rule-121026-statement-channel-communications-safe-harbor-amendments-investment-advisers-recordkeeping-rule",
+   "https://sec.gov/newsroom/speeches-statements/atkins-channel-121026-statement-proposed-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
   ]
  },
  "feeds": {
@@ -4624,10 +4658,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 73,
+  "Thinking Machines": 74,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 137,
+  "Solana News": 138,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4641,13 +4675,13 @@
  },
  "last": {
   "OpenAI": {
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
    "exact": true
   },
   "Google DeepMind": {
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
    "exact": true
   },
   "Google Research": {
@@ -4666,28 +4700,28 @@
    "exact": true
   },
   "Apple ML Research": {
-   "title": "AI Agents Need Persistent Awareness, Not Just External Memory",
-   "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+   "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+   "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
    "exact": true
   },
   "Amazon Science": {
-   "title": "Introducing Chronos-3: Steering forecasts with natural language",
-   "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "title": "Formally verifying authorization decisions with Verus",
+   "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
    "exact": true
   },
   "IBM Research": {
-   "title": "Wellcome Leap launches Quantum for Bio 2.0, IBM to support",
-   "url": "https://research.ibm.com/blog/q4bio-2-0?utm_medium=rss&utm_source=rss",
+   "title": "Benevolent AI agent swarms can bend a rogue agent’s behavior",
+   "url": "https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
    "exact": true
   },
   "Anthropic": {
-   "title": "Multi Agent Governance",
-   "url": "https://www.anthropic.com/research/multi-agent-governance",
+   "title": "Acceleration In Ai Capabilities",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
    "exact": false
   },
   "Mistral": {
@@ -4696,8 +4730,8 @@
    "exact": true
   },
   "Allen AI": {
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "url": "https://allenai.org/blog/specter3",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "url": "https://allenai.org/blog/google-cloud-neurips",
    "exact": true
   },
   "Thinking Machines": {
@@ -4706,8 +4740,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Running real-time analytics directly on Postgres storage",
-   "url": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
+   "title": "Power Genie Agents with SNOMED CT and other industry ontologies",
+   "url": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4746,8 +4780,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Hybrid Post Quantum Onion Routing for Lightning Network",
-   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-onion-routing-for-lightning-network/3473",
+   "title": "Why users won’t migrate from secp256k1",
+   "url": "https://delvingbitcoin.org/t/why-users-won-t-migrate-from-secp256k1/3514",
    "exact": true
   },
   "a16z crypto": {
@@ -4756,8 +4790,8 @@
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
    "exact": true
   },
   "SEC Trading Suspensions": {
@@ -4766,26 +4800,31 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Clear Eyes, Full Hearts, Ambitious Agenda",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926",
+   "title": "Statement on Proposed Amendments to Modernize the Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-channel-121026-statement-proposed-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
    "exact": true
   }
  },
  "weekly": {
   "since": 1796827249.3280685,
-  "runs": 1,
-  "sent": 25,
+  "runs": 2,
+  "sent": 59,
   "by_source": {
-   "OpenAI": 3,
-   "Apple ML Research": 1,
-   "Hugging Face (blog)": 2,
-   "Anthropic": 3,
-   "Databricks": 3,
+   "OpenAI": 7,
+   "Apple ML Research": 4,
+   "Hugging Face (blog)": 8,
+   "Anthropic": 5,
+   "Databricks": 6,
    "Helius": 1,
    "Bitcoin BIPs": 4,
-   "Delving Bitcoin": 5,
+   "Delving Bitcoin": 12,
    "a16z crypto": 1,
-   "SEC Speeches & Statements": 2
+   "SEC Speeches & Statements": 4,
+   "Google DeepMind": 2,
+   "Amazon Science": 2,
+   "IBM Research": 1,
+   "Allen AI": 1,
+   "SEC Press Releases": 1
   }
  }
 }
