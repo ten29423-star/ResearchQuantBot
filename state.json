@@ -1736,7 +1736,8 @@
    "https://microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98",
    "https://microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient",
    "https://microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future",
-   "https://microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn"
+   "https://microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+   "https://microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026"
   ],
   "NVIDIA Research": [
    "https://blogs.nvidia.com/blog/open-models-icml-2026",
@@ -2878,7 +2879,8 @@
    "https://huggingface.co/blog/phonon-15-languages",
    "https://huggingface.co/blog/qvac/transcribepsy2",
    "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+   "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "https://huggingface.co/blog/hf-s3ream"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3445,7 +3447,8 @@
    "https://anthropic.com/research/working-papers/2026-01",
    "https://anthropic.com/research/multi-agent-governance",
    "https://anthropic.com/research/working-papers/2026-04",
-   "https://anthropic.com/research/acceleration-in-ai-capabilities"
+   "https://anthropic.com/research/acceleration-in-ai-capabilities",
+   "https://anthropic.com/news/risk-report-updates"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3778,7 +3781,9 @@
    "https://databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
    "https://databricks.com/blog/genie-for-financial-services",
    "https://databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
-   "https://databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies"
+   "https://databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+   "https://databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
+   "https://databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4394,7 +4399,8 @@
    "https://delvingbitcoin.org/t/shorter-combined-secp256k1-p-521-signatures/3493",
    "https://delvingbitcoin.org/t/a-two-phases-approach-to-the-potential-cryptography-upgrade/3495",
    "https://delvingbitcoin.org/t/back-of-the-clanker-math-attacking-eec-takes-how-long-and-costs-how-much/3508",
-   "https://delvingbitcoin.org/t/why-users-won-t-migrate-from-secp256k1/3514"
+   "https://delvingbitcoin.org/t/why-users-won-t-migrate-from-secp256k1/3514",
+   "https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4615,7 +4621,8 @@
    "https://sec.gov/newsroom/speeches-statements/woodcock-120926-statement-jurys-verdict-trial-jonathan-farber-aarif-jamani",
    "https://sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926",
    "https://sec.gov/newsroom/speeches-statements/uyeda-statement-recordkeeping-rule-121026-statement-channel-communications-safe-harbor-amendments-investment-advisers-recordkeeping-rule",
-   "https://sec.gov/newsroom/speeches-statements/atkins-channel-121026-statement-proposed-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+   "https://sec.gov/newsroom/speeches-statements/atkins-channel-121026-statement-proposed-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "https://sec.gov/newsroom/speeches-statements/atkins-remarks-fsoc-meeting-121026"
   ]
  },
  "feeds": {
@@ -4658,10 +4665,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 74,
+  "Thinking Machines": 75,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 138,
+  "Solana News": 139,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4690,8 +4697,8 @@
    "exact": true
   },
   "Microsoft Research": {
-   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+   "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+   "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
    "exact": true
   },
   "NVIDIA Research": {
@@ -4715,13 +4722,13 @@
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "The Open Data Behind Nemotron Models",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
    "exact": true
   },
   "Anthropic": {
-   "title": "Acceleration In Ai Capabilities",
-   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "title": "Risk Report Updates",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
    "exact": false
   },
   "Mistral": {
@@ -4740,8 +4747,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Power Genie Agents with SNOMED CT and other industry ontologies",
-   "url": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+   "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
+   "url": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4780,8 +4787,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Why users won’t migrate from secp256k1",
-   "url": "https://delvingbitcoin.org/t/why-users-won-t-migrate-from-secp256k1/3514",
+   "title": "Some thoughts on Tripwire",
+   "url": "https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527",
    "exact": true
   },
   "a16z crypto": {
@@ -4800,31 +4807,32 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Statement on Proposed Amendments to Modernize the Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-channel-121026-statement-proposed-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "title": "Remarks Before the Financial Stability Oversight Council",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-remarks-fsoc-meeting-121026",
    "exact": true
   }
  },
  "weekly": {
   "since": 1796827249.3280685,
-  "runs": 2,
-  "sent": 59,
+  "runs": 3,
+  "sent": 66,
   "by_source": {
    "OpenAI": 7,
    "Apple ML Research": 4,
-   "Hugging Face (blog)": 8,
-   "Anthropic": 5,
-   "Databricks": 6,
+   "Hugging Face (blog)": 9,
+   "Anthropic": 6,
+   "Databricks": 8,
    "Helius": 1,
    "Bitcoin BIPs": 4,
-   "Delving Bitcoin": 12,
+   "Delving Bitcoin": 13,
    "a16z crypto": 1,
-   "SEC Speeches & Statements": 4,
+   "SEC Speeches & Statements": 5,
    "Google DeepMind": 2,
    "Amazon Science": 2,
    "IBM Research": 1,
    "Allen AI": 1,
-   "SEC Press Releases": 1
+   "SEC Press Releases": 1,
+   "Microsoft Research": 1
   }
  }
 }
