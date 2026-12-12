@@ -4419,7 +4419,11 @@
    "https://delvingbitcoin.org/t/hashcover-and-beyond-a-three-tier-path-with-shrincs-bigger-curves-and-tripwires/3567",
    "https://delvingbitcoin.org/t/tripwire-work-factor-and-two-phase-opt-in-then-mandatory-tripwire/3571",
    "https://delvingbitcoin.org/t/the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity/3574",
-   "https://delvingbitcoin.org/t/hybrid-post-quantum-lightning-channels/3575"
+   "https://delvingbitcoin.org/t/hybrid-post-quantum-lightning-channels/3575",
+   "https://delvingbitcoin.org/t/deriving-shrincs-keys-from-a-bip39-seed-phrase/3583",
+   "https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588",
+   "https://delvingbitcoin.org/t/testing-hashed-heir-keys-pkh-and-fresh-heir-index-rotation-in-an-offline-inheritance-prototype-regtest/3589",
+   "https://delvingbitcoin.org/t/patent-disclosure-license-policy-discussion/3600"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4695,10 +4699,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 76,
+  "Thinking Machines": 77,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 140,
+  "Solana News": 141,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4817,8 +4821,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Hybrid Post Quantum Lightning Channels",
-   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-lightning-channels/3575",
+   "title": "Patent disclosure/license policy discussion",
+   "url": "https://delvingbitcoin.org/t/patent-disclosure-license-policy-discussion/3600",
    "exact": true
   },
   "a16z crypto": {
@@ -4844,8 +4848,8 @@
  },
  "weekly": {
   "since": 1796827249.3280685,
-  "runs": 4,
-  "sent": 96,
+  "runs": 5,
+  "sent": 100,
   "by_source": {
    "OpenAI": 9,
    "Apple ML Research": 4,
@@ -4854,7 +4858,7 @@
    "Databricks": 11,
    "Helius": 1,
    "Bitcoin BIPs": 4,
-   "Delving Bitcoin": 21,
+   "Delving Bitcoin": 25,
    "a16z crypto": 6,
    "SEC Speeches & Statements": 7,
    "Google DeepMind": 3,
