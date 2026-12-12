@@ -1463,7 +1463,9 @@
    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "https://openai.com/policies/au-privacy-information",
    "https://openai.com/index/honoring-human-rights-defenders",
-   "https://openai.com/index/investing-in-san-francisco-housing"
+   "https://openai.com/index/investing-in-san-francisco-housing",
+   "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "https://openai.com/index/introducing-gpt-6-3-astra"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1589,7 +1591,8 @@
    "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-   "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"
+   "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+   "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
   ],
   "Google Research": [
    "https://research.google/blog/does-better-work-always-mean-better-workers",
@@ -1711,7 +1714,8 @@
    "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
-   "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo"
+   "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
+   "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings"
   ],
   "Microsoft Research": [
    "https://microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring",
@@ -2880,7 +2884,8 @@
    "https://huggingface.co/blog/qvac/transcribepsy2",
    "https://huggingface.co/blog/allenai/google-cloud-neurips",
    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "https://huggingface.co/blog/hf-s3ream"
+   "https://huggingface.co/blog/hf-s3ream",
+   "https://huggingface.co/blog/training-swarms-part-2"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3783,7 +3788,10 @@
    "https://databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
    "https://databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
    "https://databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
-   "https://databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one"
+   "https://databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+   "https://databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+   "https://databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
+   "https://databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -3908,7 +3916,9 @@
    "https://github.com/solana-foundation/solana-improvement-documents/commit/7ce5ed14a177a1473cb64e897404b98fd4081c4b",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/9aff56d713f8599714ac091b660cd7c818872105",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb",
-   "https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa"
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614"
   ],
   "Helius": [
    "https://helius.dev/blog/agave-v4-3",
@@ -4144,7 +4154,8 @@
    "https://bitcoinops.org/en/newsletters/2026/11/27",
    "https://bitcoinops.org/en/newsletters/2026/12/04",
    "https://bitcoinops.org/en/podcast/2026/12/01",
-   "https://bitcoinops.org/en/podcast/2026/12/08"
+   "https://bitcoinops.org/en/podcast/2026/12/08",
+   "https://bitcoinops.org/en/newsletters/2026/12/11"
   ],
   "Bitcoin BIPs": [
    "https://github.com/bitcoin/bips/commit/927b6de9915c9262615a6399de51b200f81e5aa4",
@@ -4400,7 +4411,15 @@
    "https://delvingbitcoin.org/t/a-two-phases-approach-to-the-potential-cryptography-upgrade/3495",
    "https://delvingbitcoin.org/t/back-of-the-clanker-math-attacking-eec-takes-how-long-and-costs-how-much/3508",
    "https://delvingbitcoin.org/t/why-users-won-t-migrate-from-secp256k1/3514",
-   "https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527"
+   "https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527",
+   "https://delvingbitcoin.org/t/quhash-an-efficient-hash-based-utxo-commitment/3544",
+   "https://delvingbitcoin.org/t/bip-draft-pay-to-script-tree-p2st-outputs-consensus-layer/3552",
+   "https://delvingbitcoin.org/t/draft-bip-segwit-v3-512-bit-curve-upgrade-the-big-beautiful-curve-finney-512/3557",
+   "https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559",
+   "https://delvingbitcoin.org/t/hashcover-and-beyond-a-three-tier-path-with-shrincs-bigger-curves-and-tripwires/3567",
+   "https://delvingbitcoin.org/t/tripwire-work-factor-and-two-phase-opt-in-then-mandatory-tripwire/3571",
+   "https://delvingbitcoin.org/t/the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity/3574",
+   "https://delvingbitcoin.org/t/hybrid-post-quantum-lightning-channels/3575"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4479,7 +4498,12 @@
    "https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt",
    "https://a16zfrontier.com/posts/papers-journals-whitepapers/comment-letter-sec-response-to-transfer-agent-rules",
    "https://a16zfrontier.com/posts/article/patch-the-planet-ai-cryptography",
-   "https://a16zfrontier.com/posts/article/ai-is-telling-us-the-truth-about-cryptography"
+   "https://a16zfrontier.com/posts/article/ai-is-telling-us-the-truth-about-cryptography",
+   "https://a16zfrontier.com/posts/videos/can-ai-actually-break-cryptography-experts-weigh-in-on-the-fud",
+   "https://a16zfrontier.com/posts/videos/what-comes-after-atablecoins-ft-circle-ceo-jeremy-allaire-and-chris-dixon",
+   "https://a16zfrontier.com/posts/videos/if-ai-can-do-the-math-what-do-mathematicians-do",
+   "https://a16zfrontier.com/posts/videos/whats-behind-the-panic-about-ai-and-encryption",
+   "https://a16zfrontier.com/posts/videos/p-vs-np-and-the-five-possible-worlds-of-computing"
   ],
   "SEC Press Releases": [
    "https://sec.gov/newsroom/press-releases/2026-105-sec-small-business-advisory-committee-discuss-ipo-modernization-regulation-crowdfunding",
@@ -4528,7 +4552,11 @@
    "https://sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
    "https://sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
    "https://sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-   "https://sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+   "https://sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "https://sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+   "https://sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+   "https://sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+   "https://sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4622,7 +4650,9 @@
    "https://sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926",
    "https://sec.gov/newsroom/speeches-statements/uyeda-statement-recordkeeping-rule-121026-statement-channel-communications-safe-harbor-amendments-investment-advisers-recordkeeping-rule",
    "https://sec.gov/newsroom/speeches-statements/atkins-channel-121026-statement-proposed-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
-   "https://sec.gov/newsroom/speeches-statements/atkins-remarks-fsoc-meeting-121026"
+   "https://sec.gov/newsroom/speeches-statements/atkins-remarks-fsoc-meeting-121026",
+   "https://sec.gov/newsroom/speeches-statements/moloney-121126-holiday-corp-fin-story-corp-fin-story",
+   "https://sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-120926-statement-proposed-amendments-short-position-securities-lending-reporting-requirements"
   ]
  },
  "feeds": {
@@ -4665,10 +4695,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 75,
+  "Thinking Machines": 76,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 139,
+  "Solana News": 140,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4682,18 +4712,18 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Investing in San Francisco",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "exact": true
   },
   "Google DeepMind": {
-   "title": "Accurate, robust transcription for real-world audio",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "exact": true
   },
   "Google Research": {
-   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
    "exact": true
   },
   "Microsoft Research": {
@@ -4722,8 +4752,8 @@
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "url": "https://huggingface.co/blog/hf-s3ream",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
    "exact": true
   },
   "Anthropic": {
@@ -4747,8 +4777,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
-   "url": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+   "title": "How Traackr built AI-native creator marketing on Databricks",
+   "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4767,8 +4797,8 @@
    "exact": true
   },
   "Solana SIMD": {
-   "title": "SIMD-0676: On-Chain Epoch Stakes (#676)",
-   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa",
+   "title": "Amend SIMD-0701: remove epoch-keyed fields (#766)",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614",
    "exact": true
   },
   "Helius": {
@@ -4777,8 +4807,8 @@
    "exact": true
   },
   "Bitcoin Optech": {
-   "title": "Bitcoin Optech Newsletter #434 Recap Podcast",
-   "url": "https://bitcoinops.org/en/podcast/2026/12/08/",
+   "title": "Bitcoin Optech Newsletter #435",
+   "url": "https://bitcoinops.org/en/newsletters/2026/12/11/",
    "exact": true
   },
   "Bitcoin BIPs": {
@@ -4787,18 +4817,18 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Some thoughts on Tripwire",
-   "url": "https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527",
+   "title": "Hybrid Post Quantum Lightning Channels",
+   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-lightning-channels/3575",
    "exact": true
   },
   "a16z crypto": {
-   "title": "AI is telling us the truth about cryptography",
-   "url": "https://a16zfrontier.com/posts/article/ai-is-telling-us-the-truth-about-cryptography/",
+   "title": "P vs. NP and the five possible worlds of computing",
+   "url": "https://a16zfrontier.com/posts/videos/p-vs-np-and-the-five-possible-worlds-of-computing/",
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
    "exact": true
   },
   "SEC Trading Suspensions": {
@@ -4807,32 +4837,35 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Remarks Before the Financial Stability Oversight Council",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-remarks-fsoc-meeting-121026",
+   "title": "Statement on Proposed Amendments to Short Position and Securities Lending Reporting Requirements",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-120926-statement-proposed-amendments-short-position-securities-lending-reporting-requirements",
    "exact": true
   }
  },
  "weekly": {
   "since": 1796827249.3280685,
-  "runs": 3,
-  "sent": 66,
+  "runs": 4,
+  "sent": 96,
   "by_source": {
-   "OpenAI": 7,
+   "OpenAI": 9,
    "Apple ML Research": 4,
-   "Hugging Face (blog)": 9,
+   "Hugging Face (blog)": 10,
    "Anthropic": 6,
-   "Databricks": 8,
+   "Databricks": 11,
    "Helius": 1,
    "Bitcoin BIPs": 4,
-   "Delving Bitcoin": 13,
-   "a16z crypto": 1,
-   "SEC Speeches & Statements": 5,
-   "Google DeepMind": 2,
+   "Delving Bitcoin": 21,
+   "a16z crypto": 6,
+   "SEC Speeches & Statements": 7,
+   "Google DeepMind": 3,
    "Amazon Science": 2,
    "IBM Research": 1,
    "Allen AI": 1,
-   "SEC Press Releases": 1,
-   "Microsoft Research": 1
+   "SEC Press Releases": 5,
+   "Microsoft Research": 1,
+   "Google Research": 1,
+   "Solana SIMD": 2,
+   "Bitcoin Optech": 1
   }
  }
 }
