@@ -4423,7 +4423,9 @@
    "https://delvingbitcoin.org/t/deriving-shrincs-keys-from-a-bip39-seed-phrase/3583",
    "https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588",
    "https://delvingbitcoin.org/t/testing-hashed-heir-keys-pkh-and-fresh-heir-index-rotation-in-an-offline-inheritance-prototype-regtest/3589",
-   "https://delvingbitcoin.org/t/patent-disclosure-license-policy-discussion/3600"
+   "https://delvingbitcoin.org/t/patent-disclosure-license-policy-discussion/3600",
+   "https://delvingbitcoin.org/t/qsave-no-burn-quantum-migration-proposal-quantum-secure-asset-verification-escrow-qsave/3607",
+   "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4699,10 +4701,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 77,
+  "Thinking Machines": 78,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 141,
+  "Solana News": 142,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4821,8 +4823,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Patent disclosure/license policy discussion",
-   "url": "https://delvingbitcoin.org/t/patent-disclosure-license-policy-discussion/3600",
+   "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+   "url": "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615",
    "exact": true
   },
   "a16z crypto": {
@@ -4848,8 +4850,8 @@
  },
  "weekly": {
   "since": 1796827249.3280685,
-  "runs": 5,
-  "sent": 100,
+  "runs": 6,
+  "sent": 102,
   "by_source": {
    "OpenAI": 9,
    "Apple ML Research": 4,
@@ -4858,7 +4860,7 @@
    "Databricks": 11,
    "Helius": 1,
    "Bitcoin BIPs": 4,
-   "Delving Bitcoin": 25,
+   "Delving Bitcoin": 27,
    "a16z crypto": 6,
    "SEC Speeches & Statements": 7,
    "Google DeepMind": 3,
