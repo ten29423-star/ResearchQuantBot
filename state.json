@@ -3865,7 +3865,8 @@
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.10.8",
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.0",
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.1",
-   "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.3"
+   "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.3",
+   "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.4"
   ],
   "Solana SIMD": [
    "https://github.com/solana-foundation/solana-improvement-documents/commit/f1f6c8b05dc205552d3c290a854a438392701107",
@@ -4427,7 +4428,13 @@
    "https://delvingbitcoin.org/t/patent-disclosure-license-policy-discussion/3600",
    "https://delvingbitcoin.org/t/qsave-no-burn-quantum-migration-proposal-quantum-secure-asset-verification-escrow-qsave/3607",
    "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615",
-   "https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637"
+   "https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637",
+   "https://delvingbitcoin.org/t/p2qop-a-gated-schnorr-leaf-and-a-hash-based-one-time-key-in-one-output/3650",
+   "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654",
+   "https://delvingbitcoin.org/t/golditree-a-modular-non-coercive-soft-fork-proposal-for-hardening-bitcoin-cryptography-6-draft-bips-bip-54/3663",
+   "https://delvingbitcoin.org/t/hiding-pqc-delegation-in-ec-private-keys/3665",
+   "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666",
+   "https://delvingbitcoin.org/t/recovering-psbt-approval-state-after-wallet-or-coordinator-loss/3676"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4660,7 +4667,8 @@
    "https://sec.gov/newsroom/speeches-statements/atkins-channel-121026-statement-proposed-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
    "https://sec.gov/newsroom/speeches-statements/atkins-remarks-fsoc-meeting-121026",
    "https://sec.gov/newsroom/speeches-statements/moloney-121126-holiday-corp-fin-story-corp-fin-story",
-   "https://sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-120926-statement-proposed-amendments-short-position-securities-lending-reporting-requirements"
+   "https://sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-120926-statement-proposed-amendments-short-position-securities-lending-reporting-requirements",
+   "https://sec.gov/newsroom/speeches-statements/atkins-statement-ocm-121426"
   ]
  },
  "feeds": {
@@ -4703,10 +4711,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 79,
+  "Thinking Machines": 80,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 143,
+  "Solana News": 144,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4800,8 +4808,8 @@
    "exact": true
   },
   "Firedancer (releases)": {
-   "title": "Firedancer Mainnet Release v26.11.3",
-   "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.3",
+   "title": "Firedancer Mainnet Release v26.11.4",
+   "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.4",
    "exact": true
   },
   "Solana SIMD": {
@@ -4825,8 +4833,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
-   "url": "https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637",
+   "title": "Recovering PSBT approval state after wallet or coordinator loss",
+   "url": "https://delvingbitcoin.org/t/recovering-psbt-approval-state-after-wallet-or-coordinator-loss/3676",
    "exact": true
   },
   "a16z crypto": {
@@ -4845,15 +4853,15 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Statement on Proposed Amendments to Short Position and Securities Lending Reporting Requirements",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-120926-statement-proposed-amendments-short-position-securities-lending-reporting-requirements",
+   "title": "Statement at the Open Commission Meeting on the Public Company Accounting Oversight Board 2027 Budget and Accounting Support Fee",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-ocm-121426",
    "exact": true
   }
  },
  "weekly": {
   "since": 1796827249.3280685,
-  "runs": 7,
-  "sent": 104,
+  "runs": 8,
+  "sent": 112,
   "by_source": {
    "OpenAI": 9,
    "Apple ML Research": 4,
@@ -4862,9 +4870,9 @@
    "Databricks": 12,
    "Helius": 1,
    "Bitcoin BIPs": 4,
-   "Delving Bitcoin": 28,
+   "Delving Bitcoin": 34,
    "a16z crypto": 6,
-   "SEC Speeches & Statements": 7,
+   "SEC Speeches & Statements": 8,
    "Google DeepMind": 3,
    "Amazon Science": 2,
    "IBM Research": 1,
@@ -4873,7 +4881,8 @@
    "Microsoft Research": 1,
    "Google Research": 1,
    "Solana SIMD": 2,
-   "Bitcoin Optech": 1
+   "Bitcoin Optech": 1,
+   "Firedancer (releases)": 1
   }
  }
 }
