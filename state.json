@@ -3791,7 +3791,8 @@
    "https://databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
    "https://databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
    "https://databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
-   "https://databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks"
+   "https://databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+   "https://databricks.com/blog/placerai-goes-real-time-databricks"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4425,7 +4426,8 @@
    "https://delvingbitcoin.org/t/testing-hashed-heir-keys-pkh-and-fresh-heir-index-rotation-in-an-offline-inheritance-prototype-regtest/3589",
    "https://delvingbitcoin.org/t/patent-disclosure-license-policy-discussion/3600",
    "https://delvingbitcoin.org/t/qsave-no-burn-quantum-migration-proposal-quantum-secure-asset-verification-escrow-qsave/3607",
-   "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615"
+   "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615",
+   "https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4701,10 +4703,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 78,
+  "Thinking Machines": 79,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 142,
+  "Solana News": 143,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4783,8 +4785,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "How Traackr built AI-native creator marketing on Databricks",
-   "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+   "title": "Placer.ai goes real-time with Databricks",
+   "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4823,8 +4825,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
-   "url": "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615",
+   "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+   "url": "https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637",
    "exact": true
   },
   "a16z crypto": {
@@ -4850,17 +4852,17 @@
  },
  "weekly": {
   "since": 1796827249.3280685,
-  "runs": 6,
-  "sent": 102,
+  "runs": 7,
+  "sent": 104,
   "by_source": {
    "OpenAI": 9,
    "Apple ML Research": 4,
    "Hugging Face (blog)": 10,
    "Anthropic": 6,
-   "Databricks": 11,
+   "Databricks": 12,
    "Helius": 1,
    "Bitcoin BIPs": 4,
-   "Delving Bitcoin": 27,
+   "Delving Bitcoin": 28,
    "a16z crypto": 6,
    "SEC Speeches & Statements": 7,
    "Google DeepMind": 3,
