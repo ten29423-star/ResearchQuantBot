@@ -1465,7 +1465,14 @@
    "https://openai.com/index/honoring-human-rights-defenders",
    "https://openai.com/index/investing-in-san-francisco-housing",
    "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "https://openai.com/index/introducing-gpt-6-3-astra"
+   "https://openai.com/index/introducing-gpt-6-3-astra",
+   "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "https://openai.com/business/customer-stories/mixi-codex",
+   "https://openai.com/index/is-insurance-the-answer",
+   "https://openai.com/index/preserving-human-understanding",
+   "https://openai.com/index/meet-skydive",
+   "https://openai.com/index/norad-tracks-santa-2026"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1741,7 +1748,8 @@
    "https://microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient",
    "https://microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future",
    "https://microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
-   "https://microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026"
+   "https://microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
+   "https://microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists"
   ],
   "NVIDIA Research": [
    "https://blogs.nvidia.com/blog/open-models-icml-2026",
@@ -1846,7 +1854,9 @@
    "https://amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
    "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
    "https://amazon.science/blog/shoring-up-the-automationbench-benchmark",
-   "https://amazon.science/blog/formally-verifying-authorization-decisions-with-verus"
+   "https://amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+   "https://amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
+   "https://amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores"
   ],
   "IBM Research": [
    "https://research.ibm.com/blog/preparing-chip-designers-for-the-nanostack-era",
@@ -2885,7 +2895,8 @@
    "https://huggingface.co/blog/allenai/google-cloud-neurips",
    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
    "https://huggingface.co/blog/hf-s3ream",
-   "https://huggingface.co/blog/training-swarms-part-2"
+   "https://huggingface.co/blog/training-swarms-part-2",
+   "https://huggingface.co/blog/ibm-research/programmatic-inference"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3453,7 +3464,10 @@
    "https://anthropic.com/research/multi-agent-governance",
    "https://anthropic.com/research/working-papers/2026-04",
    "https://anthropic.com/research/acceleration-in-ai-capabilities",
-   "https://anthropic.com/news/risk-report-updates"
+   "https://anthropic.com/news/risk-report-updates",
+   "https://anthropic.com/research/economic-index-december-2026-report",
+   "https://anthropic.com/research/economic-index-data-release-december-2026",
+   "https://anthropic.com/news/physical-ai"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3792,7 +3806,11 @@
    "https://databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
    "https://databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
    "https://databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
-   "https://databricks.com/blog/placerai-goes-real-time-databricks"
+   "https://databricks.com/blog/placerai-goes-real-time-databricks",
+   "https://databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
+   "https://databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
+   "https://databricks.com/blog/guide-real-time-data-processing-tools-2027",
+   "https://databricks.com/blog/how-implement-data-retention-policies-auto-ttl"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -3816,7 +3834,10 @@
    "https://bair.berkeley.edu/blog/2026/12/02/peel",
    "https://bair.berkeley.edu/blog/2026/12/03/fcs2",
    "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026",
-   "https://bair.berkeley.edu/blog/2026/12/05/fantasticml"
+   "https://bair.berkeley.edu/blog/2026/12/05/fantasticml",
+   "https://bair.berkeley.edu/blog/2026/12/13/fdfo",
+   "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling",
+   "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026"
   ],
   "Solana News": [
    "https://solana.com/news/payments-on-solana-september-2026-in-five-stories",
@@ -4434,7 +4455,14 @@
    "https://delvingbitcoin.org/t/golditree-a-modular-non-coercive-soft-fork-proposal-for-hardening-bitcoin-cryptography-6-draft-bips-bip-54/3663",
    "https://delvingbitcoin.org/t/hiding-pqc-delegation-in-ec-private-keys/3665",
    "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666",
-   "https://delvingbitcoin.org/t/recovering-psbt-approval-state-after-wallet-or-coordinator-loss/3676"
+   "https://delvingbitcoin.org/t/recovering-psbt-approval-state-after-wallet-or-coordinator-loss/3676",
+   "https://delvingbitcoin.org/t/can-a-compressed-block-archive-reduce-bandwidth-during-ibd/3664",
+   "https://delvingbitcoin.org/t/op-rotatekeyverify-making-address-reuse-safe-against-slow-quantum-ai-attacks/3686",
+   "https://delvingbitcoin.org/t/tripwire-vault-an-application-layer-opt-in-mechanism-for-disabling-ecc-spending-paths/3698",
+   "https://delvingbitcoin.org/t/can-protocol-level-or-layer-2-primitives-mitigate-off-chain-price-distortion-and-paper-bitcoin/3700",
+   "https://delvingbitcoin.org/t/a-directory-of-post-quantum-proposals-and-prototypes-pqbitcoin-fans/3703",
+   "https://delvingbitcoin.org/t/agent-based-tools-for-thinking-about-bitcoin-and-ai/3706",
+   "https://delvingbitcoin.org/t/quality-assurance-in-bitcoins-post-quantum-efforts/3709"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4571,7 +4599,8 @@
    "https://sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
    "https://sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
    "https://sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
-   "https://sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+   "https://sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "https://sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4599,7 +4628,8 @@
    "https://sec.gov/files/litigation/suspensions/2022/34-95156.pdf",
    "https://sec.gov/files/litigation/suspensions/2021/34-93665.pdf",
    "https://sec.gov/files/litigation/suspensions/2021/34-93098.pdf",
-   "https://sec.gov/files/litigation/suspensions/2026/34-106668.pdf"
+   "https://sec.gov/files/litigation/suspensions/2026/34-106668.pdf",
+   "https://sec.gov/files/litigation/suspensions/2026/34-107167.pdf"
   ],
   "SEC Speeches & Statements": [
    "https://sec.gov/newsroom/speeches-statements/selway-remarks-market-structure-conference-101426",
@@ -4668,7 +4698,8 @@
    "https://sec.gov/newsroom/speeches-statements/atkins-remarks-fsoc-meeting-121026",
    "https://sec.gov/newsroom/speeches-statements/moloney-121126-holiday-corp-fin-story-corp-fin-story",
    "https://sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-120926-statement-proposed-amendments-short-position-securities-lending-reporting-requirements",
-   "https://sec.gov/newsroom/speeches-statements/atkins-statement-ocm-121426"
+   "https://sec.gov/newsroom/speeches-statements/atkins-statement-ocm-121426",
+   "https://sec.gov/newsroom/speeches-statements/uyeda-statement-ocm-121426"
   ]
  },
  "feeds": {
@@ -4711,10 +4742,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 80,
+  "Thinking Machines": 81,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 144,
+  "Solana News": 145,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4728,8 +4759,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Introducing GPT‑6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
    "exact": true
   },
   "Google DeepMind": {
@@ -4743,8 +4774,8 @@
    "exact": true
   },
   "Microsoft Research": {
-   "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
-   "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+   "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+   "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
    "exact": true
   },
   "NVIDIA Research": {
@@ -4758,8 +4789,8 @@
    "exact": true
   },
   "Amazon Science": {
-   "title": "Formally verifying authorization decisions with Verus",
-   "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+   "title": "Personalizing Seller Forum discussions for over a million sellers across five stores",
+   "url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
    "exact": true
   },
   "IBM Research": {
@@ -4768,13 +4799,13 @@
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
    "exact": true
   },
   "Anthropic": {
-   "title": "Risk Report Updates",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "title": "Physical Ai",
+   "url": "https://www.anthropic.com/news/physical-ai",
    "exact": false
   },
   "Mistral": {
@@ -4793,13 +4824,13 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Placer.ai goes real-time with Databricks",
-   "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
+   "title": "How to implement data retention policies with Auto-TTL",
+   "url": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
    "exact": true
   },
   "BAIR (Berkeley)": {
-   "title": "Fantastic ML Discoveries and Where to Find Them",
-   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "title": "BAIR at CDC 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
    "exact": true
   },
   "Solana News": {
@@ -4833,8 +4864,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Recovering PSBT approval state after wallet or coordinator loss",
-   "url": "https://delvingbitcoin.org/t/recovering-psbt-approval-state-after-wallet-or-coordinator-loss/3676",
+   "title": "Quality Assurance in Bitcoin's Post-Quantum Efforts",
+   "url": "https://delvingbitcoin.org/t/quality-assurance-in-bitcoins-post-quantum-efforts/3709",
    "exact": true
   },
   "a16z crypto": {
@@ -4843,46 +4874,48 @@
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
    "exact": true
   },
   "SEC Trading Suspensions": {
-   "title": "TJGC Group Limited",
-   "url": "https://www.sec.gov/files/litigation/suspensions/2026/34-106668.pdf",
+   "title": "Megan Holdings Limited",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2026/34-107167.pdf",
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Statement at the Open Commission Meeting on the Public Company Accounting Oversight Board 2027 Budget and Accounting Support Fee",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-ocm-121426",
+   "title": "Statement on the 2027 PCAOB Budget",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-ocm-121426",
    "exact": true
   }
  },
  "weekly": {
   "since": 1796827249.3280685,
-  "runs": 8,
-  "sent": 112,
+  "runs": 9,
+  "sent": 143,
   "by_source": {
-   "OpenAI": 9,
+   "OpenAI": 16,
    "Apple ML Research": 4,
-   "Hugging Face (blog)": 10,
-   "Anthropic": 6,
-   "Databricks": 12,
+   "Hugging Face (blog)": 11,
+   "Anthropic": 9,
+   "Databricks": 16,
    "Helius": 1,
    "Bitcoin BIPs": 4,
-   "Delving Bitcoin": 34,
+   "Delving Bitcoin": 41,
    "a16z crypto": 6,
-   "SEC Speeches & Statements": 8,
+   "SEC Speeches & Statements": 9,
    "Google DeepMind": 3,
-   "Amazon Science": 2,
+   "Amazon Science": 4,
    "IBM Research": 1,
    "Allen AI": 1,
-   "SEC Press Releases": 5,
-   "Microsoft Research": 1,
+   "SEC Press Releases": 6,
+   "Microsoft Research": 2,
    "Google Research": 1,
    "Solana SIMD": 2,
    "Bitcoin Optech": 1,
-   "Firedancer (releases)": 1
+   "Firedancer (releases)": 1,
+   "BAIR (Berkeley)": 3,
+   "SEC Trading Suspensions": 1
   }
  }
 }
