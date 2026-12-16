@@ -1476,7 +1476,9 @@
    "https://openai.com/business/customer-stories/meesho-code-review-codex",
    "https://openai.com/index/enterprise-ai-in-2027",
    "https://openai.com/index/dynamic-weird-machine-programming",
-   "https://openai.com/index/the-judgement-bubble"
+   "https://openai.com/index/the-judgement-bubble",
+   "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1606,7 +1608,8 @@
    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-   "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
+   "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+   "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
   ],
   "Google Research": [
    "https://research.google/blog/does-better-work-always-mean-better-workers",
@@ -1924,7 +1927,8 @@
    "https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing",
    "https://research.ibm.com/blog/q4bio-2-0",
    "https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior",
-   "https://research.ibm.com/blog/managed-workflows"
+   "https://research.ibm.com/blog/managed-workflows",
+   "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2910,7 +2914,9 @@
    "https://huggingface.co/blog/diffusersjs",
    "https://huggingface.co/blog/ibm-research/rad-tfm",
    "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "https://huggingface.co/blog/tokenizers-v1-release",
+   "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3483,7 +3489,8 @@
    "https://anthropic.com/research/economic-index-data-release-december-2026",
    "https://anthropic.com/news/physical-ai",
    "https://anthropic.com/news/policy-principles-embedded-evaluators",
-   "https://anthropic.com/news/disrupting-deceptive-recruitment-russia"
+   "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "https://anthropic.com/news/model-hardware-standard-arm"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3830,7 +3837,9 @@
    "https://databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
    "https://databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
    "https://databricks.com/blog/how-eos-built-ai-agent-field-service",
-   "https://databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine"
+   "https://databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+   "https://databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
+   "https://databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4488,7 +4497,9 @@
    "https://delvingbitcoin.org/t/quality-assurance-in-bitcoins-post-quantum-efforts/3709",
    "https://delvingbitcoin.org/t/could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus/3710",
    "https://delvingbitcoin.org/t/bip-draft-psbt-fields-for-bip-445-frost-signing/3720",
-   "https://delvingbitcoin.org/t/exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2/3723"
+   "https://delvingbitcoin.org/t/exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2/3723",
+   "https://delvingbitcoin.org/t/licash-ecash-with-a-unilateral-exit-to-bitcoin/3742",
+   "https://delvingbitcoin.org/t/a-case-for-standardizing-the-taproot-annex-bitvm-watchtower-proofs/3748"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4574,7 +4585,8 @@
    "https://a16zfrontier.com/posts/videos/whats-behind-the-panic-about-ai-and-encryption",
    "https://a16zfrontier.com/posts/videos/p-vs-np-and-the-five-possible-worlds-of-computing",
    "https://a16zfrontier.com/posts/videos/p-vs-np",
-   "https://a16zfrontier.com/posts/videos/ai-post-quantum"
+   "https://a16zfrontier.com/posts/videos/ai-post-quantum",
+   "https://a16zfrontier.com/posts/article/big-ideas-2027"
   ],
   "SEC Press Releases": [
    "https://sec.gov/newsroom/press-releases/2026-105-sec-small-business-advisory-committee-discuss-ipo-modernization-regulation-crowdfunding",
@@ -4629,7 +4641,8 @@
    "https://sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
    "https://sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
    "https://sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
-   "https://sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
+   "https://sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+   "https://sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4772,10 +4785,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 82,
+  "Thinking Machines": 83,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 146,
+  "Solana News": 147,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4789,13 +4802,13 @@
  },
  "last": {
   "OpenAI": {
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "exact": true
   },
   "Google DeepMind": {
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "exact": true
   },
   "Google Research": {
@@ -4824,18 +4837,18 @@
    "exact": true
   },
   "IBM Research": {
-   "title": "Managed workflows for quantum-classical applications",
-   "url": "https://research.ibm.com/blog/managed-workflows?utm_medium=rss&utm_source=rss",
+   "title": "What if sharing memory could make AI smarter?",
+   "url": "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "exact": true
   },
   "Anthropic": {
-   "title": "Disrupting Deceptive Recruitment Russia",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "title": "Model Hardware Standard Arm",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
    "exact": false
   },
   "Mistral": {
@@ -4854,8 +4867,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Building Databricks’ cross-cloud billing and rating engine",
-   "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+   "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
+   "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4894,18 +4907,18 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Exploring P-521 for Bitcoin: BIP 32, Schnorr, and MuSig2",
-   "url": "https://delvingbitcoin.org/t/exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2/3723",
+   "title": "A case for standardizing the Taproot annex: BitVM watchtower proofs",
+   "url": "https://delvingbitcoin.org/t/a-case-for-standardizing-the-taproot-annex-bitvm-watchtower-proofs/3748",
    "exact": true
   },
   "a16z crypto": {
-   "title": "Why AI is speeding up the shift to post-quantum cryptography",
-   "url": "https://a16zfrontier.com/posts/videos/ai-post-quantum/",
+   "title": "A few of the things we’re excited about at the frontier (2027)",
+   "url": "https://a16zfrontier.com/posts/article/big-ideas-2027/",
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
    "exact": true
   },
   "SEC Trading Suspensions": {
@@ -4920,32 +4933,9 @@
   }
  },
  "weekly": {
-  "since": 1796827249.3280685,
-  "runs": 10,
-  "sent": 173,
-  "by_source": {
-   "OpenAI": 20,
-   "Apple ML Research": 4,
-   "Hugging Face (blog)": 16,
-   "Anthropic": 11,
-   "Databricks": 20,
-   "Helius": 1,
-   "Bitcoin BIPs": 5,
-   "Delving Bitcoin": 44,
-   "a16z crypto": 8,
-   "SEC Speeches & Statements": 10,
-   "Google DeepMind": 6,
-   "Amazon Science": 4,
-   "IBM Research": 2,
-   "Allen AI": 1,
-   "SEC Press Releases": 7,
-   "Microsoft Research": 2,
-   "Google Research": 2,
-   "Solana SIMD": 2,
-   "Bitcoin Optech": 2,
-   "Firedancer (releases)": 2,
-   "BAIR (Berkeley)": 3,
-   "SEC Trading Suspensions": 1
-  }
+  "since": 1797442105.0806332,
+  "runs": 0,
+  "sent": 0,
+  "by_source": {}
  }
 }
