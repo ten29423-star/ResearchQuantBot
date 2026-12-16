@@ -1609,7 +1609,8 @@
    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-   "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+   "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
   ],
   "Google Research": [
    "https://research.google/blog/does-better-work-always-mean-better-workers",
@@ -1733,7 +1734,8 @@
    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
    "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
    "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
-   "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs"
+   "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
+   "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks"
   ],
   "Microsoft Research": [
    "https://microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring",
@@ -1824,7 +1826,8 @@
    "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
    "https://machinelearning.apple.com/research/astra-bench",
    "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
-   "https://machinelearning.apple.com/research/unified-framework-probability-estimation"
+   "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+   "https://machinelearning.apple.com/research/photopeel-layer-decomposition"
   ],
   "Amazon Science": [
    "https://amazon.science/blog/can-we-change-an-ai-models-architecture-without-retraining-it-from-scratch",
@@ -1867,7 +1870,8 @@
    "https://amazon.science/blog/shoring-up-the-automationbench-benchmark",
    "https://amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
    "https://amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
-   "https://amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores"
+   "https://amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+   "https://amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level"
   ],
   "IBM Research": [
    "https://research.ibm.com/blog/preparing-chip-designers-for-the-nanostack-era",
@@ -3839,7 +3843,8 @@
    "https://databricks.com/blog/how-eos-built-ai-agent-field-service",
    "https://databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
    "https://databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
-   "https://databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
+   "https://databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+   "https://databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4354,7 +4359,9 @@
    "https://github.com/bitcoin/bips/commit/e635387272fa381567967078a850d47a7e37d6ba",
    "https://github.com/bitcoin/bips/commit/59520473c15be207f36155a0c83f0351de260436",
    "https://github.com/bitcoin/bips/commit/c1adae92e056679a24d0849d46a9909e5f3cbf93",
-   "https://github.com/bitcoin/bips/commit/c383715916d7c25d3840c9689b9c03eb00cfbfe4"
+   "https://github.com/bitcoin/bips/commit/c383715916d7c25d3840c9689b9c03eb00cfbfe4",
+   "https://github.com/bitcoin/bips/commit/8e79e1e8bf09f8e67cc480b8c54df01f9ee24667",
+   "https://github.com/bitcoin/bips/commit/42591988324a9222a7e2cc2138132e01eabecee8"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/open-source-bitcoin-multisig-coordinator-shared-signing-queue-hardware-wallets-live-signet-demo/2957",
@@ -4499,7 +4506,13 @@
    "https://delvingbitcoin.org/t/bip-draft-psbt-fields-for-bip-445-frost-signing/3720",
    "https://delvingbitcoin.org/t/exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2/3723",
    "https://delvingbitcoin.org/t/licash-ecash-with-a-unilateral-exit-to-bitcoin/3742",
-   "https://delvingbitcoin.org/t/a-case-for-standardizing-the-taproot-annex-bitvm-watchtower-proofs/3748"
+   "https://delvingbitcoin.org/t/a-case-for-standardizing-the-taproot-annex-bitvm-watchtower-proofs/3748",
+   "https://delvingbitcoin.org/t/zk-guardian-server-less-seed-recovery-with-guardians-and-a-dleq-proof-design-review-request/3750",
+   "https://delvingbitcoin.org/t/software-wallets-badly-need-funding-for-security/3753",
+   "https://delvingbitcoin.org/t/crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs/3754",
+   "https://delvingbitcoin.org/t/a-small-shrincs-signature-verification-lab-with-fixed-test-vectors-regtest-offline/3757",
+   "https://delvingbitcoin.org/t/bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor/3758",
+   "https://delvingbitcoin.org/t/thegreycow-utxo-lineage-tracking-and-coin-selection-across-kyc-and-non-kyc-origins/3761"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4742,7 +4755,8 @@
    "https://sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-120926-statement-proposed-amendments-short-position-securities-lending-reporting-requirements",
    "https://sec.gov/newsroom/speeches-statements/atkins-statement-ocm-121426",
    "https://sec.gov/newsroom/speeches-statements/uyeda-statement-ocm-121426",
-   "https://sec.gov/newsroom/speeches-statements/hohl-statement-ocm-121426"
+   "https://sec.gov/newsroom/speeches-statements/hohl-statement-ocm-121426",
+   "https://sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626"
   ]
  },
  "feeds": {
@@ -4785,10 +4799,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 83,
+  "Thinking Machines": 84,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 147,
+  "Solana News": 148,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4807,13 +4821,13 @@
    "exact": true
   },
   "Google DeepMind": {
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "exact": true
   },
   "Google Research": {
-   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "title": "Building planetary resilience against disease outbreaks",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
    "exact": true
   },
   "Microsoft Research": {
@@ -4827,13 +4841,13 @@
    "exact": true
   },
   "Apple ML Research": {
-   "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
-   "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+   "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+   "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
    "exact": true
   },
   "Amazon Science": {
-   "title": "Personalizing Seller Forum discussions for over a million sellers across five stores",
-   "url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+   "title": "Trusting the bytes: Automated formal verification at the machine code level",
+   "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
    "exact": true
   },
   "IBM Research": {
@@ -4867,8 +4881,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
-   "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+   "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+   "url": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4902,13 +4916,13 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "BIP 360: Minor change to P2MR witness detail size explanation (#2406)",
-   "url": "https://github.com/bitcoin/bips/commit/c383715916d7c25d3840c9689b9c03eb00cfbfe4",
+   "title": "Merge pull request #2424 from siv2r/bip445-minor-fixes",
+   "url": "https://github.com/bitcoin/bips/commit/42591988324a9222a7e2cc2138132e01eabecee8",
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "A case for standardizing the Taproot annex: BitVM watchtower proofs",
-   "url": "https://delvingbitcoin.org/t/a-case-for-standardizing-the-taproot-annex-bitvm-watchtower-proofs/3748",
+   "title": "TheGreyCow: UTXO lineage tracking and coin selection across KYC and non-KYC origins",
+   "url": "https://delvingbitcoin.org/t/thegreycow-utxo-lineage-tracking-and-coin-selection-across-kyc-and-non-kyc-origins/3761",
    "exact": true
   },
   "a16z crypto": {
@@ -4927,15 +4941,24 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Statement at the Open Commission Meeting on the Public Company Accounting Oversight Board 2027 Budget and Accounting Support Fee",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-ocm-121426",
+   "title": "Statement on Onchain Lending Pools",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
    "exact": true
   }
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 0,
-  "sent": 0,
-  "by_source": {}
+  "runs": 1,
+  "sent": 14,
+  "by_source": {
+   "Google DeepMind": 1,
+   "Google Research": 1,
+   "Apple ML Research": 1,
+   "Amazon Science": 1,
+   "Databricks": 1,
+   "Bitcoin BIPs": 2,
+   "Delving Bitcoin": 6,
+   "SEC Speeches & Statements": 1
+  }
  }
 }
