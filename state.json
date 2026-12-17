@@ -1933,7 +1933,10 @@
    "https://research.ibm.com/blog/q4bio-2-0",
    "https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior",
    "https://research.ibm.com/blog/managed-workflows",
-   "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter"
+   "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter",
+   "https://research.ibm.com/blog/falcon-2026",
+   "https://research.ibm.com/blog/world-models-and-the-rise-of-physical-ai-for-industry",
+   "https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2921,7 +2924,9 @@
    "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
    "https://huggingface.co/blog/tokenizers-v1-release",
-   "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+   "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "https://huggingface.co/blog/smolswarm",
+   "https://huggingface.co/blog/mapping-evaluation-ecosystem"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3845,7 +3850,8 @@
    "https://databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
    "https://databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
    "https://databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
-   "https://databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake"
+   "https://databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+   "https://databricks.com/blog/how-databricks-runs-700-software-factories-omnigent"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -3977,7 +3983,8 @@
    "https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb",
-   "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614"
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7"
   ],
   "Helius": [
    "https://helius.dev/blog/agave-v4-3",
@@ -4807,10 +4814,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 86,
+  "Thinking Machines": 87,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 150,
+  "Solana News": 151,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4859,13 +4866,13 @@
    "exact": true
   },
   "IBM Research": {
-   "title": "What if sharing memory could make AI smarter?",
-   "url": "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter?utm_medium=rss&utm_source=rss",
+   "title": "Programmatic inference: compiling requests into self-verifying programs",
+   "url": "https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Hugging Face Memo Series",
-   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "exact": true
   },
   "Anthropic": {
@@ -4889,8 +4896,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
-   "url": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+   "title": "How Databricks runs 700+ software factories on Omnigent",
+   "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4909,8 +4916,8 @@
    "exact": true
   },
   "Solana SIMD": {
-   "title": "Amend SIMD-0701: remove epoch-keyed fields (#766)",
-   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614",
+   "title": "SIMD-0759: Typed Transaction Signers (#759)",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7",
    "exact": true
   },
   "Helius": {
@@ -4956,18 +4963,21 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 3,
-  "sent": 22,
+  "runs": 4,
+  "sent": 29,
   "by_source": {
    "Google DeepMind": 1,
    "Google Research": 1,
    "Apple ML Research": 1,
    "Amazon Science": 1,
-   "Databricks": 1,
+   "Databricks": 2,
    "Bitcoin BIPs": 5,
    "Delving Bitcoin": 10,
    "SEC Speeches & Statements": 1,
-   "OpenAI": 1
+   "OpenAI": 1,
+   "IBM Research": 3,
+   "Hugging Face (blog)": 2,
+   "Solana SIMD": 1
   }
  }
 }
