@@ -1478,7 +1478,8 @@
    "https://openai.com/index/dynamic-weird-machine-programming",
    "https://openai.com/index/the-judgement-bubble",
    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+   "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "https://openai.com/business/customer-stories/perfectted"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -4516,7 +4517,10 @@
    "https://delvingbitcoin.org/t/a-small-shrincs-signature-verification-lab-with-fixed-test-vectors-regtest-offline/3757",
    "https://delvingbitcoin.org/t/bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor/3758",
    "https://delvingbitcoin.org/t/thegreycow-utxo-lineage-tracking-and-coin-selection-across-kyc-and-non-kyc-origins/3761",
-   "https://delvingbitcoin.org/t/rayan-cherki-but-i-remember-a-different-night/3764"
+   "https://delvingbitcoin.org/t/rayan-cherki-but-i-remember-a-different-night/3764",
+   "https://delvingbitcoin.org/t/a-thoughtful-gesture-from-a-man-who-knew/3768",
+   "https://delvingbitcoin.org/t/the-veef-vote-that-nobody-voted-for/3769",
+   "https://delvingbitcoin.org/t/cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet/3771"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4803,10 +4807,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 85,
+  "Thinking Machines": 86,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 149,
+  "Solana News": 150,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4820,8 +4824,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
    "exact": true
   },
   "Google DeepMind": {
@@ -4925,8 +4929,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Rayan Cherki, but I remember a different night",
-   "url": "https://delvingbitcoin.org/t/rayan-cherki-but-i-remember-a-different-night/3764",
+   "title": "Cryptographic review request: ark0-rescue, VOLE-in-the-head seed-preimage proofs on the Ark-0 signet",
+   "url": "https://delvingbitcoin.org/t/cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet/3771",
    "exact": true
   },
   "a16z crypto": {
@@ -4952,8 +4956,8 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 2,
-  "sent": 18,
+  "runs": 3,
+  "sent": 22,
   "by_source": {
    "Google DeepMind": 1,
    "Google Research": 1,
@@ -4961,8 +4965,9 @@
    "Amazon Science": 1,
    "Databricks": 1,
    "Bitcoin BIPs": 5,
-   "Delving Bitcoin": 7,
-   "SEC Speeches & Statements": 1
+   "Delving Bitcoin": 10,
+   "SEC Speeches & Statements": 1,
+   "OpenAI": 1
   }
  }
 }
