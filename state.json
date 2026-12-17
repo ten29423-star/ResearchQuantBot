@@ -4361,7 +4361,10 @@
    "https://github.com/bitcoin/bips/commit/c1adae92e056679a24d0849d46a9909e5f3cbf93",
    "https://github.com/bitcoin/bips/commit/c383715916d7c25d3840c9689b9c03eb00cfbfe4",
    "https://github.com/bitcoin/bips/commit/8e79e1e8bf09f8e67cc480b8c54df01f9ee24667",
-   "https://github.com/bitcoin/bips/commit/42591988324a9222a7e2cc2138132e01eabecee8"
+   "https://github.com/bitcoin/bips/commit/42591988324a9222a7e2cc2138132e01eabecee8",
+   "https://github.com/bitcoin/bips/commit/10a1d59541bf33fe8e71523274d61f21fb2aa2e9",
+   "https://github.com/bitcoin/bips/commit/a29e62496ea617263ed12548ed90e4f65299d5f4",
+   "https://github.com/bitcoin/bips/commit/01b72c1d9261c9c8fef2708387824180c217ee4f"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/open-source-bitcoin-multisig-coordinator-shared-signing-queue-hardware-wallets-live-signet-demo/2957",
@@ -4512,7 +4515,8 @@
    "https://delvingbitcoin.org/t/crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs/3754",
    "https://delvingbitcoin.org/t/a-small-shrincs-signature-verification-lab-with-fixed-test-vectors-regtest-offline/3757",
    "https://delvingbitcoin.org/t/bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor/3758",
-   "https://delvingbitcoin.org/t/thegreycow-utxo-lineage-tracking-and-coin-selection-across-kyc-and-non-kyc-origins/3761"
+   "https://delvingbitcoin.org/t/thegreycow-utxo-lineage-tracking-and-coin-selection-across-kyc-and-non-kyc-origins/3761",
+   "https://delvingbitcoin.org/t/rayan-cherki-but-i-remember-a-different-night/3764"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4799,10 +4803,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 84,
+  "Thinking Machines": 85,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 148,
+  "Solana News": 149,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4916,13 +4920,13 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "Merge pull request #2424 from siv2r/bip445-minor-fixes",
-   "url": "https://github.com/bitcoin/bips/commit/42591988324a9222a7e2cc2138132e01eabecee8",
+   "title": "Merge pull request #2387 from Rovart/bip360-ref-impl-fixes",
+   "url": "https://github.com/bitcoin/bips/commit/01b72c1d9261c9c8fef2708387824180c217ee4f",
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "TheGreyCow: UTXO lineage tracking and coin selection across KYC and non-KYC origins",
-   "url": "https://delvingbitcoin.org/t/thegreycow-utxo-lineage-tracking-and-coin-selection-across-kyc-and-non-kyc-origins/3761",
+   "title": "Rayan Cherki, but I remember a different night",
+   "url": "https://delvingbitcoin.org/t/rayan-cherki-but-i-remember-a-different-night/3764",
    "exact": true
   },
   "a16z crypto": {
@@ -4948,16 +4952,16 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 1,
-  "sent": 14,
+  "runs": 2,
+  "sent": 18,
   "by_source": {
    "Google DeepMind": 1,
    "Google Research": 1,
    "Apple ML Research": 1,
    "Amazon Science": 1,
    "Databricks": 1,
-   "Bitcoin BIPs": 2,
-   "Delving Bitcoin": 6,
+   "Bitcoin BIPs": 5,
+   "Delving Bitcoin": 7,
    "SEC Speeches & Statements": 1
   }
  }
