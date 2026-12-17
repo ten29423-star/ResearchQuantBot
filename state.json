@@ -1479,7 +1479,8 @@
    "https://openai.com/index/the-judgement-bubble",
    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "https://openai.com/business/customer-stories/perfectted"
+   "https://openai.com/business/customer-stories/perfectted",
+   "https://openai.com/index/global-post-election-report"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1828,7 +1829,8 @@
    "https://machinelearning.apple.com/research/astra-bench",
    "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
    "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
-   "https://machinelearning.apple.com/research/photopeel-layer-decomposition"
+   "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+   "https://machinelearning.apple.com/research/relevance-gated-personalization"
   ],
   "Amazon Science": [
    "https://amazon.science/blog/can-we-change-an-ai-models-architecture-without-retraining-it-from-scratch",
@@ -1936,7 +1938,8 @@
    "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter",
    "https://research.ibm.com/blog/falcon-2026",
    "https://research.ibm.com/blog/world-models-and-the-rise-of-physical-ai-for-industry",
-   "https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs"
+   "https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs",
+   "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2926,7 +2929,9 @@
    "https://huggingface.co/blog/tokenizers-v1-release",
    "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "https://huggingface.co/blog/smolswarm",
-   "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+   "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "https://huggingface.co/blog/allenai/molmo3-vllm"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3602,7 +3607,8 @@
    "https://mistral.ai/news/glm-5-4",
    "https://mistral.ai/news/content-authenticity",
    "https://mistral.ai/news/keyrings-textorca-watermark",
-   "https://mistral.ai/news/mistral-crash-dynamics"
+   "https://mistral.ai/news/mistral-crash-dynamics",
+   "https://mistral.ai/news/mistral-5"
   ],
   "Allen AI": [
    "https://allenai.org/blog/molmo2fish",
@@ -3653,7 +3659,8 @@
    "https://allenai.org/blog/molmo3",
    "https://allenai.org/blog/weather-downscaling",
    "https://allenai.org/blog/specter3",
-   "https://allenai.org/blog/google-cloud-neurips"
+   "https://allenai.org/blog/google-cloud-neurips",
+   "https://allenai.org/blog/molmo3-vllm"
   ],
   "Thinking Machines": [
    "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights",
@@ -3851,7 +3858,12 @@
    "https://databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
    "https://databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
    "https://databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
-   "https://databricks.com/blog/how-databricks-runs-700-software-factories-omnigent"
+   "https://databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+   "https://databricks.com/blog/most-underestimated-dataset-your-data-estate",
+   "https://databricks.com/blog/ai-investment-research-built-your-own-data",
+   "https://databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+   "https://databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
+   "https://databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4814,10 +4826,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 87,
+  "Thinking Machines": 88,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 151,
+  "Solana News": 152,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4831,8 +4843,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "url": "https://openai.com/business/customer-stories/perfectted",
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
    "exact": true
   },
   "Google DeepMind": {
@@ -4856,8 +4868,8 @@
    "exact": true
   },
   "Apple ML Research": {
-   "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
-   "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+   "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+   "url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
    "exact": true
   },
   "Amazon Science": {
@@ -4866,13 +4878,13 @@
    "exact": true
   },
   "IBM Research": {
-   "title": "Programmatic inference: compiling requests into self-verifying programs",
-   "url": "https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs?utm_medium=rss&utm_source=rss",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
    "exact": true
   },
   "Anthropic": {
@@ -4881,13 +4893,13 @@
    "exact": false
   },
   "Mistral": {
-   "title": "Introducing Mistral Crash Dynamics.",
-   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "title": "Mistral 5. Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
    "exact": true
   },
   "Allen AI": {
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "url": "https://allenai.org/blog/google-cloud-neurips",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://allenai.org/blog/molmo3-vllm",
    "exact": true
   },
   "Thinking Machines": {
@@ -4896,8 +4908,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "How Databricks runs 700+ software factories on Omnigent",
-   "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+   "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
+   "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4963,21 +4975,23 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 4,
-  "sent": 29,
+  "runs": 5,
+  "sent": 41,
   "by_source": {
    "Google DeepMind": 1,
    "Google Research": 1,
-   "Apple ML Research": 1,
+   "Apple ML Research": 2,
    "Amazon Science": 1,
-   "Databricks": 2,
+   "Databricks": 7,
    "Bitcoin BIPs": 5,
    "Delving Bitcoin": 10,
    "SEC Speeches & Statements": 1,
-   "OpenAI": 1,
-   "IBM Research": 3,
-   "Hugging Face (blog)": 2,
-   "Solana SIMD": 1
+   "OpenAI": 2,
+   "IBM Research": 4,
+   "Hugging Face (blog)": 4,
+   "Solana SIMD": 1,
+   "Mistral": 1,
+   "Allen AI": 1
   }
  }
 }
