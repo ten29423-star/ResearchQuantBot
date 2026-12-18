@@ -1483,7 +1483,8 @@
    "https://openai.com/index/global-post-election-report",
    "https://openai.com/index/market-beyond-your-means",
    "https://openai.com/index/introducing-gpt-live-1-2",
-   "https://openai.com/index/how-we-built-intelligent-ui"
+   "https://openai.com/index/how-we-built-intelligent-ui",
+   "https://openai.com/index/human-oversight-of-ai-research"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1742,7 +1743,9 @@
    "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
    "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
    "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
-   "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer"
+   "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+   "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+   "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk"
   ],
   "Microsoft Research": [
    "https://microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring",
@@ -1881,7 +1884,8 @@
    "https://amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
    "https://amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
    "https://amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
-   "https://amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level"
+   "https://amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+   "https://amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference"
   ],
   "IBM Research": [
    "https://research.ibm.com/blog/preparing-chip-designers-for-the-nanostack-era",
@@ -3516,7 +3520,8 @@
    "https://anthropic.com/news/policy-principles-embedded-evaluators",
    "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "https://anthropic.com/news/model-hardware-standard-arm",
-   "https://anthropic.com/research/progress-on-flashprove"
+   "https://anthropic.com/research/progress-on-flashprove",
+   "https://anthropic.com/research/working-papers/2026-05"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -4574,7 +4579,10 @@
    "https://delvingbitcoin.org/t/the-veef-vote-that-nobody-voted-for/3769",
    "https://delvingbitcoin.org/t/cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet/3771",
    "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
-   "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802"
+   "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802",
+   "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
+   "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
+   "https://delvingbitcoin.org/t/shrincs-slh-dsa-how-to-splain-your-randgen/3810"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4862,10 +4870,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 92,
+  "Thinking Machines": 93,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 156,
+  "Solana News": 157,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4879,8 +4887,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "How we built Intelligent UI in ChatGPT",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
    "exact": true
   },
   "Google DeepMind": {
@@ -4889,8 +4897,8 @@
    "exact": true
   },
   "Google Research": {
-   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
    "exact": true
   },
   "Microsoft Research": {
@@ -4909,8 +4917,8 @@
    "exact": true
   },
   "Amazon Science": {
-   "title": "Trusting the bytes: Automated formal verification at the machine code level",
-   "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+   "title": "Finding communities in a token graph speeds up long-context LLM inference",
+   "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
    "exact": true
   },
   "IBM Research": {
@@ -4924,8 +4932,8 @@
    "exact": true
   },
   "Anthropic": {
-   "title": "Progress On Flashprove",
-   "url": "https://www.anthropic.com/research/progress-on-flashprove",
+   "title": "2026 05",
+   "url": "https://www.anthropic.com/research/working-papers/2026-05",
    "exact": false
   },
   "Mistral": {
@@ -4984,8 +4992,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Is public-key confidentiality desirable, important, or even possible?",
-   "url": "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802",
+   "title": "SHRINCS/SLH-DSA: How to 'Splain your RandGen",
+   "url": "https://delvingbitcoin.org/t/shrincs-slh-dsa-how-to-splain-your-randgen/3810",
    "exact": true
   },
   "a16z crypto": {
@@ -5011,25 +5019,25 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 9,
-  "sent": 77,
+  "runs": 10,
+  "sent": 85,
   "by_source": {
    "Google DeepMind": 2,
-   "Google Research": 2,
+   "Google Research": 4,
    "Apple ML Research": 4,
-   "Amazon Science": 1,
+   "Amazon Science": 2,
    "Databricks": 11,
    "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 12,
+   "Delving Bitcoin": 15,
    "SEC Speeches & Statements": 1,
-   "OpenAI": 5,
+   "OpenAI": 6,
    "IBM Research": 4,
    "Hugging Face (blog)": 7,
    "Solana SIMD": 2,
    "Mistral": 1,
    "Allen AI": 1,
    "Bitcoin Optech": 1,
-   "Anthropic": 1,
+   "Anthropic": 2,
    "SEC Press Releases": 1
   }
  }
