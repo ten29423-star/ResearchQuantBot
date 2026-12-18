@@ -1480,7 +1480,10 @@
    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "https://openai.com/business/customer-stories/perfectted",
-   "https://openai.com/index/global-post-election-report"
+   "https://openai.com/index/global-post-election-report",
+   "https://openai.com/index/market-beyond-your-means",
+   "https://openai.com/index/introducing-gpt-live-1-2",
+   "https://openai.com/index/how-we-built-intelligent-ui"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1612,7 +1615,8 @@
    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+   "https://deepmind.google/blog/introducing-gemini-helium"
   ],
   "Google Research": [
    "https://research.google/blog/does-better-work-always-mean-better-workers",
@@ -1737,7 +1741,8 @@
    "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
    "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
    "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
-   "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks"
+   "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+   "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer"
   ],
   "Microsoft Research": [
    "https://microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring",
@@ -1831,7 +1836,8 @@
    "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
    "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
    "https://machinelearning.apple.com/research/relevance-gated-personalization",
-   "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding"
+   "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+   "https://machinelearning.apple.com/research/scaling-laws-speech-models"
   ],
   "Amazon Science": [
    "https://amazon.science/blog/can-we-change-an-ai-models-architecture-without-retraining-it-from-scratch",
@@ -2934,7 +2940,8 @@
    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "https://huggingface.co/blog/allenai/molmo3-vllm",
    "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-   "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+   "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "https://huggingface.co/blog/qwen4-harness-adapters"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3508,7 +3515,8 @@
    "https://anthropic.com/news/physical-ai",
    "https://anthropic.com/news/policy-principles-embedded-evaluators",
    "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "https://anthropic.com/news/model-hardware-standard-arm"
+   "https://anthropic.com/news/model-hardware-standard-arm",
+   "https://anthropic.com/research/progress-on-flashprove"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3868,7 +3876,9 @@
    "https://databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
    "https://databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
    "https://databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
-   "https://databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization"
+   "https://databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+   "https://databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+   "https://databricks.com/blog/using-lakebase-make-lakebase-more-reliable"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4001,7 +4011,8 @@
    "https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614",
-   "https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7"
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be"
   ],
   "Helius": [
    "https://helius.dev/blog/agave-v4-3",
@@ -4390,7 +4401,23 @@
    "https://github.com/bitcoin/bips/commit/42591988324a9222a7e2cc2138132e01eabecee8",
    "https://github.com/bitcoin/bips/commit/10a1d59541bf33fe8e71523274d61f21fb2aa2e9",
    "https://github.com/bitcoin/bips/commit/a29e62496ea617263ed12548ed90e4f65299d5f4",
-   "https://github.com/bitcoin/bips/commit/01b72c1d9261c9c8fef2708387824180c217ee4f"
+   "https://github.com/bitcoin/bips/commit/01b72c1d9261c9c8fef2708387824180c217ee4f",
+   "https://github.com/bitcoin/bips/commit/f46bee95b63c49e832870c4cbe2ded9af0159ff3",
+   "https://github.com/bitcoin/bips/commit/6c8a92babb1d69fbf08d4ff1680783802f85bd63",
+   "https://github.com/bitcoin/bips/commit/8686c0a1ae2bba46b389c47a38d64c21e7b88994",
+   "https://github.com/bitcoin/bips/commit/f4561bccdb0c927e3990605ad9577c83477fe6b6",
+   "https://github.com/bitcoin/bips/commit/f66acc0a4c8114137fe95ec6fbe52ff9be659594",
+   "https://github.com/bitcoin/bips/commit/5d8a4c96704d1699c0b5eab507441ef9f8c11643",
+   "https://github.com/bitcoin/bips/commit/195316e76d1502c8542945643ab84533c1725c8d",
+   "https://github.com/bitcoin/bips/commit/63dc0d199cefef8f82af8543f93e20519671027d",
+   "https://github.com/bitcoin/bips/commit/60fdd3bec8a265d097b288b157398c55aeab78bc",
+   "https://github.com/bitcoin/bips/commit/7f7946e4d1ee5c52472c5cee24cee221f6d4e4ba",
+   "https://github.com/bitcoin/bips/commit/1520e170e6a3754924acaf6402bfb400a0f51c7b",
+   "https://github.com/bitcoin/bips/commit/e7483a3a2ae9fd9ef4e65219dc5fb46df2f2527e",
+   "https://github.com/bitcoin/bips/commit/e814bf5bb34e177bb9020bf0d1e2f70c6186cc27",
+   "https://github.com/bitcoin/bips/commit/f587ffce89ec1cf2dcd40e5180c49bb35d934579",
+   "https://github.com/bitcoin/bips/commit/3b258a6f08485c987a283db92c34e6d41bf1a83b",
+   "https://github.com/bitcoin/bips/commit/0920e60638546bbb982dd5f2b7ad21a9f4617ea6"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/open-source-bitcoin-multisig-coordinator-shared-signing-queue-hardware-wallets-live-signet-demo/2957",
@@ -4546,7 +4573,8 @@
    "https://delvingbitcoin.org/t/a-thoughtful-gesture-from-a-man-who-knew/3768",
    "https://delvingbitcoin.org/t/the-veef-vote-that-nobody-voted-for/3769",
    "https://delvingbitcoin.org/t/cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet/3771",
-   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789"
+   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+   "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4689,7 +4717,8 @@
    "https://sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
    "https://sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
    "https://sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
-   "https://sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
+   "https://sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "https://sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4833,10 +4862,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 91,
+  "Thinking Machines": 92,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 155,
+  "Solana News": 156,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4850,18 +4879,18 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Global post-election report",
-   "url": "https://openai.com/index/global-post-election-report",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
    "exact": true
   },
   "Google DeepMind": {
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "title": "Introducing Gemini Helium",
+   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
    "exact": true
   },
   "Google Research": {
-   "title": "Building planetary resilience against disease outbreaks",
-   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
    "exact": true
   },
   "Microsoft Research": {
@@ -4875,8 +4904,8 @@
    "exact": true
   },
   "Apple ML Research": {
-   "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
-   "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+   "title": "Scaling Laws for Speech-Only Language Models",
+   "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
    "exact": true
   },
   "Amazon Science": {
@@ -4890,13 +4919,13 @@
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
    "exact": true
   },
   "Anthropic": {
-   "title": "Model Hardware Standard Arm",
-   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "title": "Progress On Flashprove",
+   "url": "https://www.anthropic.com/research/progress-on-flashprove",
    "exact": false
   },
   "Mistral": {
@@ -4915,8 +4944,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
-   "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+   "title": "Using Lakebase to make Lakebase more reliable",
+   "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4935,8 +4964,8 @@
    "exact": true
   },
   "Solana SIMD": {
-   "title": "SIMD-0759: Typed Transaction Signers (#759)",
-   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7",
+   "title": "amend 558: support multiple leaders (#767)",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be",
    "exact": true
   },
   "Helius": {
@@ -4950,13 +4979,13 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "Merge pull request #2387 from Rovart/bip360-ref-impl-fixes",
-   "url": "https://github.com/bitcoin/bips/commit/01b72c1d9261c9c8fef2708387824180c217ee4f",
+   "title": "Merge pull request #2390 from wijehyeon/codex/bip360-vector-checks-op…",
+   "url": "https://github.com/bitcoin/bips/commit/0920e60638546bbb982dd5f2b7ad21a9f4617ea6",
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Waystone: Bitcoin cryptography upgrade proposal",
-   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+   "title": "Is public-key confidentiality desirable, important, or even possible?",
+   "url": "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802",
    "exact": true
   },
   "a16z crypto": {
@@ -4965,8 +4994,8 @@
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
    "exact": true
   },
   "SEC Trading Suspensions": {
@@ -4982,24 +5011,26 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 8,
-  "sent": 48,
+  "runs": 9,
+  "sent": 77,
   "by_source": {
-   "Google DeepMind": 1,
-   "Google Research": 1,
-   "Apple ML Research": 3,
+   "Google DeepMind": 2,
+   "Google Research": 2,
+   "Apple ML Research": 4,
    "Amazon Science": 1,
-   "Databricks": 9,
-   "Bitcoin BIPs": 5,
-   "Delving Bitcoin": 11,
+   "Databricks": 11,
+   "Bitcoin BIPs": 21,
+   "Delving Bitcoin": 12,
    "SEC Speeches & Statements": 1,
-   "OpenAI": 2,
+   "OpenAI": 5,
    "IBM Research": 4,
-   "Hugging Face (blog)": 6,
-   "Solana SIMD": 1,
+   "Hugging Face (blog)": 7,
+   "Solana SIMD": 2,
    "Mistral": 1,
    "Allen AI": 1,
-   "Bitcoin Optech": 1
+   "Bitcoin Optech": 1,
+   "Anthropic": 1,
+   "SEC Press Releases": 1
   }
  }
 }
