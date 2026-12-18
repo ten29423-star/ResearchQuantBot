@@ -2933,7 +2933,8 @@
    "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3866,7 +3867,8 @@
    "https://databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
    "https://databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
    "https://databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
-   "https://databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit"
+   "https://databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+   "https://databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4830,10 +4832,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 89,
+  "Thinking Machines": 90,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 153,
+  "Solana News": 154,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4887,8 +4889,8 @@
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
    "exact": true
   },
   "Anthropic": {
@@ -4912,8 +4914,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
-   "url": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+   "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+   "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4979,20 +4981,20 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 6,
-  "sent": 45,
+  "runs": 7,
+  "sent": 47,
   "by_source": {
    "Google DeepMind": 1,
    "Google Research": 1,
    "Apple ML Research": 3,
    "Amazon Science": 1,
-   "Databricks": 8,
+   "Databricks": 9,
    "Bitcoin BIPs": 5,
    "Delving Bitcoin": 11,
    "SEC Speeches & Statements": 1,
    "OpenAI": 2,
    "IBM Research": 4,
-   "Hugging Face (blog)": 5,
+   "Hugging Face (blog)": 6,
    "Solana SIMD": 1,
    "Mistral": 1,
    "Allen AI": 1
