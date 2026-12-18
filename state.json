@@ -1830,7 +1830,8 @@
    "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
    "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
    "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
-   "https://machinelearning.apple.com/research/relevance-gated-personalization"
+   "https://machinelearning.apple.com/research/relevance-gated-personalization",
+   "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding"
   ],
   "Amazon Science": [
    "https://amazon.science/blog/can-we-change-an-ai-models-architecture-without-retraining-it-from-scratch",
@@ -2931,7 +2932,8 @@
    "https://huggingface.co/blog/smolswarm",
    "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "https://huggingface.co/blog/allenai/molmo3-vllm"
+   "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3863,7 +3865,8 @@
    "https://databricks.com/blog/ai-investment-research-built-your-own-data",
    "https://databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
    "https://databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
-   "https://databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia"
+   "https://databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+   "https://databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4539,7 +4542,8 @@
    "https://delvingbitcoin.org/t/rayan-cherki-but-i-remember-a-different-night/3764",
    "https://delvingbitcoin.org/t/a-thoughtful-gesture-from-a-man-who-knew/3768",
    "https://delvingbitcoin.org/t/the-veef-vote-that-nobody-voted-for/3769",
-   "https://delvingbitcoin.org/t/cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet/3771"
+   "https://delvingbitcoin.org/t/cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet/3771",
+   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4826,10 +4830,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 88,
+  "Thinking Machines": 89,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 152,
+  "Solana News": 153,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4868,8 +4872,8 @@
    "exact": true
   },
   "Apple ML Research": {
-   "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
-   "url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+   "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+   "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
    "exact": true
   },
   "Amazon Science": {
@@ -4883,8 +4887,8 @@
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
    "exact": true
   },
   "Anthropic": {
@@ -4908,8 +4912,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
-   "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+   "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
+   "url": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4948,8 +4952,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Cryptographic review request: ark0-rescue, VOLE-in-the-head seed-preimage proofs on the Ark-0 signet",
-   "url": "https://delvingbitcoin.org/t/cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet/3771",
+   "title": "Waystone: Bitcoin cryptography upgrade proposal",
+   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
    "exact": true
   },
   "a16z crypto": {
@@ -4975,20 +4979,20 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 5,
-  "sent": 41,
+  "runs": 6,
+  "sent": 45,
   "by_source": {
    "Google DeepMind": 1,
    "Google Research": 1,
-   "Apple ML Research": 2,
+   "Apple ML Research": 3,
    "Amazon Science": 1,
-   "Databricks": 7,
+   "Databricks": 8,
    "Bitcoin BIPs": 5,
-   "Delving Bitcoin": 10,
+   "Delving Bitcoin": 11,
    "SEC Speeches & Statements": 1,
    "OpenAI": 2,
    "IBM Research": 4,
-   "Hugging Face (blog)": 4,
+   "Hugging Face (blog)": 5,
    "Solana SIMD": 1,
    "Mistral": 1,
    "Allen AI": 1
