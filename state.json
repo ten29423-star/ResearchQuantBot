@@ -4877,10 +4877,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 95,
+  "Thinking Machines": 96,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 159,
+  "Solana News": 160,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -5026,7 +5026,7 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 12,
+  "runs": 13,
   "sent": 92,
   "by_source": {
    "Google DeepMind": 2,
