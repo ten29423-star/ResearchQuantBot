@@ -4587,7 +4587,10 @@
    "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
    "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
    "https://delvingbitcoin.org/t/shrincs-slh-dsa-how-to-splain-your-randgen/3810",
-   "https://delvingbitcoin.org/t/new-pos-quantum-future/3827"
+   "https://delvingbitcoin.org/t/new-pos-quantum-future/3827",
+   "https://delvingbitcoin.org/t/sok-waystone-hashcover-and-hsm-support/3833",
+   "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834",
+   "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4878,10 +4881,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 97,
+  "Thinking Machines": 98,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 161,
+  "Solana News": 162,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -5000,8 +5003,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "New Pos-Quantum Future",
-   "url": "https://delvingbitcoin.org/t/new-pos-quantum-future/3827",
+   "title": "Hashstone: Hashcover + P-521",
+   "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
    "exact": true
   },
   "a16z crypto": {
@@ -5027,8 +5030,8 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 14,
-  "sent": 93,
+  "runs": 15,
+  "sent": 96,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
@@ -5036,7 +5039,7 @@
    "Amazon Science": 2,
    "Databricks": 11,
    "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 16,
+   "Delving Bitcoin": 19,
    "SEC Speeches & Statements": 3,
    "OpenAI": 9,
    "IBM Research": 4,
