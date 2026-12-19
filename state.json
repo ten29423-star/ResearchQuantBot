@@ -4586,7 +4586,8 @@
    "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802",
    "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
    "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
-   "https://delvingbitcoin.org/t/shrincs-slh-dsa-how-to-splain-your-randgen/3810"
+   "https://delvingbitcoin.org/t/shrincs-slh-dsa-how-to-splain-your-randgen/3810",
+   "https://delvingbitcoin.org/t/new-pos-quantum-future/3827"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4877,10 +4878,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 96,
+  "Thinking Machines": 97,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 160,
+  "Solana News": 161,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4999,8 +5000,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "SHRINCS/SLH-DSA: How to 'Splain your RandGen",
-   "url": "https://delvingbitcoin.org/t/shrincs-slh-dsa-how-to-splain-your-randgen/3810",
+   "title": "New Pos-Quantum Future",
+   "url": "https://delvingbitcoin.org/t/new-pos-quantum-future/3827",
    "exact": true
   },
   "a16z crypto": {
@@ -5026,8 +5027,8 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 13,
-  "sent": 92,
+  "runs": 14,
+  "sent": 93,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
@@ -5035,7 +5036,7 @@
    "Amazon Science": 2,
    "Databricks": 11,
    "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 15,
+   "Delving Bitcoin": 16,
    "SEC Speeches & Statements": 3,
    "OpenAI": 9,
    "IBM Research": 4,
