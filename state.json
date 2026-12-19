@@ -1484,7 +1484,10 @@
    "https://openai.com/index/market-beyond-your-means",
    "https://openai.com/index/introducing-gpt-live-1-2",
    "https://openai.com/index/how-we-built-intelligent-ui",
-   "https://openai.com/index/human-oversight-of-ai-research"
+   "https://openai.com/index/human-oversight-of-ai-research",
+   "https://openai.com/index/faster-inference-with-etched",
+   "https://openai.com/business/customer-stories/qodo",
+   "https://openai.com/business/customer-stories/abundance-wealth-counselors"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -4726,7 +4729,8 @@
    "https://sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
    "https://sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
    "https://sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-   "https://sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
+   "https://sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "https://sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4827,7 +4831,9 @@
    "https://sec.gov/newsroom/speeches-statements/atkins-statement-ocm-121426",
    "https://sec.gov/newsroom/speeches-statements/uyeda-statement-ocm-121426",
    "https://sec.gov/newsroom/speeches-statements/hohl-statement-ocm-121426",
-   "https://sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626"
+   "https://sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+   "https://sec.gov/newsroom/speeches-statements/uyeda-statement-regulation-nms-121826",
+   "https://sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826"
   ]
  },
  "feeds": {
@@ -4870,10 +4876,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 93,
+  "Thinking Machines": 94,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 157,
+  "Solana News": 158,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4887,8 +4893,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "exact": true
   },
   "Google DeepMind": {
@@ -5002,8 +5008,8 @@
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
    "exact": true
   },
   "SEC Trading Suspensions": {
@@ -5012,15 +5018,15 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Statement on Onchain Lending Pools",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+   "title": "Statement on Rescinding Regulation NMS Rules 611 and 610(e)",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826",
    "exact": true
   }
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 10,
-  "sent": 85,
+  "runs": 11,
+  "sent": 91,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
@@ -5029,8 +5035,8 @@
    "Databricks": 11,
    "Bitcoin BIPs": 21,
    "Delving Bitcoin": 15,
-   "SEC Speeches & Statements": 1,
-   "OpenAI": 6,
+   "SEC Speeches & Statements": 3,
+   "OpenAI": 9,
    "IBM Research": 4,
    "Hugging Face (blog)": 7,
    "Solana SIMD": 2,
@@ -5038,7 +5044,7 @@
    "Allen AI": 1,
    "Bitcoin Optech": 1,
    "Anthropic": 2,
-   "SEC Press Releases": 1
+   "SEC Press Releases": 2
   }
  }
 }
