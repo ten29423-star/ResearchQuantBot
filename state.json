@@ -3524,7 +3524,8 @@
    "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "https://anthropic.com/news/model-hardware-standard-arm",
    "https://anthropic.com/research/progress-on-flashprove",
-   "https://anthropic.com/research/working-papers/2026-05"
+   "https://anthropic.com/research/working-papers/2026-05",
+   "https://anthropic.com/news/expanding-safeguards-ai-research"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -4876,10 +4877,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 94,
+  "Thinking Machines": 95,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 158,
+  "Solana News": 159,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4938,8 +4939,8 @@
    "exact": true
   },
   "Anthropic": {
-   "title": "2026 05",
-   "url": "https://www.anthropic.com/research/working-papers/2026-05",
+   "title": "Expanding Safeguards Ai Research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "exact": false
   },
   "Mistral": {
@@ -5025,8 +5026,8 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 11,
-  "sent": 91,
+  "runs": 12,
+  "sent": 92,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
@@ -5043,7 +5044,7 @@
    "Mistral": 1,
    "Allen AI": 1,
    "Bitcoin Optech": 1,
-   "Anthropic": 2,
+   "Anthropic": 3,
    "SEC Press Releases": 2
   }
  }
