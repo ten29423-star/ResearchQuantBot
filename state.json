@@ -4594,7 +4594,11 @@
    "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
    "https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838",
    "https://delvingbitcoin.org/t/goldilocks-proposal-for-post-quantum/3839",
-   "https://delvingbitcoin.org/t/querying-for-balances-without-public-keys/3858"
+   "https://delvingbitcoin.org/t/querying-for-balances-without-public-keys/3858",
+   "https://delvingbitcoin.org/t/private-proofs-of-p2mr-spending-rules-before-the-first-deposit/3861",
+   "https://delvingbitcoin.org/t/a-cryptographic-bill-of-materials-cbom-for-bitcoin-core-v32-1/3862",
+   "https://delvingbitcoin.org/t/bip-drafts-opcode-free-hash-locks-trifold-hash-based-signatures-running-on-a-live-fork/3863",
+   "https://delvingbitcoin.org/t/bip-draft-psbt-sign-all-methods-or-none/3864"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4886,10 +4890,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 103,
+  "Thinking Machines": 104,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 167,
+  "Solana News": 168,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -5008,8 +5012,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Querying For Balances Without Public Keys",
-   "url": "https://delvingbitcoin.org/t/querying-for-balances-without-public-keys/3858",
+   "title": "[BIP Draft] PSBT: sign all methods or none",
+   "url": "https://delvingbitcoin.org/t/bip-draft-psbt-sign-all-methods-or-none/3864",
    "exact": true
   },
   "a16z crypto": {
@@ -5035,8 +5039,8 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 20,
-  "sent": 101,
+  "runs": 21,
+  "sent": 105,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
@@ -5044,7 +5048,7 @@
    "Amazon Science": 2,
    "Databricks": 11,
    "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 22,
+   "Delving Bitcoin": 26,
    "SEC Speeches & Statements": 4,
    "OpenAI": 9,
    "IBM Research": 4,
