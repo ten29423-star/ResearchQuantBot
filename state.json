@@ -4590,7 +4590,9 @@
    "https://delvingbitcoin.org/t/new-pos-quantum-future/3827",
    "https://delvingbitcoin.org/t/sok-waystone-hashcover-and-hsm-support/3833",
    "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834",
-   "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835"
+   "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
+   "https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838",
+   "https://delvingbitcoin.org/t/goldilocks-proposal-for-post-quantum/3839"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4881,10 +4883,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 99,
+  "Thinking Machines": 100,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 163,
+  "Solana News": 164,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -5003,8 +5005,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Hashstone: Hashcover + P-521",
-   "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
+   "title": "Goldilocks Proposal for Post Quantum",
+   "url": "https://delvingbitcoin.org/t/goldilocks-proposal-for-post-quantum/3839",
    "exact": true
   },
   "a16z crypto": {
@@ -5030,8 +5032,8 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 16,
-  "sent": 96,
+  "runs": 17,
+  "sent": 98,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
@@ -5039,7 +5041,7 @@
    "Amazon Science": 2,
    "Databricks": 11,
    "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 19,
+   "Delving Bitcoin": 21,
    "SEC Speeches & Statements": 3,
    "OpenAI": 9,
    "IBM Research": 4,
