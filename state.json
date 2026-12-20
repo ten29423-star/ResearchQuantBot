@@ -4840,7 +4840,8 @@
    "https://sec.gov/newsroom/speeches-statements/hohl-statement-ocm-121426",
    "https://sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
    "https://sec.gov/newsroom/speeches-statements/uyeda-statement-regulation-nms-121826",
-   "https://sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826"
+   "https://sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826",
+   "https://sec.gov/newsroom/speeches-statements/atkins-uyeda-statement-new-commissioners-dec-2026"
   ]
  },
  "feeds": {
@@ -4883,10 +4884,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 101,
+  "Thinking Machines": 102,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 165,
+  "Solana News": 166,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -5025,15 +5026,15 @@
    "exact": true
   },
   "SEC Speeches & Statements": {
-   "title": "Statement on Rescinding Regulation NMS Rules 611 and 610(e)",
-   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826",
+   "title": "Statement on the Confirmation of Kristin Johnson and Steven Levine",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-uyeda-statement-new-commissioners-dec-2026",
    "exact": true
   }
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 18,
-  "sent": 98,
+  "runs": 19,
+  "sent": 99,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
@@ -5042,7 +5043,7 @@
    "Databricks": 11,
    "Bitcoin BIPs": 21,
    "Delving Bitcoin": 21,
-   "SEC Speeches & Statements": 3,
+   "SEC Speeches & Statements": 4,
    "OpenAI": 9,
    "IBM Research": 4,
    "Hugging Face (blog)": 7,
