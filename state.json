@@ -4021,7 +4021,8 @@
    "https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7",
-   "https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be"
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567"
   ],
   "Helius": [
    "https://helius.dev/blog/agave-v4-3",
@@ -4592,7 +4593,8 @@
    "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834",
    "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
    "https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838",
-   "https://delvingbitcoin.org/t/goldilocks-proposal-for-post-quantum/3839"
+   "https://delvingbitcoin.org/t/goldilocks-proposal-for-post-quantum/3839",
+   "https://delvingbitcoin.org/t/querying-for-balances-without-public-keys/3858"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4884,10 +4886,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 102,
+  "Thinking Machines": 103,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 166,
+  "Solana News": 167,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4986,8 +4988,8 @@
    "exact": true
   },
   "Solana SIMD": {
-   "title": "amend 558: support multiple leaders (#767)",
-   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be",
+   "title": "Amend SIMD-0676 to omit historical vote and root slots (#768)",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567",
    "exact": true
   },
   "Helius": {
@@ -5006,8 +5008,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Goldilocks Proposal for Post Quantum",
-   "url": "https://delvingbitcoin.org/t/goldilocks-proposal-for-post-quantum/3839",
+   "title": "Querying For Balances Without Public Keys",
+   "url": "https://delvingbitcoin.org/t/querying-for-balances-without-public-keys/3858",
    "exact": true
   },
   "a16z crypto": {
@@ -5033,8 +5035,8 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 19,
-  "sent": 99,
+  "runs": 20,
+  "sent": 101,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
@@ -5042,12 +5044,12 @@
    "Amazon Science": 2,
    "Databricks": 11,
    "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 21,
+   "Delving Bitcoin": 22,
    "SEC Speeches & Statements": 4,
    "OpenAI": 9,
    "IBM Research": 4,
    "Hugging Face (blog)": 7,
-   "Solana SIMD": 2,
+   "Solana SIMD": 3,
    "Mistral": 1,
    "Allen AI": 1,
    "Bitcoin Optech": 1,
