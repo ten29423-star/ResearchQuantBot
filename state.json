@@ -4600,7 +4600,9 @@
    "https://delvingbitcoin.org/t/bip-drafts-opcode-free-hash-locks-trifold-hash-based-signatures-running-on-a-live-fork/3863",
    "https://delvingbitcoin.org/t/bip-draft-psbt-sign-all-methods-or-none/3864",
    "https://delvingbitcoin.org/t/bitcoin-quantum-upgrade/3867",
-   "https://delvingbitcoin.org/t/ur3-repair-frames-for-animated-qr-codes-for-post-quantum-psbts/3868"
+   "https://delvingbitcoin.org/t/ur3-repair-frames-for-animated-qr-codes-for-post-quantum-psbts/3868",
+   "https://delvingbitcoin.org/t/verifiable-xor-key-splitting-checking-2-of-2-xor-backups-against-a-public-key-without-recombining/3871",
+   "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4884,7 +4886,7 @@
   "Google DeepMind": 0,
   "Google Research": 0,
   "Microsoft Research": 0,
-  "NVIDIA Research": 0,
+  "NVIDIA Research": 1,
   "Apple ML Research": 0,
   "Amazon Science": 0,
   "IBM Research": 0,
@@ -4892,10 +4894,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 105,
+  "Thinking Machines": 106,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 169,
+  "Solana News": 170,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -5014,8 +5016,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "UR3: repair frames for animated QR codes, for post-quantum PSBTs",
-   "url": "https://delvingbitcoin.org/t/ur3-repair-frames-for-animated-qr-codes-for-post-quantum-psbts/3868",
+   "title": "Fixed-SHRINCS-key with HD-ECC keys: good combo for HD and PQ?",
+   "url": "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881",
    "exact": true
   },
   "a16z crypto": {
@@ -5041,8 +5043,8 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 22,
-  "sent": 107,
+  "runs": 23,
+  "sent": 109,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
@@ -5050,7 +5052,7 @@
    "Amazon Science": 2,
    "Databricks": 11,
    "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 28,
+   "Delving Bitcoin": 30,
    "SEC Speeches & Statements": 4,
    "OpenAI": 9,
    "IBM Research": 4,
