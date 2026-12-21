@@ -1487,7 +1487,10 @@
    "https://openai.com/index/human-oversight-of-ai-research",
    "https://openai.com/index/faster-inference-with-etched",
    "https://openai.com/business/customer-stories/qodo",
-   "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+   "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "https://openai.com/index/next-generation-game-development",
+   "https://openai.com/index/gpt-ada-physics",
+   "https://openai.com/index/voyager"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1888,7 +1891,9 @@
    "https://amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
    "https://amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
    "https://amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
-   "https://amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference"
+   "https://amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+   "https://amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
+   "https://amazon.science/blog/extremely-sparse-supervision-in-llm-post-training"
   ],
   "IBM Research": [
    "https://research.ibm.com/blog/preparing-chip-designers-for-the-nanostack-era",
@@ -1953,7 +1958,8 @@
    "https://research.ibm.com/blog/falcon-2026",
    "https://research.ibm.com/blog/world-models-and-the-rise-of-physical-ai-for-industry",
    "https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs",
-   "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch"
+   "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch",
+   "https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting"
   ],
   "Hugging Face (blog)": [
    "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
@@ -2948,7 +2954,9 @@
    "https://huggingface.co/blog/allenai/molmo3-vllm",
    "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "https://huggingface.co/blog/qwen4-harness-adapters"
+   "https://huggingface.co/blog/qwen4-harness-adapters",
+   "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
   ],
   "Anthropic": [
    "https://anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -3525,7 +3533,9 @@
    "https://anthropic.com/news/model-hardware-standard-arm",
    "https://anthropic.com/research/progress-on-flashprove",
    "https://anthropic.com/research/working-papers/2026-05",
-   "https://anthropic.com/news/expanding-safeguards-ai-research"
+   "https://anthropic.com/news/expanding-safeguards-ai-research",
+   "https://anthropic.com/research/aligning-claude",
+   "https://anthropic.com/news/updating-claudes-constitution"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3887,7 +3897,10 @@
    "https://databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
    "https://databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
    "https://databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
-   "https://databricks.com/blog/using-lakebase-make-lakebase-more-reliable"
+   "https://databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+   "https://databricks.com/blog/production-ml-agentic-era-2026-review",
+   "https://databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+   "https://databricks.com/blog/ai-insurance-underwriting-built-your-own-data"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4022,7 +4035,9 @@
    "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be",
-   "https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567"
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/570f1a5888618dffec3ff32f63a70cfb4706fbc3",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1"
   ],
   "Helius": [
    "https://helius.dev/blog/agave-v4-3",
@@ -4602,7 +4617,11 @@
    "https://delvingbitcoin.org/t/bitcoin-quantum-upgrade/3867",
    "https://delvingbitcoin.org/t/ur3-repair-frames-for-animated-qr-codes-for-post-quantum-psbts/3868",
    "https://delvingbitcoin.org/t/verifiable-xor-key-splitting-checking-2-of-2-xor-backups-against-a-public-key-without-recombining/3871",
-   "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881"
+   "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881",
+   "https://delvingbitcoin.org/t/p2qop-closing-notes-and-unfinished-work/3884",
+   "https://delvingbitcoin.org/t/q-day-a-simulator-for-teaching-post-quantum-signatures-and-bitcoin-migration-trade-offs/3885",
+   "https://delvingbitcoin.org/t/witness-transaction-inclusion-proofs-keeping-one-format/3886",
+   "https://delvingbitcoin.org/t/security-cryptographic-design-considerations-for-pq-ai/3898"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4747,7 +4766,8 @@
    "https://sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
    "https://sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
    "https://sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
-   "https://sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+   "https://sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "https://sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
   ],
   "SEC Trading Suspensions": [
    "https://sec.gov/files/litigation/suspensions/2026/34-105675.pdf",
@@ -4886,7 +4906,7 @@
   "Google DeepMind": 0,
   "Google Research": 0,
   "Microsoft Research": 0,
-  "NVIDIA Research": 1,
+  "NVIDIA Research": 0,
   "Apple ML Research": 0,
   "Amazon Science": 0,
   "IBM Research": 0,
@@ -4894,10 +4914,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 106,
+  "Thinking Machines": 107,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 170,
+  "Solana News": 171,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4911,8 +4931,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
    "exact": true
   },
   "Google DeepMind": {
@@ -4941,23 +4961,23 @@
    "exact": true
   },
   "Amazon Science": {
-   "title": "Finding communities in a token graph speeds up long-context LLM inference",
-   "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+   "title": "Extremely sparse supervision in LLM post-training",
+   "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
    "exact": true
   },
   "IBM Research": {
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "url": "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch?utm_medium=rss&utm_source=rss",
+   "title": "How a new hypernetwork enables LLMs to get answers by voting",
+   "url": "https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting?utm_medium=rss&utm_source=rss",
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "exact": true
   },
   "Anthropic": {
-   "title": "Expanding Safeguards Ai Research",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "title": "Updating Claudes Constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
    "exact": false
   },
   "Mistral": {
@@ -4976,8 +4996,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Using Lakebase to make Lakebase more reliable",
-   "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+   "title": "AI for insurance underwriting, built on your own data",
+   "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -4996,8 +5016,8 @@
    "exact": true
   },
   "Solana SIMD": {
-   "title": "Amend SIMD-0676 to omit historical vote and root slots (#768)",
-   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567",
+   "title": "Amend SIMD-0326: define BLS signer indices (#727)",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1",
    "exact": true
   },
   "Helius": {
@@ -5016,8 +5036,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Fixed-SHRINCS-key with HD-ECC keys: good combo for HD and PQ?",
-   "url": "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881",
+   "title": "Security/cryptographic design considerations for PQ/AI",
+   "url": "https://delvingbitcoin.org/t/security-cryptographic-design-considerations-for-pq-ai/3898",
    "exact": true
   },
   "a16z crypto": {
@@ -5026,8 +5046,8 @@
    "exact": true
   },
   "SEC Press Releases": {
-   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
    "exact": true
   },
   "SEC Trading Suspensions": {
@@ -5043,26 +5063,26 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 23,
-  "sent": 109,
+  "runs": 24,
+  "sent": 129,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
    "Apple ML Research": 4,
-   "Amazon Science": 2,
-   "Databricks": 11,
+   "Amazon Science": 4,
+   "Databricks": 14,
    "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 30,
+   "Delving Bitcoin": 34,
    "SEC Speeches & Statements": 4,
-   "OpenAI": 9,
-   "IBM Research": 4,
-   "Hugging Face (blog)": 7,
-   "Solana SIMD": 3,
+   "OpenAI": 12,
+   "IBM Research": 5,
+   "Hugging Face (blog)": 9,
+   "Solana SIMD": 5,
    "Mistral": 1,
    "Allen AI": 1,
    "Bitcoin Optech": 1,
-   "Anthropic": 3,
-   "SEC Press Releases": 2
+   "Anthropic": 5,
+   "SEC Press Releases": 3
   }
  }
 }
