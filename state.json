@@ -1494,7 +1494,9 @@
    "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "https://openai.com/index/opening-an-openai-office-in-canada"
+   "https://openai.com/index/opening-an-openai-office-in-canada",
+   "https://openai.com/index/openai-safety-cases-update",
+   "https://openai.com/index/chatgpt-financial-services-updates"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1852,7 +1854,8 @@
    "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
    "https://machinelearning.apple.com/research/relevance-gated-personalization",
    "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
-   "https://machinelearning.apple.com/research/scaling-laws-speech-models"
+   "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+   "https://machinelearning.apple.com/research/co-evolving-generative-retriever"
   ],
   "Amazon Science": [
    "https://amazon.science/blog/can-we-change-an-ai-models-architecture-without-retraining-it-from-scratch",
@@ -3543,7 +3546,9 @@
    "https://anthropic.com/research/aligning-claude",
    "https://anthropic.com/news/updating-claudes-constitution",
    "https://anthropic.com/research/ai-changing-ai-research",
-   "https://anthropic.com/news/piloting-a-speed-limit"
+   "https://anthropic.com/news/piloting-a-speed-limit",
+   "https://anthropic.com/research/will-claude-discover-dark-matter",
+   "https://anthropic.com/research/oss-scanner-dec-2026"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3990,7 +3995,9 @@
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.1",
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.3",
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.4",
-   "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.0"
+   "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.0",
+   "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.5",
+   "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.1"
   ],
   "Solana SIMD": [
    "https://github.com/solana-foundation/solana-improvement-documents/commit/f1f6c8b05dc205552d3c290a854a438392701107",
@@ -4049,7 +4056,8 @@
    "https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/570f1a5888618dffec3ff32f63a70cfb4706fbc3",
-   "https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1"
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328"
   ],
   "Helius": [
    "https://helius.dev/blog/agave-v4-3",
@@ -4288,7 +4296,8 @@
    "https://bitcoinops.org/en/podcast/2026/12/08",
    "https://bitcoinops.org/en/newsletters/2026/12/11",
    "https://bitcoinops.org/en/podcast/2026/12/15",
-   "https://bitcoinops.org/en/newsletters/2026/12/18"
+   "https://bitcoinops.org/en/newsletters/2026/12/18",
+   "https://bitcoinops.org/en/podcast/2026/12/22"
   ],
   "Bitcoin BIPs": [
    "https://github.com/bitcoin/bips/commit/927b6de9915c9262615a6399de51b200f81e5aa4",
@@ -4638,7 +4647,9 @@
    "https://delvingbitcoin.org/t/hybrid-post-quantum-bolt-8/3921",
    "https://delvingbitcoin.org/t/on-ai-llm-assisted-posts/3925",
    "https://delvingbitcoin.org/t/washstone-secp160k1-192k1-canary-wallets-for-pre-quantum-alignment/3942",
-   "https://delvingbitcoin.org/t/exact-blockspace-lower-bounds-for-mainnet-p2mr-migration-block-961-000-census/3951"
+   "https://delvingbitcoin.org/t/exact-blockspace-lower-bounds-for-mainnet-p2mr-migration-block-961-000-census/3951",
+   "https://delvingbitcoin.org/t/freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone/3953",
+   "https://delvingbitcoin.org/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4931,10 +4942,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 110,
+  "Thinking Machines": 111,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 174,
+  "Solana News": 175,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4948,8 +4959,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Opening an OpenAI Office in Canada",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
    "exact": true
   },
   "Google DeepMind": {
@@ -4973,8 +4984,8 @@
    "exact": true
   },
   "Apple ML Research": {
-   "title": "Scaling Laws for Speech-Only Language Models",
-   "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+   "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+   "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
    "exact": true
   },
   "Amazon Science": {
@@ -4993,8 +5004,8 @@
    "exact": true
   },
   "Anthropic": {
-   "title": "Piloting A Speed Limit",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "title": "Oss Scanner Dec 2026",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
    "exact": false
   },
   "Mistral": {
@@ -5028,13 +5039,13 @@
    "exact": true
   },
   "Firedancer (releases)": {
-   "title": "Firedancer Testnet Release v26.12.0",
-   "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.0",
+   "title": "Firedancer Testnet Release v26.12.1",
+   "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.1",
    "exact": true
   },
   "Solana SIMD": {
-   "title": "Amend SIMD-0326: define BLS signer indices (#727)",
-   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1",
+   "title": "SIMD-0723: Remove Durable Nonces (#723)",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328",
    "exact": true
   },
   "Helius": {
@@ -5043,8 +5054,8 @@
    "exact": true
   },
   "Bitcoin Optech": {
-   "title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
-   "url": "https://bitcoinops.org/en/newsletters/2026/12/18/",
+   "title": "Bitcoin Optech Newsletter #436 Recap Podcast",
+   "url": "https://bitcoinops.org/en/podcast/2026/12/22/",
    "exact": true
   },
   "Bitcoin BIPs": {
@@ -5053,8 +5064,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Exact blockspace lower bounds for mainnet P2MR migration (block 961,000 census)",
-   "url": "https://delvingbitcoin.org/t/exact-blockspace-lower-bounds-for-mainnet-p2mr-migration-block-961-000-census/3951",
+   "title": "Bitcoin Quantum Parachute (BQP): a dormant emergency plan for the quantum transition",
+   "url": "https://delvingbitcoin.org/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958",
    "exact": true
   },
   "a16z crypto": {
@@ -5080,27 +5091,28 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 27,
-  "sent": 146,
+  "runs": 28,
+  "sent": 157,
   "by_source": {
    "Google DeepMind": 3,
    "Google Research": 5,
-   "Apple ML Research": 4,
+   "Apple ML Research": 5,
    "Amazon Science": 4,
    "Databricks": 15,
    "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 39,
+   "Delving Bitcoin": 41,
    "SEC Speeches & Statements": 4,
-   "OpenAI": 16,
+   "OpenAI": 18,
    "IBM Research": 5,
    "Hugging Face (blog)": 9,
-   "Solana SIMD": 5,
+   "Solana SIMD": 6,
    "Mistral": 2,
    "Allen AI": 1,
-   "Bitcoin Optech": 1,
-   "Anthropic": 7,
+   "Bitcoin Optech": 2,
+   "Anthropic": 9,
    "SEC Press Releases": 3,
-   "BAIR (Berkeley)": 2
+   "BAIR (Berkeley)": 2,
+   "Firedancer (releases)": 2
   }
  }
 }
