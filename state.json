@@ -1490,7 +1490,10 @@
    "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "https://openai.com/index/next-generation-game-development",
    "https://openai.com/index/gpt-ada-physics",
-   "https://openai.com/index/voyager"
+   "https://openai.com/index/voyager",
+   "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+   "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "https://openai.com/index/introducing-gpt-6-2-cyber"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -3535,7 +3538,9 @@
    "https://anthropic.com/research/working-papers/2026-05",
    "https://anthropic.com/news/expanding-safeguards-ai-research",
    "https://anthropic.com/research/aligning-claude",
-   "https://anthropic.com/news/updating-claudes-constitution"
+   "https://anthropic.com/news/updating-claudes-constitution",
+   "https://anthropic.com/research/ai-changing-ai-research",
+   "https://anthropic.com/news/piloting-a-speed-limit"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -3900,7 +3905,8 @@
    "https://databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
    "https://databricks.com/blog/production-ml-agentic-era-2026-review",
    "https://databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
-   "https://databricks.com/blog/ai-insurance-underwriting-built-your-own-data"
+   "https://databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+   "https://databricks.com/blog/insights-powered-diagnostics"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -3927,7 +3933,9 @@
    "https://bair.berkeley.edu/blog/2026/12/05/fantasticml",
    "https://bair.berkeley.edu/blog/2026/12/13/fdfo",
    "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling",
-   "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026"
+   "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026",
+   "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
+   "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence"
   ],
   "Solana News": [
    "https://solana.com/news/payments-on-solana-september-2026-in-five-stories",
@@ -4914,10 +4922,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 107,
+  "Thinking Machines": 108,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 171,
+  "Solana News": 172,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4931,8 +4939,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Introducing OpenAI Voyager",
-   "url": "https://openai.com/index/voyager",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "exact": true
   },
   "Google DeepMind": {
@@ -4976,8 +4984,8 @@
    "exact": true
   },
   "Anthropic": {
-   "title": "Updating Claudes Constitution",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "title": "Piloting A Speed Limit",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
    "exact": false
   },
   "Mistral": {
@@ -4996,13 +5004,13 @@
    "exact": true
   },
   "Databricks": {
-   "title": "AI for insurance underwriting, built on your own data",
-   "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+   "title": "Insights Powered by Diagnostics",
+   "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
    "exact": true
   },
   "BAIR (Berkeley)": {
-   "title": "BAIR at CDC 2026",
-   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "title": "Hardening Neural Networks for Space",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
    "exact": true
   },
   "Solana News": {
@@ -5063,26 +5071,27 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 24,
-  "sent": 129,
+  "runs": 25,
+  "sent": 137,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
    "Apple ML Research": 4,
    "Amazon Science": 4,
-   "Databricks": 14,
+   "Databricks": 15,
    "Bitcoin BIPs": 21,
    "Delving Bitcoin": 34,
    "SEC Speeches & Statements": 4,
-   "OpenAI": 12,
+   "OpenAI": 15,
    "IBM Research": 5,
    "Hugging Face (blog)": 9,
    "Solana SIMD": 5,
    "Mistral": 1,
    "Allen AI": 1,
    "Bitcoin Optech": 1,
-   "Anthropic": 5,
-   "SEC Press Releases": 3
+   "Anthropic": 7,
+   "SEC Press Releases": 3,
+   "BAIR (Berkeley)": 2
   }
  }
 }
