@@ -1493,7 +1493,8 @@
    "https://openai.com/index/voyager",
    "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "https://openai.com/index/introducing-gpt-6-2-cyber"
+   "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "https://openai.com/index/opening-an-openai-office-in-canada"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -1626,7 +1627,8 @@
    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-   "https://deepmind.google/blog/introducing-gemini-helium"
+   "https://deepmind.google/blog/introducing-gemini-helium",
+   "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
   ],
   "Google Research": [
    "https://research.google/blog/does-better-work-always-mean-better-workers",
@@ -1754,7 +1756,8 @@
    "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
    "https://research.google/blog/mathematical-proof-discovery-with-gemini",
-   "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk"
+   "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+   "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping"
   ],
   "Microsoft Research": [
    "https://microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring",
@@ -3643,7 +3646,8 @@
    "https://mistral.ai/news/content-authenticity",
    "https://mistral.ai/news/keyrings-textorca-watermark",
    "https://mistral.ai/news/mistral-crash-dynamics",
-   "https://mistral.ai/news/mistral-5"
+   "https://mistral.ai/news/mistral-5",
+   "https://mistral.ai/news/mistral-discovery"
   ],
   "Allen AI": [
    "https://allenai.org/blog/molmo2fish",
@@ -4632,7 +4636,9 @@
    "https://delvingbitcoin.org/t/security-cryptographic-design-considerations-for-pq-ai/3898",
    "https://delvingbitcoin.org/t/sighash-nofee-safer-signatures-in-a-pqai-world/3916",
    "https://delvingbitcoin.org/t/hybrid-post-quantum-bolt-8/3921",
-   "https://delvingbitcoin.org/t/on-ai-llm-assisted-posts/3925"
+   "https://delvingbitcoin.org/t/on-ai-llm-assisted-posts/3925",
+   "https://delvingbitcoin.org/t/washstone-secp160k1-192k1-canary-wallets-for-pre-quantum-alignment/3942",
+   "https://delvingbitcoin.org/t/exact-blockspace-lower-bounds-for-mainnet-p2mr-migration-block-961-000-census/3951"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4925,10 +4931,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 109,
+  "Thinking Machines": 110,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 173,
+  "Solana News": 174,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4942,18 +4948,18 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
    "exact": true
   },
   "Google DeepMind": {
-   "title": "Introducing Gemini Helium",
-   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
    "exact": true
   },
   "Google Research": {
-   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+   "title": "Embedding-free topic discovery in Google Shopping",
+   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
    "exact": true
   },
   "Microsoft Research": {
@@ -4992,8 +4998,8 @@
    "exact": false
   },
   "Mistral": {
-   "title": "Mistral 5. Nano and Flash",
-   "url": "https://mistral.ai/news/mistral-5/",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
    "exact": true
   },
   "Allen AI": {
@@ -5047,8 +5053,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "On AI/LLM assisted posts",
-   "url": "https://delvingbitcoin.org/t/on-ai-llm-assisted-posts/3925",
+   "title": "Exact blockspace lower bounds for mainnet P2MR migration (block 961,000 census)",
+   "url": "https://delvingbitcoin.org/t/exact-blockspace-lower-bounds-for-mainnet-p2mr-migration-block-961-000-census/3951",
    "exact": true
   },
   "a16z crypto": {
@@ -5074,22 +5080,22 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 26,
-  "sent": 140,
+  "runs": 27,
+  "sent": 146,
   "by_source": {
-   "Google DeepMind": 2,
-   "Google Research": 4,
+   "Google DeepMind": 3,
+   "Google Research": 5,
    "Apple ML Research": 4,
    "Amazon Science": 4,
    "Databricks": 15,
    "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 37,
+   "Delving Bitcoin": 39,
    "SEC Speeches & Statements": 4,
-   "OpenAI": 15,
+   "OpenAI": 16,
    "IBM Research": 5,
    "Hugging Face (blog)": 9,
    "Solana SIMD": 5,
-   "Mistral": 1,
+   "Mistral": 2,
    "Allen AI": 1,
    "Bitcoin Optech": 1,
    "Anthropic": 7,
