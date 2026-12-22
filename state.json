@@ -4629,7 +4629,10 @@
    "https://delvingbitcoin.org/t/p2qop-closing-notes-and-unfinished-work/3884",
    "https://delvingbitcoin.org/t/q-day-a-simulator-for-teaching-post-quantum-signatures-and-bitcoin-migration-trade-offs/3885",
    "https://delvingbitcoin.org/t/witness-transaction-inclusion-proofs-keeping-one-format/3886",
-   "https://delvingbitcoin.org/t/security-cryptographic-design-considerations-for-pq-ai/3898"
+   "https://delvingbitcoin.org/t/security-cryptographic-design-considerations-for-pq-ai/3898",
+   "https://delvingbitcoin.org/t/sighash-nofee-safer-signatures-in-a-pqai-world/3916",
+   "https://delvingbitcoin.org/t/hybrid-post-quantum-bolt-8/3921",
+   "https://delvingbitcoin.org/t/on-ai-llm-assisted-posts/3925"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4922,10 +4925,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 108,
+  "Thinking Machines": 109,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 172,
+  "Solana News": 173,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -5044,8 +5047,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Security/cryptographic design considerations for PQ/AI",
-   "url": "https://delvingbitcoin.org/t/security-cryptographic-design-considerations-for-pq-ai/3898",
+   "title": "On AI/LLM assisted posts",
+   "url": "https://delvingbitcoin.org/t/on-ai-llm-assisted-posts/3925",
    "exact": true
   },
   "a16z crypto": {
@@ -5071,8 +5074,8 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 25,
-  "sent": 137,
+  "runs": 26,
+  "sent": 140,
   "by_source": {
    "Google DeepMind": 2,
    "Google Research": 4,
@@ -5080,7 +5083,7 @@
    "Amazon Science": 4,
    "Databricks": 15,
    "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 34,
+   "Delving Bitcoin": 37,
    "SEC Speeches & Statements": 4,
    "OpenAI": 15,
    "IBM Research": 5,
