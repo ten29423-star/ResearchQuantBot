@@ -1496,7 +1496,8 @@
    "https://openai.com/index/introducing-gpt-6-2-cyber",
    "https://openai.com/index/opening-an-openai-office-in-canada",
    "https://openai.com/index/openai-safety-cases-update",
-   "https://openai.com/index/chatgpt-financial-services-updates"
+   "https://openai.com/index/chatgpt-financial-services-updates",
+   "https://openai.com/index/animating-worlds"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -3549,7 +3550,8 @@
    "https://anthropic.com/research/ai-changing-ai-research",
    "https://anthropic.com/news/piloting-a-speed-limit",
    "https://anthropic.com/research/will-claude-discover-dark-matter",
-   "https://anthropic.com/research/oss-scanner-dec-2026"
+   "https://anthropic.com/research/oss-scanner-dec-2026",
+   "https://anthropic.com/research/tools-for-a-golden-library"
   ],
   "Mistral": [
    "https://mistral.ai/news/mistral-large-4",
@@ -4061,7 +4063,8 @@
    "https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822",
-   "https://github.com/solana-foundation/solana-improvement-documents/commit/22a89cbdb526db9f08ec05e5cc3f813ade5e5568"
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/22a89cbdb526db9f08ec05e5cc3f813ade5e5568",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/eeeeb966deb9169b19a81cb03368b981b8d1cb31"
   ],
   "Helius": [
    "https://helius.dev/blog/agave-v4-3",
@@ -4661,7 +4664,9 @@
    "https://delvingbitcoin.org/t/what-does-an-ecc-break-involve-in-engineering-terms/3975",
    "https://delvingbitcoin.org/t/how-much-of-the-utxo-set-could-pay-for-its-own-shrincs-spend/3977",
    "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980",
-   "https://delvingbitcoin.org/t/jpeg-resistance-bounds-for-pq-witness-data-ml-dsa-65-slh-dsa-128f-and-shrincs-with-a-consensus-verifiable-ml-dsa-public-key-check/3992"
+   "https://delvingbitcoin.org/t/jpeg-resistance-bounds-for-pq-witness-data-ml-dsa-65-slh-dsa-128f-and-shrincs-with-a-consensus-verifiable-ml-dsa-public-key-check/3992",
+   "https://delvingbitcoin.org/t/bitcoins-cryptographic-future-preserving-cypherpunk-principles-in-an-age-of-uncertainty-preparing-for-threats-without-sacrificing-privacy-sovereignty-or-independent-verification/3994",
+   "https://delvingbitcoin.org/t/implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints/3995"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4954,10 +4959,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 114,
+  "Thinking Machines": 115,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 178,
+  "Solana News": 179,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4971,8 +4976,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
    "exact": true
   },
   "Google DeepMind": {
@@ -5016,8 +5021,8 @@
    "exact": true
   },
   "Anthropic": {
-   "title": "Oss Scanner Dec 2026",
-   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "title": "Tools For A Golden Library",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
    "exact": false
   },
   "Mistral": {
@@ -5056,8 +5061,8 @@
    "exact": true
   },
   "Solana SIMD": {
-   "title": "SIMD 0772: Post Quantum Consensus Safety (#772)",
-   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/22a89cbdb526db9f08ec05e5cc3f813ade5e5568",
+   "title": "Clarify v5 commission selection in SIMD-0676 (#790)",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/eeeeb966deb9169b19a81cb03368b981b8d1cb31",
    "exact": true
   },
   "Helius": {
@@ -5076,8 +5081,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "JPEG-resistance bounds for PQ witness data: ML-DSA-65, SLH-DSA-128f and SHRINCS, with a consensus-verifiable ML-DSA public-key check",
-   "url": "https://delvingbitcoin.org/t/jpeg-resistance-bounds-for-pq-witness-data-ml-dsa-65-slh-dsa-128f-and-shrincs-with-a-consensus-verifiable-ml-dsa-public-key-check/3992",
+   "title": "Implementing Opt-In Tripwire via UTXO Existence (`OP_UTXOEXISTS` / Canary Outpoints)",
+   "url": "https://delvingbitcoin.org/t/implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints/3995",
    "exact": true
   },
   "a16z crypto": {
@@ -5102,29 +5107,9 @@
   }
  },
  "weekly": {
-  "since": 1797442105.0806332,
-  "runs": 31,
-  "sent": 169,
-  "by_source": {
-   "Google DeepMind": 3,
-   "Google Research": 6,
-   "Apple ML Research": 5,
-   "Amazon Science": 4,
-   "Databricks": 16,
-   "Bitcoin BIPs": 22,
-   "Delving Bitcoin": 48,
-   "SEC Speeches & Statements": 4,
-   "OpenAI": 18,
-   "IBM Research": 5,
-   "Hugging Face (blog)": 9,
-   "Solana SIMD": 8,
-   "Mistral": 2,
-   "Allen AI": 1,
-   "Bitcoin Optech": 2,
-   "Anthropic": 9,
-   "SEC Press Releases": 3,
-   "BAIR (Berkeley)": 2,
-   "Firedancer (releases)": 2
-  }
+  "since": 1798061216.7210834,
+  "runs": 0,
+  "sent": 0,
+  "by_source": {}
  }
 }
