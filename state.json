@@ -1759,7 +1759,8 @@
    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
    "https://research.google/blog/mathematical-proof-discovery-with-gemini",
    "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
-   "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping"
+   "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+   "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures"
   ],
   "Microsoft Research": [
    "https://microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring",
@@ -3915,7 +3916,8 @@
    "https://databricks.com/blog/production-ml-agentic-era-2026-review",
    "https://databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
    "https://databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
-   "https://databricks.com/blog/insights-powered-diagnostics"
+   "https://databricks.com/blog/insights-powered-diagnostics",
+   "https://databricks.com/blog/mind-gap-between-rocket-ships-and-reality"
   ],
   "BAIR (Berkeley)": [
    "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search",
@@ -4058,7 +4060,8 @@
    "https://github.com/solana-foundation/solana-improvement-documents/commit/570f1a5888618dffec3ff32f63a70cfb4706fbc3",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328",
-   "https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822"
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/22a89cbdb526db9f08ec05e5cc3f813ade5e5568"
   ],
   "Helius": [
    "https://helius.dev/blog/agave-v4-3",
@@ -4657,7 +4660,8 @@
    "https://delvingbitcoin.org/t/how-much-memory-should-bitcoin-validation-require/3974",
    "https://delvingbitcoin.org/t/what-does-an-ecc-break-involve-in-engineering-terms/3975",
    "https://delvingbitcoin.org/t/how-much-of-the-utxo-set-could-pay-for-its-own-shrincs-spend/3977",
-   "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980"
+   "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980",
+   "https://delvingbitcoin.org/t/jpeg-resistance-bounds-for-pq-witness-data-ml-dsa-65-slh-dsa-128f-and-shrincs-with-a-consensus-verifiable-ml-dsa-public-key-check/3992"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4950,10 +4954,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 113,
+  "Thinking Machines": 114,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 177,
+  "Solana News": 178,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4977,8 +4981,8 @@
    "exact": true
   },
   "Google Research": {
-   "title": "Embedding-free topic discovery in Google Shopping",
-   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
    "exact": true
   },
   "Microsoft Research": {
@@ -5032,8 +5036,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Insights Powered by Diagnostics",
-   "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
+   "title": "Mind the gap between rocket ships and reality",
+   "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -5052,8 +5056,8 @@
    "exact": true
   },
   "Solana SIMD": {
-   "title": "SIMD-0674: Validator Location Registration (#674)",
-   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822",
+   "title": "SIMD 0772: Post Quantum Consensus Safety (#772)",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/22a89cbdb526db9f08ec05e5cc3f813ade5e5568",
    "exact": true
   },
   "Helius": {
@@ -5072,8 +5076,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Waystone in the Fog of War",
-   "url": "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980",
+   "title": "JPEG-resistance bounds for PQ witness data: ML-DSA-65, SLH-DSA-128f and SHRINCS, with a consensus-verifiable ML-DSA public-key check",
+   "url": "https://delvingbitcoin.org/t/jpeg-resistance-bounds-for-pq-witness-data-ml-dsa-65-slh-dsa-128f-and-shrincs-with-a-consensus-verifiable-ml-dsa-public-key-check/3992",
    "exact": true
   },
   "a16z crypto": {
@@ -5099,21 +5103,21 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 30,
-  "sent": 165,
+  "runs": 31,
+  "sent": 169,
   "by_source": {
    "Google DeepMind": 3,
-   "Google Research": 5,
+   "Google Research": 6,
    "Apple ML Research": 5,
    "Amazon Science": 4,
-   "Databricks": 15,
+   "Databricks": 16,
    "Bitcoin BIPs": 22,
-   "Delving Bitcoin": 47,
+   "Delving Bitcoin": 48,
    "SEC Speeches & Statements": 4,
    "OpenAI": 18,
    "IBM Research": 5,
    "Hugging Face (blog)": 9,
-   "Solana SIMD": 7,
+   "Solana SIMD": 8,
    "Mistral": 2,
    "Allen AI": 1,
    "Bitcoin Optech": 2,
