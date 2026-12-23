@@ -4057,7 +4057,8 @@
    "https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/570f1a5888618dffec3ff32f63a70cfb4706fbc3",
    "https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1",
-   "https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328"
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328",
+   "https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822"
   ],
   "Helius": [
    "https://helius.dev/blog/agave-v4-3",
@@ -4652,7 +4653,11 @@
    "https://delvingbitcoin.org/t/freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone/3953",
    "https://delvingbitcoin.org/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958",
    "https://delvingbitcoin.org/t/waycover-a-stricter-p2mr-wallet-default-for-the-next-few-years/3967",
-   "https://delvingbitcoin.org/t/anthropics-note-on-the-december-7-design-a-readers-map-with-measured-block-space-data/3972"
+   "https://delvingbitcoin.org/t/anthropics-note-on-the-december-7-design-a-readers-map-with-measured-block-space-data/3972",
+   "https://delvingbitcoin.org/t/how-much-memory-should-bitcoin-validation-require/3974",
+   "https://delvingbitcoin.org/t/what-does-an-ecc-break-involve-in-engineering-terms/3975",
+   "https://delvingbitcoin.org/t/how-much-of-the-utxo-set-could-pay-for-its-own-shrincs-spend/3977",
+   "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4945,10 +4950,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 112,
+  "Thinking Machines": 113,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 176,
+  "Solana News": 177,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -5047,8 +5052,8 @@
    "exact": true
   },
   "Solana SIMD": {
-   "title": "SIMD-0723: Remove Durable Nonces (#723)",
-   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328",
+   "title": "SIMD-0674: Validator Location Registration (#674)",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822",
    "exact": true
   },
   "Helius": {
@@ -5067,8 +5072,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Anthropic's note on the December 7 design: a reader's map, with measured block-space data",
-   "url": "https://delvingbitcoin.org/t/anthropics-note-on-the-december-7-design-a-readers-map-with-measured-block-space-data/3972",
+   "title": "Waystone in the Fog of War",
+   "url": "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980",
    "exact": true
   },
   "a16z crypto": {
@@ -5094,8 +5099,8 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 29,
-  "sent": 160,
+  "runs": 30,
+  "sent": 165,
   "by_source": {
    "Google DeepMind": 3,
    "Google Research": 5,
@@ -5103,12 +5108,12 @@
    "Amazon Science": 4,
    "Databricks": 15,
    "Bitcoin BIPs": 22,
-   "Delving Bitcoin": 43,
+   "Delving Bitcoin": 47,
    "SEC Speeches & Statements": 4,
    "OpenAI": 18,
    "IBM Research": 5,
    "Hugging Face (blog)": 9,
-   "Solana SIMD": 6,
+   "Solana SIMD": 7,
    "Mistral": 2,
    "Allen AI": 1,
    "Bitcoin Optech": 2,
