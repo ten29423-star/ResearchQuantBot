@@ -4463,7 +4463,8 @@
    "https://github.com/bitcoin/bips/commit/e814bf5bb34e177bb9020bf0d1e2f70c6186cc27",
    "https://github.com/bitcoin/bips/commit/f587ffce89ec1cf2dcd40e5180c49bb35d934579",
    "https://github.com/bitcoin/bips/commit/3b258a6f08485c987a283db92c34e6d41bf1a83b",
-   "https://github.com/bitcoin/bips/commit/0920e60638546bbb982dd5f2b7ad21a9f4617ea6"
+   "https://github.com/bitcoin/bips/commit/0920e60638546bbb982dd5f2b7ad21a9f4617ea6",
+   "https://github.com/bitcoin/bips/commit/79c931ea252c154f3afee2e2ca2c174f329e97cc"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/open-source-bitcoin-multisig-coordinator-shared-signing-queue-hardware-wallets-live-signet-demo/2957",
@@ -4649,7 +4650,9 @@
    "https://delvingbitcoin.org/t/washstone-secp160k1-192k1-canary-wallets-for-pre-quantum-alignment/3942",
    "https://delvingbitcoin.org/t/exact-blockspace-lower-bounds-for-mainnet-p2mr-migration-block-961-000-census/3951",
    "https://delvingbitcoin.org/t/freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone/3953",
-   "https://delvingbitcoin.org/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958"
+   "https://delvingbitcoin.org/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958",
+   "https://delvingbitcoin.org/t/waycover-a-stricter-p2mr-wallet-default-for-the-next-few-years/3967",
+   "https://delvingbitcoin.org/t/anthropics-note-on-the-december-7-design-a-readers-map-with-measured-block-space-data/3972"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4942,10 +4945,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 111,
+  "Thinking Machines": 112,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 175,
+  "Solana News": 176,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -5059,13 +5062,13 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "Merge pull request #2390 from wijehyeon/codex/bip360-vector-checks-op…",
-   "url": "https://github.com/bitcoin/bips/commit/0920e60638546bbb982dd5f2b7ad21a9f4617ea6",
+   "title": "Merge pull request #2377 from guggero/bip322-update-test-vectors",
+   "url": "https://github.com/bitcoin/bips/commit/79c931ea252c154f3afee2e2ca2c174f329e97cc",
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Bitcoin Quantum Parachute (BQP): a dormant emergency plan for the quantum transition",
-   "url": "https://delvingbitcoin.org/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958",
+   "title": "Anthropic's note on the December 7 design: a reader's map, with measured block-space data",
+   "url": "https://delvingbitcoin.org/t/anthropics-note-on-the-december-7-design-a-readers-map-with-measured-block-space-data/3972",
    "exact": true
   },
   "a16z crypto": {
@@ -5091,16 +5094,16 @@
  },
  "weekly": {
   "since": 1797442105.0806332,
-  "runs": 28,
-  "sent": 157,
+  "runs": 29,
+  "sent": 160,
   "by_source": {
    "Google DeepMind": 3,
    "Google Research": 5,
    "Apple ML Research": 5,
    "Amazon Science": 4,
    "Databricks": 15,
-   "Bitcoin BIPs": 21,
-   "Delving Bitcoin": 41,
+   "Bitcoin BIPs": 22,
+   "Delving Bitcoin": 43,
    "SEC Speeches & Statements": 4,
    "OpenAI": 18,
    "IBM Research": 5,
