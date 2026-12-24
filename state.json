@@ -1497,7 +1497,8 @@
    "https://openai.com/index/opening-an-openai-office-in-canada",
    "https://openai.com/index/openai-safety-cases-update",
    "https://openai.com/index/chatgpt-financial-services-updates",
-   "https://openai.com/index/animating-worlds"
+   "https://openai.com/index/animating-worlds",
+   "https://openai.com/index/surprising-agent-behavior-in-eim1"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
@@ -4960,10 +4961,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 116,
+  "Thinking Machines": 117,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 180,
+  "Solana News": 181,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -4977,8 +4978,8 @@
  },
  "last": {
   "OpenAI": {
-   "title": "Animating worlds",
-   "url": "https://openai.com/index/animating-worlds",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
    "exact": true
   },
   "Google DeepMind": {
@@ -5109,10 +5110,11 @@
  },
  "weekly": {
   "since": 1798061216.7210834,
-  "runs": 1,
-  "sent": 1,
+  "runs": 2,
+  "sent": 2,
   "by_source": {
-   "Delving Bitcoin": 1
+   "Delving Bitcoin": 1,
+   "OpenAI": 1
   }
  }
 }
