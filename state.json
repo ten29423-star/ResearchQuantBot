@@ -4666,7 +4666,8 @@
    "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980",
    "https://delvingbitcoin.org/t/jpeg-resistance-bounds-for-pq-witness-data-ml-dsa-65-slh-dsa-128f-and-shrincs-with-a-consensus-verifiable-ml-dsa-public-key-check/3992",
    "https://delvingbitcoin.org/t/bitcoins-cryptographic-future-preserving-cypherpunk-principles-in-an-age-of-uncertainty-preparing-for-threats-without-sacrificing-privacy-sovereignty-or-independent-verification/3994",
-   "https://delvingbitcoin.org/t/implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints/3995"
+   "https://delvingbitcoin.org/t/implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints/3995",
+   "https://delvingbitcoin.org/t/satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone/3997"
   ],
   "a16z crypto": [
    "https://a16zcrypto.com/posts/article/rethinking-kyc",
@@ -4959,10 +4960,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 115,
+  "Thinking Machines": 116,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 179,
+  "Solana News": 180,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -5081,8 +5082,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Implementing Opt-In Tripwire via UTXO Existence (`OP_UTXOEXISTS` / Canary Outpoints)",
-   "url": "https://delvingbitcoin.org/t/implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints/3995",
+   "title": "Satp521d1: a transparently generated replacement for P-521 in Hashstone and Waystone",
+   "url": "https://delvingbitcoin.org/t/satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone/3997",
    "exact": true
   },
   "a16z crypto": {
@@ -5108,8 +5109,10 @@
  },
  "weekly": {
   "since": 1798061216.7210834,
-  "runs": 0,
-  "sent": 0,
-  "by_source": {}
+  "runs": 1,
+  "sent": 1,
+  "by_source": {
+   "Delving Bitcoin": 1
+  }
  }
 }
